@@ -50,8 +50,22 @@ def load(path):
     brand-new $1,000 account over a real $3,012 one with 430 settled calls.
     Recovered from git, but only because git happened to have it.
 
-    So: a corrupt file is fatal now. Stop, say so, touch nothing. A crashed
-    merge leaves the branch alone; a silent one overwrites history.
+    So: a corrupt file is never read as "no trades". But refusing outright
+    is not enough either. On 2026-11-14 a file picked up 6 bytes of a
+    previous, longer file's tail, and from then on EVERY run died here --
+    962 of them, 15 days with the bot completely dark, because the guard
+    stopped the damage but nothing ever repaired the file. Fail-safe with
+    no way back is still an outage.
+
+    So the "valid JSON then junk" case repairs itself. That shape is
+    specifically a short write over a longer file: the leading document is
+    the complete, newly written one, and the tail is debris from the file
+    it replaced. Taking the leading document loses nothing -- it is
+    exactly what was recovered by hand, twice. It is loud about it, so the
+    underlying short write still gets found.
+
+    Anything else -- a file truncated mid-document, real garbage -- has no
+    recoverable reading, and that stays fatal.
     """
     if not os.path.exists(path):
         return {}
@@ -60,9 +74,20 @@ def load(path):
     try:
         return json.loads(text)
     except ValueError as e:
-        sys.exit("  REFUSING TO MERGE: %s is corrupt (%s).\n"
-                 "  Not overwriting anything. The good copy is still on the\n"
-                 "  branch and in git history; fix or delete this file."
+        try:
+            obj, end = json.JSONDecoder().raw_decode(text.lstrip())
+        except ValueError:
+            obj = None
+        if isinstance(obj, dict) and obj.get("predictions") is not None:
+            print("  REPAIRED: %s had %d bytes of trailing junk after a "
+                  "complete JSON document.\n  Using the document and "
+                  "discarding the junk -- something wrote this file "
+                  "non-atomically."
+                  % (path, len(text.lstrip()) - end))
+            return obj
+        sys.exit("  REFUSING TO MERGE: %s is corrupt and has no recoverable\n"
+                 "  document (%s). Not overwriting anything. The good copy\n"
+                 "  is still on the branch and in git history."
                  % (path, e))
 
 
@@ -227,12 +252,11 @@ def main():
     # than we are about to write, something upstream is wrong, whoever the
     # caller is and whatever they claim their inputs were. Stop.
     if os.path.exists(out):
-        try:
-            with open(out) as f:
-                existing = json.load(f)
-        except ValueError:
-            existing = None          # corrupt; load() handles that path
-        if existing is not None and have < bet_count(existing):
+        # Through load(), so a destination with trailing junk is still
+        # counted rather than waved through as unreadable -- the shrink
+        # guard has to hold even when the destination is the damaged one.
+        existing = load(out)
+        if existing and have < bet_count(existing):
             sys.exit("  REFUSING TO WRITE: %s already holds %d trades and "
                      "this merge only has %d.\n  Refusing to shrink the "
                      "ledger. Check what fed this merge."
