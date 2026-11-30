@@ -1,6 +1,6 @@
 # What the bot has learned
 
-Written 29 Nov 2026 5:28pm California time by `check.py --report`.
+Written 29 Nov 2026 5:30pm California time by `check.py --report`.
 
 ## The short version
 
@@ -9,7 +9,7 @@ Written 29 Nov 2026 5:28pm California time by `check.py --report`.
 | **paper account** | **$1,566.17** (started $1,000, +56.6%) |
 | best / worst it has been | $3,981.94 / $746.12 |
 | fees paid | $2,348.74 |
-| contracts looked at | 2921 |
+| contracts looked at | 2922 |
 | of those, settled and learned from | 2920 |
 | actual calls (graded GOOD) | 922 |
 | calls that have settled | 921 |
@@ -43,12 +43,12 @@ three lucky wins should not rewrite the table.
 | 20-25% | 0.178 | 0.172 | 36 (6 hit) | -0.006 |
 | 25-30% | 0.238 | 0.347 | 77 (30 hit) | +0.109 ** |
 | 30-35% | 0.286 | 0.341 | 121 (43 hit) | +0.056 ** |
-| 35-40% | 0.354 | 0.323 | 210 (67 hit) | -0.031 ** |
-| 40-45% | 0.384 | 0.376 | 333 (125 hit) | -0.008 |
-| 45-50% | 0.497 | 0.456 | 516 (234 hit) | -0.041 ** |
-| 50-55% | 0.558 | 0.496 | 534 (263 hit) | -0.062 ** |
-| 55-60% | 0.605 | 0.574 | 416 (238 hit) | -0.031 ** |
-| 60-65% | 0.678 | 0.661 | 249 (164 hit) | -0.017 |
+| 35-40% | 0.354 | 0.326 | 211 (68 hit) | -0.028 ** |
+| 40-45% | 0.384 | 0.380 | 335 (127 hit) | -0.005 |
+| 45-50% | 0.497 | 0.457 | 519 (236 hit) | -0.040 ** |
+| 50-55% | 0.558 | 0.496 | 538 (265 hit) | -0.062 ** |
+| 55-60% | 0.605 | 0.569 | 422 (239 hit) | -0.036 ** |
+| 60-65% | 0.678 | 0.662 | 250 (165 hit) | -0.016 |
 | 65-70% | 0.738 | 0.695 | 173 (119 hit) | -0.043 ** |
 | 70-75% | 0.814 | 0.721 | 101 (70 hit) | -0.093 ** |
 | 75-80% | 0.836 | 0.801 | 50 (39 hit) | -0.035 ** |
@@ -65,7 +65,7 @@ three lucky wins should not rewrite the table.
 | GOOD | 907 |
 | BAD (cheap side) | 334 |
 | WEAK (50-70c) | 322 |
-| WEAK (small disagreement) | 146 |
+| WEAK (small disagreement) | 147 |
 | ALMOST (not confirmed yet) | 16 |
 | BAD (last 5 min) | 12 |
 | REVENGE (50% of bank, market at 92c after a loss) | 3 |
@@ -74,7 +74,7 @@ three lucky wins should not rewrite the table.
 | REVENGE (50% of bank, market at 97c after a loss) | 1 |
 | BAD (wide spread) | 1 |
 
-Leaned YES 1439 times, NO 1482 times. Over 63 days of history the
+Leaned YES 1439 times, NO 1483 times. Over 63 days of history the
 split is 49.5% YES, so anything near half and half is normal.
 
 ## Open right now
