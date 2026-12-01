@@ -11,7 +11,7 @@ prices and sends notifications.
 
 ## Live paper account
 
-**$1,598.14** &nbsp; +59.8% since $1,000 &nbsp;&middot;&nbsp; updated 30 Nov 9:01pm California time
+**$1,598.14** &nbsp; +59.8% since $1,000 &nbsp;&middot;&nbsp; updated 30 Nov 9:24pm California time
 
 | calls settled | won / lost | win rate | break-even it must beat |
 |---|---|---|---|
