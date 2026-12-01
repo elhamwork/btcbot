@@ -34,7 +34,7 @@ Best $3,981.94, worst $746.12, fees paid $2,373.99.
 
 1 call open right now.
 
-Collecting in the background: 322,831 order-book snapshots over 85 days (needs about three weeks).
+Collecting in the background: 322,833 order-book snapshots over 85 days (needs about three weeks).
 
 Paper only: no broker, no account, no orders. Full history in
 [`cloud_state/learning_report.md`](cloud_state/learning_report.md).
