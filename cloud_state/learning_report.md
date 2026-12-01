@@ -1,12 +1,12 @@
 # What the bot has learned
 
-Written 01 Dec 2026 1:47am California time by `check.py --report`.
+Written 01 Dec 2026 1:52am California time by `check.py --report`.
 
 ## The short version
 
 | | |
 |---|---|
-| **paper account** | **$1,343.74** (started $1,000, +34.4%) |
+| **paper account** | **$1,343.71** (started $1,000, +34.4%) |
 | best / worst it has been | $3,981.94 / $746.12 |
 | fees paid | $2,368.81 |
 | contracts looked at | 2931 |
@@ -1011,7 +1011,7 @@ split is 49.5% YES, so anything near half and half is normal.
 | 06:34 | 2026-12-01 06:45 | YES | 0.82 | +92 | 10 | **wrong** | -161.83 | $1,436.31 |
 | 08:04 | 2026-12-01 08:15 | YES | 0.86 | +145 | 10 | **wrong** | -145.04 | $1,291.27 |
 | 08:33 | 2026-12-01 08:45 | YES | 0.90 | +202 | 11 | RIGHT | +13.44 | $1,304.71 |
-| 09:32 | 2026-12-01 09:45 | YES | 0.76 | +139 | 12 | RIGHT | +39.03 | $1,343.74 |
+| 09:32 | 2026-12-01 09:45 | YES | 0.76 | +139 | 12 | RIGHT | +39.00 | $1,343.71 |
 
 **The 11 rows above dated before 24 Aug 19:00 UTC may show a stale
 "BTC vs target".** Until then a contract first seen as a decline
