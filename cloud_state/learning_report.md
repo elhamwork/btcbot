@@ -1,21 +1,21 @@
 # What the bot has learned
 
-Written 01 Dec 2026 12:45am California time by `check.py --report`.
+Written 01 Dec 2026 12:50am California time by `check.py --report`.
 
 ## The short version
 
 | | |
 |---|---|
-| **paper account** | **$1,291.27** (started $1,000, +29.1%) |
+| **paper account** | **$1,304.71** (started $1,000, +30.5%) |
 | best / worst it has been | $3,981.94 / $746.12 |
-| fees paid | $2,365.70 |
+| fees paid | $2,366.61 |
 | contracts looked at | 2930 |
 | of those, settled and learned from | 2929 |
 | actual calls (graded GOOD) | 930 |
-| calls that have settled | 929 |
+| calls that have settled | 930 |
 | alerts that reached the phone | 876 of 878  **2 FAILED** |
 | calls made before delivery was recorded | 52 |
-| calls right | 763 of 929 (82%) |
+| calls right | 764 of 930 (82%) |
 | break-even needed | 80% |
 | paper P&L | +2.8% per dollar staked |
 
@@ -47,7 +47,7 @@ three lucky wins should not rewrite the table.
 | 40-45% | 0.384 | 0.375 | 339 (127 hit) | -0.009 |
 | 45-50% | 0.497 | 0.457 | 526 (239 hit) | -0.040 ** |
 | 50-55% | 0.558 | 0.500 | 531 (264 hit) | -0.057 ** |
-| 55-60% | 0.605 | 0.571 | 410 (233 hit) | -0.034 ** |
+| 55-60% | 0.605 | 0.572 | 411 (234 hit) | -0.033 ** |
 | 60-65% | 0.678 | 0.655 | 244 (159 hit) | -0.023 ** |
 | 65-70% | 0.738 | 0.698 | 175 (121 hit) | -0.040 ** |
 | 70-75% | 0.814 | 0.708 | 102 (69 hit) | -0.106 ** |
@@ -76,16 +76,6 @@ three lucky wins should not rewrite the table.
 
 Leaned YES 1415 times, NO 1515 times. Over 63 days of history the
 split is 49.5% YES, so anything near half and half is normal.
-
-## Open right now
-
-| placed | contract | side | price | risking | to win |
-|---|---|---|---|---|---|
-| 08:33 | KXBTC15M-26DEC010345-45 | YES | 0.90 | $129.13 | $13.44 |
-
-These have been called but have not settled yet. A 15-minute
-contract takes about that long, plus a minute or two for Kalshi to
-publish the result, so this list is usually empty.
 
 ## Every call it has made
 
@@ -1020,6 +1010,7 @@ publish the result, so this list is usually empty.
 | 03:33 | 2026-12-01 03:45 | YES | 0.74 | +113 | 12 | RIGHT | +51.52 | $1,598.14 |
 | 06:34 | 2026-12-01 06:45 | YES | 0.82 | +92 | 10 | **wrong** | -161.83 | $1,436.31 |
 | 08:04 | 2026-12-01 08:15 | YES | 0.86 | +145 | 10 | **wrong** | -145.04 | $1,291.27 |
+| 08:33 | 2026-12-01 08:45 | YES | 0.90 | +202 | 11 | RIGHT | +13.44 | $1,304.71 |
 
 **The 11 rows above dated before 24 Aug 19:00 UTC may show a stale
 "BTC vs target".** Until then a contract first seen as a decline
@@ -1209,7 +1200,7 @@ the bot being unlucky, and one with a big gap is it being wrong.
 
 | | n | avg price | avg edge | avg min left |
 |---|---|---|---|---|
-| won | 763 | 0.80 | 11% | 11 |
+| won | 764 | 0.80 | 11% | 11 |
 | lost | 166 | 0.78 | 12% | 11 |
 
 **Read this as a thermometer, not a filter.** A rule fitted to
