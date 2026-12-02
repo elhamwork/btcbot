@@ -1,16 +1,16 @@
 # What the bot has learned
 
-Written 01 Dec 2026 4:56pm California time by `check.py --report`.
+Written 01 Dec 2026 5:01pm California time by `check.py --report`.
 
 ## The short version
 
 | | |
 |---|---|
-| **paper account** | **$1,475.85** (started $1,000, +47.6%) |
+| **paper account** | **$1,475.89** (started $1,000, +47.6%) |
 | best / worst it has been | $3,981.94 / $746.12 |
 | fees paid | $2,376.11 |
-| contracts looked at | 2933 |
-| of those, settled and learned from | 2933 |
+| contracts looked at | 2934 |
+| of those, settled and learned from | 2932 |
 | actual calls (graded GOOD) | 934 |
 | calls that have settled | 934 |
 | alerts that reached the phone | 880 of 882  **2 FAILED** |
@@ -28,7 +28,7 @@ bot a better forecaster than Kalshi -- measured over 63 days, Kalshi's
 own price is the better forecast. The bot's only claim is a narrow
 band where its disagreement with Kalshi has been worth something.
 
-The 63-day study is worth 30 observations per row below. So 2933 live
+The 63-day study is worth 30 observations per row below. So 2932 live
 results spread over 20 rows moves things very little, on purpose --
 three lucky wins should not rewrite the table.
 
@@ -61,20 +61,20 @@ three lucky wins should not rewrite the table.
 
 | grade | times |
 |---|---|
-| NONE (no disagreement) | 1176 |
+| NONE (no disagreement) | 1175 |
 | GOOD | 919 |
 | BAD (cheap side) | 333 |
-| WEAK (50-70c) | 327 |
+| WEAK (50-70c) | 328 |
 | WEAK (small disagreement) | 142 |
 | ALMOST (not confirmed yet) | 16 |
-| BAD (last 5 min) | 13 |
+| BAD (last 5 min) | 14 |
 | REVENGE (50% of bank, market at 92c after a loss) | 3 |
 | REVENGE (50% of bank, market at 98c after a loss) | 1 |
 | REVENGE (50% of bank, market at 95c after a loss) | 1 |
 | REVENGE (50% of bank, market at 97c after a loss) | 1 |
 | BAD (wide spread) | 1 |
 
-Leaned YES 1412 times, NO 1521 times. Over 63 days of history the
+Leaned YES 1413 times, NO 1521 times. Over 63 days of history the
 split is 49.5% YES, so anything near half and half is normal.
 
 ## Every call it has made
@@ -1014,7 +1014,7 @@ split is 49.5% YES, so anything near half and half is normal.
 | 09:32 | 2026-12-01 09:45 | YES | 0.76 | +139 | 12 | RIGHT | +39.00 | $1,343.71 |
 | 10:34 | 2026-12-01 10:45 | YES | 0.74 | +75 | 10 | RIGHT | +44.76 | $1,388.47 |
 | 19:48 | 2026-12-01 20:00 | NO | 0.72 | -58 | 12 | RIGHT | +51.27 | $1,439.74 |
-| 21:48 | 2026-12-01 22:00 | YES | 0.79 | +79 | 11 | RIGHT | +36.11 | $1,475.85 |
+| 21:48 | 2026-12-01 22:00 | YES | 0.79 | +79 | 11 | RIGHT | +36.15 | $1,475.89 |
 
 **The 11 rows above dated before 24 Aug 19:00 UTC may show a stale
 "BTC vs target".** Until then a contract first seen as a decline

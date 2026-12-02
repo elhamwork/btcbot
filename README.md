@@ -11,7 +11,7 @@ prices and sends notifications.
 
 ## Live paper account
 
-**$1,475.85** &nbsp; +47.6% since $1,000 &nbsp;&middot;&nbsp; updated 01 Dec 4:56pm California time
+**$1,475.89** &nbsp; +47.6% since $1,000 &nbsp;&middot;&nbsp; updated 01 Dec 5:01pm California time
 
 | calls settled | won / lost | win rate | break-even it must beat |
 |---|---|---|---|
@@ -23,7 +23,7 @@ Best $3,981.94, worst $746.12, fees paid $2,376.11.
 
 | closed | result | paid | account after | side | price |
 |---|---|---|---|---|---|
-| 01 Dec 2:00pm | won | +36.11 | $1,475.85 | YES | 0.79 |
+| 01 Dec 2:00pm | won | +36.15 | $1,475.89 | YES | 0.79 |
 | 01 Dec 12:00pm | won | +51.27 | $1,439.74 | NO | 0.72 |
 | 01 Dec 2:45am | won | +44.76 | $1,388.47 | YES | 0.74 |
 | 01 Dec 1:45am | won | +39.00 | $1,343.71 | YES | 0.76 |
@@ -32,7 +32,7 @@ Best $3,981.94, worst $746.12, fees paid $2,376.11.
 | 30 Nov 10:45pm | **LOST** | -161.83 | $1,436.31 | YES | 0.82 |
 | 30 Nov 7:45pm | won | +51.52 | $1,598.14 | YES | 0.74 |
 
-Collecting in the background: 322,833 order-book snapshots over 85 days (needs about three weeks).
+Collecting in the background: 322,847 order-book snapshots over 86 days (needs about three weeks).
 
 Paper only: no broker, no account, no orders. Full history in
 [`cloud_state/learning_report.md`](cloud_state/learning_report.md).
