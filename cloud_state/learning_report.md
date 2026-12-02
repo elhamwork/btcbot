@@ -1,16 +1,16 @@
 # What the bot has learned
 
-Written 02 Dec 2026 6:00am California time by `check.py --report`.
+Written 02 Dec 2026 6:05am California time by `check.py --report`.
 
 ## The short version
 
 | | |
 |---|---|
-| **paper account** | **$1,350.89** (started $1,000, +35.1%) |
+| **paper account** | **$1,350.86** (started $1,000, +35.1%) |
 | best / worst it has been | $3,981.94 / $746.12 |
 | fees paid | $2,380.69 |
 | contracts looked at | 2936 |
-| of those, settled and learned from | 2936 |
+| of those, settled and learned from | 2935 |
 | actual calls (graded GOOD) | 936 |
 | calls that have settled | 936 |
 | alerts that reached the phone | 882 of 884  **2 FAILED** |
@@ -28,7 +28,7 @@ bot a better forecaster than Kalshi -- measured over 63 days, Kalshi's
 own price is the better forecast. The bot's only claim is a narrow
 band where its disagreement with Kalshi has been worth something.
 
-The 63-day study is worth 30 observations per row below. So 2936 live
+The 63-day study is worth 30 observations per row below. So 2935 live
 results spread over 20 rows moves things very little, on purpose --
 three lucky wins should not rewrite the table.
 
@@ -63,8 +63,8 @@ three lucky wins should not rewrite the table.
 |---|---|
 | NONE (no disagreement) | 1167 |
 | GOOD | 921 |
-| BAD (cheap side) | 336 |
-| WEAK (50-70c) | 334 |
+| BAD (cheap side) | 337 |
+| WEAK (50-70c) | 333 |
 | WEAK (small disagreement) | 142 |
 | ALMOST (not confirmed yet) | 15 |
 | BAD (last 5 min) | 14 |
@@ -74,7 +74,7 @@ three lucky wins should not rewrite the table.
 | REVENGE (50% of bank, market at 97c after a loss) | 1 |
 | BAD (wide spread) | 1 |
 
-Leaned YES 1413 times, NO 1523 times. Over 63 days of history the
+Leaned YES 1412 times, NO 1524 times. Over 63 days of history the
 split is 49.5% YES, so anything near half and half is normal.
 
 ## Every call it has made
@@ -1016,7 +1016,7 @@ split is 49.5% YES, so anything near half and half is normal.
 | 19:48 | 2026-12-01 20:00 | NO | 0.72 | -58 | 12 | RIGHT | +51.27 | $1,439.74 |
 | 21:48 | 2026-12-01 22:00 | YES | 0.79 | +79 | 11 | RIGHT | +36.15 | $1,475.89 |
 | 03:33 | 2026-12-02 03:45 | NO | 0.71 | -79 | 11 | **wrong** | -150.59 | $1,325.30 |
-| 06:18 | 2026-12-02 06:30 | YES | 0.83 | +141 | 12 | RIGHT | +25.59 | $1,350.89 |
+| 06:18 | 2026-12-02 06:30 | YES | 0.83 | +141 | 12 | RIGHT | +25.56 | $1,350.86 |
 
 **The 11 rows above dated before 24 Aug 19:00 UTC may show a stale
 "BTC vs target".** Until then a contract first seen as a decline
