@@ -101815,7 +101815,7 @@
    "dist": 78.94,
    "vol": 0.000349,
    "answered": true,
-   "outcome": null,
+   "outcome": 1,
    "bet": {
     "stake": 143.97,
     "contracts": 182.2,
@@ -101836,7 +101836,12 @@
    "volume": 1136418.84,
    "open_interest": 640369.48,
    "call_alert": true,
-   "call_alert_detail": "HTTP 200"
+   "call_alert_detail": "HTTP 200",
+   "correct": true,
+   "paid": 36.11,
+   "bank_after": 1475.85,
+   "settle_alert": false,
+   "settle_alert_detail": "no topic set"
   }
  ],
  "bins_n": [
@@ -101849,7 +101854,7 @@
   123.0,
   214.0,
   339.0,
-  529.0,
+  530.0,
   525.0,
   412.0,
   246.0,
@@ -101871,7 +101876,7 @@
   41.0,
   68.0,
   128.0,
-  242.0,
+  243.0,
   262.0,
   238.0,
   160.0,
@@ -124730,12 +124735,12 @@
   ]
  },
  "bank": {
-  "cash": 1439.74,
+  "cash": 1475.85,
   "start": 1000.0,
   "peak": 3981.94,
   "low": 746.12,
-  "settled": 933,
-  "fees": 2373.99
+  "settled": 934,
+  "fees": 2376.11
  },
  "alerted": [
   "KXBTC15M-26DEC010145-45",
