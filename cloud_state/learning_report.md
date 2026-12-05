@@ -1,6 +1,6 @@
 # What the bot has learned
 
-Written 04 Dec 2026 9:02pm California time by `check.py --report`.
+Written 04 Dec 2026 9:07pm California time by `check.py --report`.
 
 ## The short version
 
@@ -11,9 +11,9 @@ Written 04 Dec 2026 9:02pm California time by `check.py --report`.
 | fees paid | $2,410.82 |
 | contracts looked at | 2949 |
 | of those, settled and learned from | 2948 |
-| actual calls (graded GOOD) | 949 |
+| actual calls (graded GOOD) | 950 |
 | calls that have settled | 949 |
-| alerts that reached the phone | 895 of 897  **2 FAILED** |
+| alerts that reached the phone | 896 of 898  **2 FAILED** |
 | calls made before delivery was recorded | 52 |
 | calls right | 782 of 949 (82%) |
 | break-even needed | 80% |
@@ -62,9 +62,9 @@ three lucky wins should not rewrite the table.
 | grade | times |
 |---|---|
 | NONE (no disagreement) | 1163 |
-| GOOD | 934 |
+| GOOD | 935 |
 | BAD (cheap side) | 344 |
-| WEAK (50-70c) | 328 |
+| WEAK (50-70c) | 327 |
 | WEAK (small disagreement) | 143 |
 | BAD (last 5 min) | 17 |
 | ALMOST (not confirmed yet) | 13 |
@@ -74,8 +74,18 @@ three lucky wins should not rewrite the table.
 | REVENGE (50% of bank, market at 97c after a loss) | 1 |
 | BAD (wide spread) | 1 |
 
-Leaned YES 1403 times, NO 1546 times. Over 63 days of history the
+Leaned YES 1404 times, NO 1545 times. Over 63 days of history the
 split is 49.5% YES, so anything near half and half is normal.
+
+## Open right now
+
+| placed | contract | side | price | risking | to win |
+|---|---|---|---|---|---|
+| 05:04 | KXBTC15M-26DEC050015-15 | YES | 0.83 | $186.86 | $36.04 |
+
+These have been called but have not settled yet. A 15-minute
+contract takes about that long, plus a minute or two for Kalshi to
+publish the result, so this list is usually empty.
 
 ## Every call it has made
 
