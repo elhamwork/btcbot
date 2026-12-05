@@ -1,21 +1,21 @@
 # What the bot has learned
 
-Written 04 Dec 2026 8:56pm California time by `check.py --report`.
+Written 04 Dec 2026 9:02pm California time by `check.py --report`.
 
 ## The short version
 
 | | |
 |---|---|
-| **paper account** | **$1,828.17** (started $1,000, +82.8%) |
+| **paper account** | **$1,868.61** (started $1,000, +86.9%) |
 | best / worst it has been | $3,981.94 / $746.12 |
-| fees paid | $2,408.38 |
-| contracts looked at | 2948 |
-| of those, settled and learned from | 2947 |
+| fees paid | $2,410.82 |
+| contracts looked at | 2949 |
+| of those, settled and learned from | 2948 |
 | actual calls (graded GOOD) | 949 |
-| calls that have settled | 948 |
+| calls that have settled | 949 |
 | alerts that reached the phone | 895 of 897  **2 FAILED** |
 | calls made before delivery was recorded | 52 |
-| calls right | 781 of 948 (82%) |
+| calls right | 782 of 949 (82%) |
 | break-even needed | 80% |
 | paper P&L | +3.2% per dollar staked |
 
@@ -28,7 +28,7 @@ bot a better forecaster than Kalshi -- measured over 63 days, Kalshi's
 own price is the better forecast. The bot's only claim is a narrow
 band where its disagreement with Kalshi has been worth something.
 
-The 63-day study is worth 30 observations per row below. So 2947 live
+The 63-day study is worth 30 observations per row below. So 2948 live
 results spread over 20 rows moves things very little, on purpose --
 three lucky wins should not rewrite the table.
 
@@ -44,7 +44,7 @@ three lucky wins should not rewrite the table.
 | 25-30% | 0.238 | 0.335 | 75 (28 hit) | +0.097 ** |
 | 30-35% | 0.286 | 0.309 | 124 (39 hit) | +0.023 ** |
 | 35-40% | 0.354 | 0.329 | 221 (72 hit) | -0.025 ** |
-| 40-45% | 0.384 | 0.369 | 348 (128 hit) | -0.015 |
+| 40-45% | 0.384 | 0.368 | 349 (128 hit) | -0.016 |
 | 45-50% | 0.497 | 0.453 | 541 (244 hit) | -0.043 ** |
 | 50-55% | 0.558 | 0.506 | 519 (261 hit) | -0.052 ** |
 | 55-60% | 0.605 | 0.582 | 410 (238 hit) | -0.023 ** |
@@ -64,7 +64,7 @@ three lucky wins should not rewrite the table.
 | NONE (no disagreement) | 1163 |
 | GOOD | 934 |
 | BAD (cheap side) | 344 |
-| WEAK (50-70c) | 327 |
+| WEAK (50-70c) | 328 |
 | WEAK (small disagreement) | 143 |
 | BAD (last 5 min) | 17 |
 | ALMOST (not confirmed yet) | 13 |
@@ -74,18 +74,8 @@ three lucky wins should not rewrite the table.
 | REVENGE (50% of bank, market at 97c after a loss) | 1 |
 | BAD (wide spread) | 1 |
 
-Leaned YES 1403 times, NO 1545 times. Over 63 days of history the
+Leaned YES 1403 times, NO 1546 times. Over 63 days of history the
 split is 49.5% YES, so anything near half and half is normal.
-
-## Open right now
-
-| placed | contract | side | price | risking | to win |
-|---|---|---|---|---|---|
-| 04:49 | KXBTC15M-26DEC050000-00 | NO | 0.81 | $182.82 | $40.44 |
-
-These have been called but have not settled yet. A 15-minute
-contract takes about that long, plus a minute or two for Kalshi to
-publish the result, so this list is usually empty.
 
 ## Every call it has made
 
@@ -1039,6 +1029,7 @@ publish the result, so this list is usually empty.
 | 10:18 | 2026-12-04 10:30 | YES | 0.81 | +262 | 11 | RIGHT | +37.98 | $1,754.81 |
 | 13:34 | 2026-12-04 13:45 | YES | 0.82 | +483 | 11 | RIGHT | +36.30 | $1,791.11 |
 | 14:18 | 2026-12-04 14:30 | NO | 0.82 | -377 | 12 | RIGHT | +37.06 | $1,828.17 |
+| 04:49 | 2026-12-05 05:00 | NO | 0.81 | -236 | 11 | RIGHT | +40.44 | $1,868.61 |
 
 **The 11 rows above dated before 24 Aug 19:00 UTC may show a stale
 "BTC vs target".** Until then a contract first seen as a decline
@@ -1229,7 +1220,7 @@ the bot being unlucky, and one with a big gap is it being wrong.
 
 | | n | avg price | avg edge | avg min left |
 |---|---|---|---|---|
-| won | 781 | 0.80 | 11% | 11 |
+| won | 782 | 0.80 | 11% | 11 |
 | lost | 167 | 0.78 | 12% | 11 |
 
 **Read this as a thermometer, not a filter.** A rule fitted to
