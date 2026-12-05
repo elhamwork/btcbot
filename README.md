@@ -32,7 +32,7 @@ Best $3,981.94, worst $746.12, fees paid $2,415.45.
 | 03 Dec 5:15pm | won | +47.18 | $1,716.83 | YES | 0.77 |
 | 03 Dec 3:15pm | won | +62.38 | $1,669.65 | NO | 0.71 |
 
-Collecting in the background: 331,333 order-book snapshots over 89 days (needs about three weeks).
+Collecting in the background: 331,335 order-book snapshots over 89 days (needs about three weeks).
 
 Paper only: no broker, no account, no orders. Full history in
 [`cloud_state/learning_report.md`](cloud_state/learning_report.md).
