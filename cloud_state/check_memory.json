@@ -31427,37 +31427,6 @@
    "settle_alert_detail": "no topic set"
   },
   {
-   "asked": "2026-10-26T00:00:46.666496+00:00",
-   "ticker": "KXBTC15M-26OCT252015-15",
-   "close_time": "2026-10-26T00:15:00Z",
-   "raw": 0.5314884312388152,
-   "p": 0.5050383025830257,
-   "side": "YES",
-   "price": 0.43,
-   "edge": 0.07503830258302574,
-   "grade": "BAD (cheap side)",
-   "mins": 14.2,
-   "spot": 80054.16,
-   "strike": 80038.89,
-   "dist": 15.27,
-   "vol": 0.00064,
-   "answered": false,
-   "outcome": 1,
-   "bet": null,
-   "cross_15": 3,
-   "cross_30": 5,
-   "move_5m": 0.001204,
-   "move_15m": 0.001106,
-   "move_60m": -0.003931,
-   "vol_ratio": 1.342,
-   "hour_utc": 0,
-   "spread": 0.01,
-   "bid_size": 544.04,
-   "ask_size": 3690.06,
-   "volume": 78520.1,
-   "open_interest": 50324.45
-  },
-  {
    "asked": "2026-10-26T00:15:34.172254+00:00",
    "ticker": "KXBTC15M-26OCT252030-30",
    "close_time": "2026-10-26T00:30:00Z",
@@ -102885,6 +102854,37 @@
    "ask_size": 3932.77,
    "volume": 137404.38,
    "open_interest": 97682.98
+  },
+  {
+   "asked": "2026-12-06T09:45:35.123378+00:00",
+   "ticker": "KXBTC15M-26DEC060500-00",
+   "close_time": "2026-12-06T10:00:00Z",
+   "raw": 0.7126341351315187,
+   "p": 0.7207351908396946,
+   "side": "YES",
+   "price": 0.58,
+   "edge": 0.14073519083969466,
+   "grade": "WEAK (50-70c)",
+   "mins": 14.4,
+   "spot": 44262.99,
+   "strike": 44173.32,
+   "dist": 89.67,
+   "vol": 0.000952,
+   "answered": false,
+   "outcome": null,
+   "bet": null,
+   "cross_15": 1,
+   "cross_30": 1,
+   "move_5m": -0.000681,
+   "move_15m": 0.004681,
+   "move_60m": 0.00623,
+   "vol_ratio": 1.828,
+   "hour_utc": 9,
+   "spread": 0.01,
+   "bid_size": 3906.13,
+   "ask_size": 4978.67,
+   "volume": 151876.77,
+   "open_interest": 115420.9
   }
  ],
  "bins_n": [
@@ -123050,6 +123050,28 @@
    },
    {
     "mins": 0.67,
+    "side": "YES",
+    "qual": false
+   }
+  ],
+  "KXBTC15M-26DEC060500-00": [
+   {
+    "mins": 14.42,
+    "side": "YES",
+    "qual": false
+   },
+   {
+    "mins": 14.16,
+    "side": "YES",
+    "qual": false
+   },
+   {
+    "mins": 13.91,
+    "side": "YES",
+    "qual": false
+   },
+   {
+    "mins": 13.65,
     "side": "YES",
     "qual": false
    }
