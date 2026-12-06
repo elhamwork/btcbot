@@ -31427,37 +31427,6 @@
    "settle_alert_detail": "no topic set"
   },
   {
-   "asked": "2026-10-25T16:45:36.620805+00:00",
-   "ticker": "KXBTC15M-26OCT251300-00",
-   "close_time": "2026-10-25T17:00:00Z",
-   "raw": 0.4768231924522747,
-   "p": 0.4380365250965251,
-   "side": "NO",
-   "price": 0.5900000000000001,
-   "edge": -0.0280365250965251,
-   "grade": "NONE (no disagreement)",
-   "mins": 14.4,
-   "spot": 80490.88,
-   "strike": 80497.23,
-   "dist": -6.35,
-   "vol": 0.000358,
-   "answered": false,
-   "outcome": 1,
-   "bet": null,
-   "cross_15": 5,
-   "cross_30": 11,
-   "move_5m": 0.000412,
-   "move_15m": 0.000212,
-   "move_60m": -0.000864,
-   "vol_ratio": 2.196,
-   "hour_utc": 16,
-   "spread": 0.01,
-   "bid_size": 2734.62,
-   "ask_size": 2746.24,
-   "volume": 60091.8,
-   "open_interest": 40054.04
-  },
-  {
    "asked": "2026-10-25T17:00:38.602001+00:00",
    "ticker": "KXBTC15M-26OCT251315-15",
    "close_time": "2026-10-25T17:15:00Z",
@@ -102739,7 +102708,7 @@
    "dist": -81.03,
    "vol": 0.00137,
    "answered": false,
-   "outcome": null,
+   "outcome": 0,
    "bet": null,
    "cross_15": 1,
    "cross_30": 3,
@@ -102753,6 +102722,37 @@
    "ask_size": 9777.22,
    "volume": 164906.58,
    "open_interest": 126486.79
+  },
+  {
+   "asked": "2026-12-06T01:00:23.179981+00:00",
+   "ticker": "KXBTC15M-26DEC052015-15",
+   "close_time": "2026-12-06T01:15:00Z",
+   "raw": 0.5392631183270286,
+   "p": 0.5075684436493738,
+   "side": "YES",
+   "price": 0.58,
+   "edge": -0.07243155635062615,
+   "grade": "NONE (no disagreement)",
+   "mins": 14.6,
+   "spot": 43081.99,
+   "strike": 43060.62,
+   "dist": 21.37,
+   "vol": 0.001316,
+   "answered": false,
+   "outcome": null,
+   "bet": null,
+   "cross_15": 4,
+   "cross_30": 4,
+   "move_5m": -0.001867,
+   "move_15m": -0.005348,
+   "move_60m": 0.000995,
+   "vol_ratio": 1.267,
+   "hour_utc": 1,
+   "spread": 0.01,
+   "bid_size": 4619.42,
+   "ask_size": 1016.55,
+   "volume": 12167.49,
+   "open_interest": 8326.01
   }
  ],
  "bins_n": [
@@ -102763,7 +102763,7 @@
   35.0,
   77.0,
   124.0,
-  221.0,
+  222.0,
   348.0,
   546.0,
   519.0,
@@ -136430,11 +136430,6 @@
   ],
   "KXBTC15M-26DEC052000-00": [
    {
-    "mins": 10.36,
-    "side": "NO",
-    "qual": false
-   },
-   {
     "mins": 10.1,
     "side": "NO",
     "qual": false
@@ -136626,6 +136621,103 @@
    },
    {
     "mins": 0.38,
+    "side": "NO",
+    "qual": false
+   },
+   {
+    "mins": 0.12,
+    "side": "NO",
+    "qual": false
+   }
+  ],
+  "KXBTC15M-26DEC052015-15": [
+   {
+    "mins": 14.62,
+    "side": "YES",
+    "qual": false
+   },
+   {
+    "mins": 14.36,
+    "side": "YES",
+    "qual": false
+   },
+   {
+    "mins": 14.1,
+    "side": "YES",
+    "qual": false
+   },
+   {
+    "mins": 13.85,
+    "side": "YES",
+    "qual": false
+   },
+   {
+    "mins": 13.59,
+    "side": "YES",
+    "qual": false
+   },
+   {
+    "mins": 13.34,
+    "side": "YES",
+    "qual": false
+   },
+   {
+    "mins": 13.08,
+    "side": "YES",
+    "qual": false
+   },
+   {
+    "mins": 12.83,
+    "side": "YES",
+    "qual": false
+   },
+   {
+    "mins": 12.57,
+    "side": "YES",
+    "qual": false
+   },
+   {
+    "mins": 12.32,
+    "side": "YES",
+    "qual": false
+   },
+   {
+    "mins": 12.06,
+    "side": "YES",
+    "qual": false
+   },
+   {
+    "mins": 11.81,
+    "side": "YES",
+    "qual": false
+   },
+   {
+    "mins": 11.55,
+    "side": "YES",
+    "qual": false
+   },
+   {
+    "mins": 11.3,
+    "side": "NO",
+    "qual": false
+   },
+   {
+    "mins": 11.04,
+    "side": "NO",
+    "qual": false
+   },
+   {
+    "mins": 10.79,
+    "side": "YES",
+    "qual": false
+   },
+   {
+    "mins": 10.53,
+    "side": "YES",
+    "qual": false
+   },
+   {
+    "mins": 10.27,
     "side": "NO",
     "qual": false
    }
