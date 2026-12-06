@@ -1,6 +1,6 @@
 # What the bot has learned
 
-Written 06 Dec 2026 9:31am California time by `check.py --report`.
+Written 06 Dec 2026 9:36am California time by `check.py --report`.
 
 ## The short version
 
@@ -10,7 +10,7 @@ Written 06 Dec 2026 9:31am California time by `check.py --report`.
 | best / worst it has been | $3,981.94 / $746.12 |
 | fees paid | $2,437.54 |
 | contracts looked at | 2959 |
-| of those, settled and learned from | 2957 |
+| of those, settled and learned from | 2958 |
 | actual calls (graded GOOD) | 959 |
 | calls that have settled | 959 |
 | alerts that reached the phone | 905 of 907  **2 FAILED** |
@@ -28,7 +28,7 @@ bot a better forecaster than Kalshi -- measured over 63 days, Kalshi's
 own price is the better forecast. The bot's only claim is a narrow
 band where its disagreement with Kalshi has been worth something.
 
-The 63-day study is worth 30 observations per row below. So 2957 live
+The 63-day study is worth 30 observations per row below. So 2958 live
 results spread over 20 rows moves things very little, on purpose --
 three lucky wins should not rewrite the table.
 
@@ -38,7 +38,7 @@ three lucky wins should not rewrite the table.
 |---|---|---|---|---|
 | 0-5% | 0.019 | 0.014 | 11 (0 hit) | -0.005 |
 | 5-10% | 0.044 | 0.062 | 7 (1 hit) | +0.019 |
-| 10-15% | 0.071 | 0.085 | 7 (1 hit) | +0.014 |
+| 10-15% | 0.071 | 0.082 | 8 (1 hit) | +0.011 |
 | 15-20% | 0.167 | 0.222 | 15 (5 hit) | +0.056 ** |
 | 20-25% | 0.178 | 0.175 | 35 (6 hit) | -0.004 |
 | 25-30% | 0.238 | 0.322 | 76 (27 hit) | +0.084 ** |
@@ -50,7 +50,7 @@ three lucky wins should not rewrite the table.
 | 55-60% | 0.605 | 0.590 | 406 (239 hit) | -0.015 |
 | 60-65% | 0.678 | 0.662 | 241 (159 hit) | -0.016 |
 | 65-70% | 0.738 | 0.679 | 172 (115 hit) | -0.059 ** |
-| 70-75% | 0.814 | 0.728 | 101 (71 hit) | -0.086 ** |
+| 70-75% | 0.814 | 0.734 | 100 (71 hit) | -0.080 ** |
 | 75-80% | 0.836 | 0.801 | 55 (43 hit) | -0.035 ** |
 | 80-85% | 0.885 | 0.906 | 28 (26 hit) | +0.021 ** |
 | 85-90% | 0.920 | 0.872 | 20 (16 hit) | -0.048 ** |
