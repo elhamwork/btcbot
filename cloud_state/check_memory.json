@@ -103065,10 +103065,10 @@
    "call_alert": true,
    "call_alert_detail": "HTTP 200",
    "correct": true,
-   "paid": 20.05,
-   "bank_after": 1750.79,
-   "settle_alert": false,
-   "settle_alert_detail": "no topic set"
+   "paid": 20.09,
+   "bank_after": 1750.83,
+   "settle_alert": true,
+   "settle_alert_detail": "HTTP 200"
   },
   {
    "asked": "2026-12-07T00:00:28.248429+00:00",
@@ -103203,10 +103203,10 @@
   35.0,
   76.0,
   124.0,
-  219.0,
-  349.0,
-  551.0,
-  520.0,
+  220.0,
+  350.0,
+  552.0,
+  521.0,
   406.0,
   244.0,
   174.0,
@@ -103227,7 +103227,7 @@
   39.0,
   73.0,
   133.0,
-  247.0,
+  248.0,
   267.0,
   237.0,
   161.0,
@@ -133958,11 +133958,61 @@
     "mins": 11.13,
     "side": "NO",
     "qual": false
+   },
+   {
+    "mins": 10.88,
+    "side": "NO",
+    "qual": false
+   },
+   {
+    "mins": 10.62,
+    "side": "NO",
+    "qual": false
+   },
+   {
+    "mins": 10.37,
+    "side": "NO",
+    "qual": false
+   },
+   {
+    "mins": 10.11,
+    "side": "NO",
+    "qual": false
+   },
+   {
+    "mins": 9.86,
+    "side": "NO",
+    "qual": false
+   },
+   {
+    "mins": 9.6,
+    "side": "NO",
+    "qual": false
+   },
+   {
+    "mins": 9.35,
+    "side": "NO",
+    "qual": false
+   },
+   {
+    "mins": 9.09,
+    "side": "NO",
+    "qual": false
+   },
+   {
+    "mins": 8.84,
+    "side": "NO",
+    "qual": false
+   },
+   {
+    "mins": 8.58,
+    "side": "NO",
+    "qual": false
    }
   ]
  },
  "bank": {
-  "cash": 1750.79,
+  "cash": 1750.83,
   "start": 1000.0,
   "peak": 3981.94,
   "low": 746.12,
@@ -134006,7 +134056,6 @@
   "KXBTC15M-26DEC061415-15",
   "KXBTC15M-26DEC061630-30",
   "KXBTC15M-26DEC061645-45",
-  "KXBTC15M-26DEC061900-00",
   "KXBTC15M-26NOV010100EST-00",
   "KXBTC15M-26NOV010145-45",
   "KXBTC15M-26NOV010215-15",
@@ -134161,6 +134210,7 @@
   "KXBTC15M-26OCT311630-30",
   "KXBTC15M-26OCT311900-00",
   "KXBTC15M-26OCT312015-15",
-  "KXBTC15M-26OCT312215-15"
+  "KXBTC15M-26OCT312215-15",
+  "KXBTC15M-26DEC061900-00"
  ]
 }
