@@ -1,23 +1,23 @@
 # What the bot has learned
 
-Written 06 Dec 2026 7:27pm California time by `check.py --report`.
+Written 06 Dec 2026 7:33pm California time by `check.py --report`.
 
 ## The short version
 
 | | |
 |---|---|
-| **paper account** | **$1,787.01** (started $1,000, +78.7%) |
+| **paper account** | **$1,605.43** (started $1,000, +60.5%) |
 | best / worst it has been | $3,981.94 / $746.12 |
-| fees paid | $2,452.61 |
-| contracts looked at | 2965 |
-| of those, settled and learned from | 2964 |
+| fees paid | $2,455.49 |
+| contracts looked at | 2966 |
+| of those, settled and learned from | 2965 |
 | actual calls (graded GOOD) | 966 |
-| calls that have settled | 965 |
+| calls that have settled | 966 |
 | alerts that reached the phone | 912 of 914  **2 FAILED** |
 | calls made before delivery was recorded | 52 |
-| calls right | 795 of 965 (82%) |
+| calls right | 795 of 966 (82%) |
 | break-even needed | 80% |
-| paper P&L | +3.2% per dollar staked |
+| paper P&L | +3.1% per dollar staked |
 
 ## What it is actually learning
 
@@ -28,7 +28,7 @@ bot a better forecaster than Kalshi -- measured over 63 days, Kalshi's
 own price is the better forecast. The bot's only claim is a narrow
 band where its disagreement with Kalshi has been worth something.
 
-The 63-day study is worth 30 observations per row below. So 2964 live
+The 63-day study is worth 30 observations per row below. So 2965 live
 results spread over 20 rows moves things very little, on purpose --
 three lucky wins should not rewrite the table.
 
@@ -48,7 +48,7 @@ three lucky wins should not rewrite the table.
 | 45-50% | 0.497 | 0.451 | 551 (247 hit) | -0.046 ** |
 | 50-55% | 0.558 | 0.515 | 519 (266 hit) | -0.043 ** |
 | 55-60% | 0.605 | 0.587 | 406 (238 hit) | -0.017 |
-| 60-65% | 0.678 | 0.662 | 244 (161 hit) | -0.016 |
+| 60-65% | 0.678 | 0.659 | 245 (161 hit) | -0.019 |
 | 65-70% | 0.738 | 0.684 | 175 (118 hit) | -0.054 ** |
 | 70-75% | 0.814 | 0.736 | 101 (72 hit) | -0.078 ** |
 | 75-80% | 0.836 | 0.801 | 55 (43 hit) | -0.035 ** |
@@ -61,7 +61,7 @@ three lucky wins should not rewrite the table.
 
 | grade | times |
 |---|---|
-| NONE (no disagreement) | 1154 |
+| NONE (no disagreement) | 1155 |
 | GOOD | 951 |
 | BAD (cheap side) | 346 |
 | WEAK (50-70c) | 331 |
@@ -74,18 +74,8 @@ three lucky wins should not rewrite the table.
 | REVENGE (50% of bank, market at 97c after a loss) | 1 |
 | BAD (wide spread) | 1 |
 
-Leaned YES 1408 times, NO 1557 times. Over 63 days of history the
+Leaned YES 1409 times, NO 1557 times. Over 63 days of history the
 split is 49.5% YES, so anything near half and half is normal.
-
-## Open right now
-
-| placed | contract | side | price | risking | to win |
-|---|---|---|---|---|---|
-| 03:19 | KXBTC15M-26DEC062230-30 | YES | 0.77 | $178.70 | $50.50 |
-
-These have been called but have not settled yet. A 15-minute
-contract takes about that long, plus a minute or two for Kalshi to
-publish the result, so this list is usually empty.
 
 ## Every call it has made
 
@@ -1056,6 +1046,7 @@ publish the result, so this list is usually empty.
 | 21:34 | 2026-12-06 21:45 | YES | 0.72 | +78 | 11 | **wrong** | -196.50 | $1,730.74 |
 | 23:49 | 2026-12-07 00:00 | YES | 0.89 | +208 | 10 | RIGHT | +20.05 | $1,750.79 |
 | 01:19 | 2026-12-07 01:30 | YES | 0.82 | +230 | 10 | RIGHT | +36.22 | $1,787.01 |
+| 03:19 | 2026-12-07 03:30 | YES | 0.77 | +139 | 10 | **wrong** | -181.58 | $1,605.43 |
 
 **The 11 rows above dated before 24 Aug 19:00 UTC may show a stale
 "BTC vs target".** Until then a contract first seen as a decline
@@ -1246,11 +1237,12 @@ the bot being unlucky, and one with a big gap is it being wrong.
 | 12-06 09:15 | NO | 0.86 | 13% | -198 | 12 |
 | 12-06 13:45 | YES | 0.71 | 20% | +145 | 12 |
 | 12-06 21:45 | YES | 0.72 | 19% | +78 | 11 |
+| 12-07 03:30 | YES | 0.77 | 14% | +139 | 10 |
 
 | | n | avg price | avg edge | avg min left |
 |---|---|---|---|---|
 | won | 795 | 0.80 | 11% | 11 |
-| lost | 170 | 0.78 | 12% | 11 |
+| lost | 171 | 0.78 | 12% | 11 |
 
 **Read this as a thermometer, not a filter.** A rule fitted to
 avoid these particular losses was built and measured: it reached a
