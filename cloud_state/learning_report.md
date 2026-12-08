@@ -1,6 +1,6 @@
 # What the bot has learned
 
-Written 08 Dec 2026 8:59am California time by `check.py --report`.
+Written 08 Dec 2026 9:04am California time by `check.py --report`.
 
 ## The short version
 
@@ -10,7 +10,7 @@ Written 08 Dec 2026 8:59am California time by `check.py --report`.
 | best / worst it has been | $3,981.94 / $746.12 |
 | fees paid | $2,479.65 |
 | contracts looked at | 2975 |
-| of those, settled and learned from | 2975 |
+| of those, settled and learned from | 2974 |
 | actual calls (graded GOOD) | 975 |
 | calls that have settled | 975 |
 | alerts that reached the phone | 921 of 923  **2 FAILED** |
@@ -28,7 +28,7 @@ bot a better forecaster than Kalshi -- measured over 63 days, Kalshi's
 own price is the better forecast. The bot's only claim is a narrow
 band where its disagreement with Kalshi has been worth something.
 
-The 63-day study is worth 30 observations per row below. So 2975 live
+The 63-day study is worth 30 observations per row below. So 2974 live
 results spread over 20 rows moves things very little, on purpose --
 three lucky wins should not rewrite the table.
 
@@ -36,7 +36,7 @@ three lucky wins should not rewrite the table.
 
 | formula says | started at | now says | live results | moved |
 |---|---|---|---|---|
-| 0-5% | 0.019 | 0.014 | 11 (0 hit) | -0.005 |
+| 0-5% | 0.019 | 0.014 | 12 (0 hit) | -0.005 |
 | 5-10% | 0.044 | 0.064 | 6 (1 hit) | +0.021 ** |
 | 10-15% | 0.071 | 0.082 | 8 (1 hit) | +0.011 |
 | 15-20% | 0.167 | 0.255 | 17 (7 hit) | +0.089 ** |
@@ -61,12 +61,12 @@ three lucky wins should not rewrite the table.
 
 | grade | times |
 |---|---|
-| NONE (no disagreement) | 1142 |
+| NONE (no disagreement) | 1141 |
 | GOOD | 960 |
-| BAD (cheap side) | 351 |
-| WEAK (50-70c) | 334 |
+| BAD (cheap side) | 350 |
+| WEAK (50-70c) | 335 |
 | WEAK (small disagreement) | 151 |
-| BAD (last 5 min) | 17 |
+| BAD (last 5 min) | 18 |
 | ALMOST (not confirmed yet) | 13 |
 | REVENGE (50% of bank, market at 92c after a loss) | 3 |
 | REVENGE (50% of bank, market at 98c after a loss) | 1 |
