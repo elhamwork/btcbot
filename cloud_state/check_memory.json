@@ -32527,37 +32527,6 @@
    "settle_alert_detail": "HTTP 200"
   },
   {
-   "asked": "2026-10-28T02:00:45.937201+00:00",
-   "ticker": "KXBTC15M-26OCT272215-15",
-   "close_time": "2026-10-28T02:15:00Z",
-   "raw": 0.4784438154123474,
-   "p": 0.44382803088803086,
-   "side": "NO",
-   "price": 0.54,
-   "edge": 0.016171969111969053,
-   "grade": "NONE (no disagreement)",
-   "mins": 14.2,
-   "spot": 80828.0,
-   "strike": 80833.05,
-   "dist": -5.05,
-   "vol": 0.000306,
-   "answered": false,
-   "outcome": 1,
-   "bet": null,
-   "cross_15": 4,
-   "cross_30": 8,
-   "move_5m": 0.000663,
-   "move_15m": -0.000208,
-   "move_60m": 0.002385,
-   "vol_ratio": 1.167,
-   "hour_utc": 2,
-   "spread": 0.01,
-   "bid_size": 6207.34,
-   "ask_size": 6602.96,
-   "volume": 58774.92,
-   "open_interest": 39241.7
-  },
-  {
    "asked": "2026-10-28T02:19:01.692734+00:00",
    "ticker": "KXBTC15M-26OCT272230-30",
    "close_time": "2026-10-28T02:30:00Z",
@@ -103663,7 +103632,7 @@
    "dist": 40.01,
    "vol": 0.000591,
    "answered": false,
-   "outcome": null,
+   "outcome": 0,
    "bet": null,
    "cross_15": 4,
    "cross_30": 4,
@@ -103677,6 +103646,37 @@
    "ask_size": 20950.36,
    "volume": 195969.87,
    "open_interest": 128278.25
+  },
+  {
+   "asked": "2026-12-08T14:45:30.230294+00:00",
+   "ticker": "KXBTC15M-26DEC081000-00",
+   "close_time": "2026-12-08T15:00:00Z",
+   "raw": 0.3934376760313514,
+   "p": 0.3304557894736842,
+   "side": "NO",
+   "price": 0.61,
+   "edge": 0.059544210526315866,
+   "grade": "WEAK (small disagreement)",
+   "mins": 14.5,
+   "spot": 47011.53,
+   "strike": 47096.72,
+   "dist": -85.19,
+   "vol": 0.001759,
+   "answered": false,
+   "outcome": null,
+   "bet": null,
+   "cross_15": 1,
+   "cross_30": 1,
+   "move_5m": -0.004558,
+   "move_15m": -0.009838,
+   "move_60m": -0.013008,
+   "vol_ratio": 2.933,
+   "hour_utc": 14,
+   "spread": 0.01,
+   "bid_size": 12014.3,
+   "ask_size": 3042.35,
+   "volume": 173029.36,
+   "open_interest": 128927.64
   }
  ],
  "bins_n": [
@@ -103692,7 +103692,7 @@
   557.0,
   516.0,
   410.0,
-  245.0,
+  246.0,
   176.0,
   100.0,
   55.0,
@@ -142048,31 +142048,6 @@
   ],
   "KXBTC15M-26DEC080945-45": [
    {
-    "mins": 11.23,
-    "side": "NO",
-    "qual": true
-   },
-   {
-    "mins": 10.97,
-    "side": "NO",
-    "qual": true
-   },
-   {
-    "mins": 10.72,
-    "side": "NO",
-    "qual": true
-   },
-   {
-    "mins": 10.46,
-    "side": "NO",
-    "qual": true
-   },
-   {
-    "mins": 10.21,
-    "side": "NO",
-    "qual": false
-   },
-   {
     "mins": 9.95,
     "side": "NO",
     "qual": false
@@ -142244,6 +142219,103 @@
    },
    {
     "mins": 1.28,
+    "side": "NO",
+    "qual": false
+   },
+   {
+    "mins": 1.03,
+    "side": "NO",
+    "qual": false
+   },
+   {
+    "mins": 0.77,
+    "side": "NO",
+    "qual": false
+   },
+   {
+    "mins": 0.51,
+    "side": "NO",
+    "qual": false
+   },
+   {
+    "mins": 0.26,
+    "side": "NO",
+    "qual": false
+   },
+   {
+    "mins": 0.0,
+    "side": "NO",
+    "qual": false
+   }
+  ],
+  "KXBTC15M-26DEC081000-00": [
+   {
+    "mins": 14.5,
+    "side": "NO",
+    "qual": false
+   },
+   {
+    "mins": 14.24,
+    "side": "NO",
+    "qual": false
+   },
+   {
+    "mins": 13.99,
+    "side": "NO",
+    "qual": false
+   },
+   {
+    "mins": 13.73,
+    "side": "NO",
+    "qual": false
+   },
+   {
+    "mins": 13.48,
+    "side": "NO",
+    "qual": false
+   },
+   {
+    "mins": 13.22,
+    "side": "NO",
+    "qual": false
+   },
+   {
+    "mins": 12.96,
+    "side": "NO",
+    "qual": true
+   },
+   {
+    "mins": 12.71,
+    "side": "NO",
+    "qual": false
+   },
+   {
+    "mins": 12.45,
+    "side": "NO",
+    "qual": true
+   },
+   {
+    "mins": 12.2,
+    "side": "NO",
+    "qual": true
+   },
+   {
+    "mins": 11.94,
+    "side": "NO",
+    "qual": false
+   },
+   {
+    "mins": 11.69,
+    "side": "NO",
+    "qual": false
+   },
+   {
+    "mins": 11.43,
+    "side": "NO",
+    "qual": false
+   },
+   {
+    "mins": 11.18,
     "side": "NO",
     "qual": false
    }
