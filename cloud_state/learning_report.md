@@ -1,6 +1,6 @@
 # What the bot has learned
 
-Written 10 Dec 2026 4:57am California time by `check.py --report`.
+Written 10 Dec 2026 5:02am California time by `check.py --report`.
 
 ## The short version
 
@@ -43,7 +43,7 @@ three lucky wins should not rewrite the table.
 | 20-25% | 0.178 | 0.202 | 36 (8 hit) | +0.024 ** |
 | 25-30% | 0.238 | 0.319 | 74 (26 hit) | +0.081 ** |
 | 30-35% | 0.286 | 0.322 | 124 (41 hit) | +0.036 ** |
-| 35-40% | 0.354 | 0.332 | 225 (74 hit) | -0.022 ** |
+| 35-40% | 0.354 | 0.331 | 226 (74 hit) | -0.024 ** |
 | 40-45% | 0.384 | 0.380 | 345 (131 hit) | -0.004 |
 | 45-50% | 0.497 | 0.450 | 559 (250 hit) | -0.047 ** |
 | 50-55% | 0.558 | 0.523 | 512 (267 hit) | -0.034 ** |
@@ -61,10 +61,10 @@ three lucky wins should not rewrite the table.
 
 | grade | times |
 |---|---|
-| NONE (no disagreement) | 1149 |
+| NONE (no disagreement) | 1148 |
 | GOOD | 973 |
 | WEAK (50-70c) | 346 |
-| BAD (cheap side) | 337 |
+| BAD (cheap side) | 338 |
 | WEAK (small disagreement) | 146 |
 | BAD (last 5 min) | 18 |
 | ALMOST (not confirmed yet) | 11 |
@@ -75,7 +75,7 @@ three lucky wins should not rewrite the table.
 | BAD (wide spread) | 1 |
 | WEAK (5-10 min) | 1 |
 
-Leaned YES 1405 times, NO 1583 times. Over 63 days of history the
+Leaned YES 1406 times, NO 1582 times. Over 63 days of history the
 split is 49.5% YES, so anything near half and half is normal.
 
 ## Every call it has made
