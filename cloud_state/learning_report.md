@@ -1,6 +1,6 @@
 # What the bot has learned
 
-Written 10 Dec 2026 4:28pm California time by `check.py --report`.
+Written 10 Dec 2026 4:33pm California time by `check.py --report`.
 
 ## The short version
 
@@ -10,7 +10,7 @@ Written 10 Dec 2026 4:28pm California time by `check.py --report`.
 | best / worst it has been | $3,981.94 / $746.12 |
 | fees paid | $2,520.58 |
 | contracts looked at | 2989 |
-| of those, settled and learned from | 2989 |
+| of those, settled and learned from | 2988 |
 | actual calls (graded GOOD) | 989 |
 | calls that have settled | 989 |
 | alerts that reached the phone | 935 of 937  **2 FAILED** |
@@ -28,7 +28,7 @@ bot a better forecaster than Kalshi -- measured over 63 days, Kalshi's
 own price is the better forecast. The bot's only claim is a narrow
 band where its disagreement with Kalshi has been worth something.
 
-The 63-day study is worth 30 observations per row below. So 2989 live
+The 63-day study is worth 30 observations per row below. So 2988 live
 results spread over 20 rows moves things very little, on purpose --
 three lucky wins should not rewrite the table.
 
@@ -39,7 +39,7 @@ three lucky wins should not rewrite the table.
 | 0-5% | 0.019 | 0.013 | 13 (0 hit) | -0.006 |
 | 5-10% | 0.044 | 0.064 | 6 (1 hit) | +0.021 ** |
 | 10-15% | 0.071 | 0.082 | 8 (1 hit) | +0.011 |
-| 15-20% | 0.167 | 0.239 | 16 (6 hit) | +0.072 ** |
+| 15-20% | 0.167 | 0.234 | 17 (6 hit) | +0.067 ** |
 | 20-25% | 0.178 | 0.202 | 36 (8 hit) | +0.024 ** |
 | 25-30% | 0.238 | 0.319 | 74 (26 hit) | +0.081 ** |
 | 30-35% | 0.286 | 0.322 | 124 (41 hit) | +0.036 ** |
@@ -64,9 +64,9 @@ three lucky wins should not rewrite the table.
 | NONE (no disagreement) | 1149 |
 | GOOD | 974 |
 | WEAK (50-70c) | 344 |
-| BAD (cheap side) | 342 |
+| BAD (cheap side) | 341 |
 | WEAK (small disagreement) | 143 |
-| BAD (last 5 min) | 18 |
+| BAD (last 5 min) | 19 |
 | ALMOST (not confirmed yet) | 11 |
 | REVENGE (50% of bank, market at 92c after a loss) | 3 |
 | REVENGE (50% of bank, market at 98c after a loss) | 1 |
@@ -75,7 +75,7 @@ three lucky wins should not rewrite the table.
 | BAD (wide spread) | 1 |
 | WEAK (5-10 min) | 1 |
 
-Leaned YES 1409 times, NO 1580 times. Over 63 days of history the
+Leaned YES 1410 times, NO 1579 times. Over 63 days of history the
 split is 49.5% YES, so anything near half and half is normal.
 
 ## Every call it has made
