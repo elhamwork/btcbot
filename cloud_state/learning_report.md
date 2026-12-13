@@ -1,6 +1,6 @@
 # What the bot has learned
 
-Written 12 Dec 2026 7:32pm California time by `check.py --report`.
+Written 12 Dec 2026 7:37pm California time by `check.py --report`.
 
 ## The short version
 
@@ -11,9 +11,9 @@ Written 12 Dec 2026 7:32pm California time by `check.py --report`.
 | fees paid | $2,536.29 |
 | contracts looked at | 2994 |
 | of those, settled and learned from | 2993 |
-| actual calls (graded GOOD) | 994 |
+| actual calls (graded GOOD) | 995 |
 | calls that have settled | 994 |
-| alerts that reached the phone | 940 of 942  **2 FAILED** |
+| alerts that reached the phone | 941 of 943  **2 FAILED** |
 | calls made before delivery was recorded | 52 |
 | calls right | 819 of 994 (82%) |
 | break-even needed | 80% |
@@ -44,7 +44,7 @@ three lucky wins should not rewrite the table.
 | 25-30% | 0.238 | 0.319 | 74 (26 hit) | +0.081 ** |
 | 30-35% | 0.286 | 0.298 | 113 (34 hit) | +0.012 |
 | 35-40% | 0.354 | 0.310 | 220 (67 hit) | -0.044 ** |
-| 40-45% | 0.384 | 0.381 | 331 (126 hit) | -0.003 |
+| 40-45% | 0.384 | 0.382 | 330 (126 hit) | -0.002 |
 | 45-50% | 0.497 | 0.459 | 552 (252 hit) | -0.038 ** |
 | 50-55% | 0.558 | 0.533 | 523 (278 hit) | -0.025 ** |
 | 55-60% | 0.605 | 0.591 | 417 (246 hit) | -0.014 |
@@ -62,8 +62,8 @@ three lucky wins should not rewrite the table.
 | grade | times |
 |---|---|
 | NONE (no disagreement) | 1146 |
-| GOOD | 979 |
-| WEAK (50-70c) | 350 |
+| GOOD | 980 |
+| WEAK (50-70c) | 349 |
 | BAD (cheap side) | 345 |
 | WEAK (small disagreement) | 137 |
 | BAD (last 5 min) | 17 |
@@ -77,6 +77,16 @@ three lucky wins should not rewrite the table.
 
 Leaned YES 1453 times, NO 1541 times. Over 63 days of history the
 split is 49.5% YES, so anything near half and half is normal.
+
+## Open right now
+
+| placed | contract | side | price | risking | to win |
+|---|---|---|---|---|---|
+| 03:33 | KXBTC15M-26DEC122245-45 | YES | 0.85 | $199.44 | $33.10 |
+
+These have been called but have not settled yet. A 15-minute
+contract takes about that long, plus a minute or two for Kalshi to
+publish the result, so this list is usually empty.
 
 ## Every call it has made
 
