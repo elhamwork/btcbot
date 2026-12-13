@@ -1,6 +1,6 @@
 # What the bot has learned
 
-Written 13 Dec 2026 5:42am California time by `check.py --report`.
+Written 13 Dec 2026 5:47am California time by `check.py --report`.
 
 ## The short version
 
@@ -10,7 +10,7 @@ Written 13 Dec 2026 5:42am California time by `check.py --report`.
 | best / worst it has been | $3,981.94 / $746.12 |
 | fees paid | $2,548.02 |
 | contracts looked at | 2998 |
-| of those, settled and learned from | 2998 |
+| of those, settled and learned from | 2997 |
 | actual calls (graded GOOD) | 998 |
 | calls that have settled | 998 |
 | alerts that reached the phone | 944 of 946  **2 FAILED** |
@@ -28,7 +28,7 @@ bot a better forecaster than Kalshi -- measured over 63 days, Kalshi's
 own price is the better forecast. The bot's only claim is a narrow
 band where its disagreement with Kalshi has been worth something.
 
-The 63-day study is worth 30 observations per row below. So 2998 live
+The 63-day study is worth 30 observations per row below. So 2997 live
 results spread over 20 rows moves things very little, on purpose --
 three lucky wins should not rewrite the table.
 
@@ -55,7 +55,7 @@ three lucky wins should not rewrite the table.
 | 80-85% | 0.885 | 0.882 | 33 (29 hit) | -0.003 |
 | 85-90% | 0.920 | 0.872 | 20 (16 hit) | -0.048 ** |
 | 90-95% | 0.953 | 0.942 | 12 (11 hit) | -0.010 |
-| 95-100% | 0.990 | 0.992 | 7 (7 hit) | +0.002 |
+| 95-100% | 0.990 | 0.992 | 8 (8 hit) | +0.002 |
 
 ## How it graded what it saw
 
@@ -64,9 +64,9 @@ three lucky wins should not rewrite the table.
 | NONE (no disagreement) | 1147 |
 | GOOD | 983 |
 | WEAK (50-70c) | 353 |
-| BAD (cheap side) | 342 |
+| BAD (cheap side) | 341 |
 | WEAK (small disagreement) | 136 |
-| BAD (last 5 min) | 17 |
+| BAD (last 5 min) | 18 |
 | ALMOST (not confirmed yet) | 12 |
 | REVENGE (50% of bank, market at 92c after a loss) | 3 |
 | REVENGE (50% of bank, market at 98c after a loss) | 1 |
@@ -75,7 +75,7 @@ three lucky wins should not rewrite the table.
 | BAD (wide spread) | 1 |
 | WEAK (5-10 min) | 1 |
 
-Leaned YES 1466 times, NO 1532 times. Over 63 days of history the
+Leaned YES 1467 times, NO 1531 times. Over 63 days of history the
 split is 49.5% YES, so anything near half and half is normal.
 
 ## Every call it has made
