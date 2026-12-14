@@ -11,7 +11,7 @@ prices and sends notifications.
 
 ## Live paper account
 
-**$2,385.55** &nbsp; +138.6% since $1,000 &nbsp;&middot;&nbsp; updated 14 Dec 4:25am California time
+**$2,385.55** &nbsp; +138.6% since $1,000 &nbsp;&middot;&nbsp; updated 14 Dec 4:30am California time
 
 | calls settled | won / lost | win rate | break-even it must beat |
 |---|---|---|---|
@@ -34,7 +34,7 @@ Best $3,981.94, worst $746.12, fees paid $2,559.45.
 
 1 call open right now.
 
-Collecting in the background: 358,489 order-book snapshots over 98 days (needs about three weeks).
+Collecting in the background: 358,505 order-book snapshots over 98 days (needs about three weeks).
 
 Paper only: no broker, no account, no orders. Full history in
 [`cloud_state/learning_report.md`](cloud_state/learning_report.md).
