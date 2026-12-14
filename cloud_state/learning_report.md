@@ -1,6 +1,6 @@
 # What the bot has learned
 
-Written 13 Dec 2026 9:12pm California time by `check.py --report`.
+Written 13 Dec 2026 9:17pm California time by `check.py --report`.
 
 ## The short version
 
@@ -10,7 +10,7 @@ Written 13 Dec 2026 9:12pm California time by `check.py --report`.
 | best / worst it has been | $3,981.94 / $746.12 |
 | fees paid | $2,552.99 |
 | contracts looked at | 3000 |
-| of those, settled and learned from | 3000 |
+| of those, settled and learned from | 2999 |
 | actual calls (graded GOOD) | 1000 |
 | calls that have settled | 1000 |
 | alerts that reached the phone | 946 of 948  **2 FAILED** |
@@ -28,7 +28,7 @@ bot a better forecaster than Kalshi -- measured over 63 days, Kalshi's
 own price is the better forecast. The bot's only claim is a narrow
 band where its disagreement with Kalshi has been worth something.
 
-The 63-day study is worth 30 observations per row below. So 3000 live
+The 63-day study is worth 30 observations per row below. So 2999 live
 results spread over 20 rows moves things very little, on purpose --
 three lucky wins should not rewrite the table.
 
@@ -48,7 +48,7 @@ three lucky wins should not rewrite the table.
 | 45-50% | 0.497 | 0.456 | 546 (248 hit) | -0.040 ** |
 | 50-55% | 0.558 | 0.533 | 519 (276 hit) | -0.024 ** |
 | 55-60% | 0.605 | 0.595 | 421 (250 hit) | -0.010 |
-| 60-65% | 0.678 | 0.635 | 281 (177 hit) | -0.043 ** |
+| 60-65% | 0.678 | 0.636 | 282 (178 hit) | -0.042 ** |
 | 65-70% | 0.738 | 0.686 | 186 (126 hit) | -0.052 ** |
 | 70-75% | 0.814 | 0.738 | 102 (73 hit) | -0.076 ** |
 | 75-80% | 0.836 | 0.813 | 55 (44 hit) | -0.023 ** |
@@ -61,20 +61,20 @@ three lucky wins should not rewrite the table.
 
 | grade | times |
 |---|---|
-| NONE (no disagreement) | 1141 |
+| NONE (no disagreement) | 1140 |
 | GOOD | 985 |
-| WEAK (50-70c) | 360 |
+| WEAK (50-70c) | 361 |
 | BAD (cheap side) | 338 |
 | WEAK (small disagreement) | 139 |
-| BAD (last 5 min) | 18 |
-| ALMOST (not confirmed yet) | 12 |
+| BAD (last 5 min) | 19 |
+| ALMOST (not confirmed yet) | 11 |
 | REVENGE (50% of bank, market at 92c after a loss) | 3 |
 | REVENGE (50% of bank, market at 98c after a loss) | 1 |
 | REVENGE (50% of bank, market at 95c after a loss) | 1 |
 | REVENGE (50% of bank, market at 97c after a loss) | 1 |
 | WEAK (5-10 min) | 1 |
 
-Leaned YES 1471 times, NO 1529 times. Over 63 days of history the
+Leaned YES 1472 times, NO 1528 times. Over 63 days of history the
 split is 49.5% YES, so anything near half and half is normal.
 
 ## Every call it has made
