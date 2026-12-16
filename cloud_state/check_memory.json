@@ -35211,37 +35211,6 @@
    "settle_alert_detail": "HTTP 200"
   },
   {
-   "asked": "2026-11-03T02:45:31.113239+00:00",
-   "ticker": "KXBTC15M-26NOV022200-00",
-   "close_time": "2026-11-03T03:00:00Z",
-   "raw": 0.46827011583898365,
-   "p": 0.4638025196850394,
-   "side": "NO",
-   "price": 0.44999999999999996,
-   "edge": 0.08619748031496066,
-   "grade": "BAD (cheap side)",
-   "mins": 14.5,
-   "spot": 76781.53,
-   "strike": 76795.41,
-   "dist": -13.88,
-   "vol": 0.000596,
-   "answered": false,
-   "outcome": 0,
-   "bet": null,
-   "cross_15": 4,
-   "cross_30": 6,
-   "move_5m": -0.000444,
-   "move_15m": -0.000531,
-   "move_60m": -0.002686,
-   "vol_ratio": 1.889,
-   "hour_utc": 2,
-   "spread": 0.01,
-   "bid_size": 2436.89,
-   "ask_size": 12669.79,
-   "volume": 43478.99,
-   "open_interest": 36470.63
-  },
-  {
    "asked": "2026-11-03T03:00:33.467533+00:00",
    "ticker": "KXBTC15M-26NOV022215-15",
    "close_time": "2026-11-03T03:15:00Z",
@@ -105203,7 +105172,7 @@
    "dist": -29.48,
    "vol": 0.000687,
    "answered": false,
-   "outcome": null,
+   "outcome": 1,
    "bet": null,
    "cross_15": 2,
    "cross_30": 2,
@@ -105217,6 +105186,37 @@
    "ask_size": 1495.62,
    "volume": 306.4,
    "open_interest": 302.38
+  },
+  {
+   "asked": "2026-12-16T12:30:17.137848+00:00",
+   "ticker": "KXBTC15M-26DEC160745-45",
+   "close_time": "2026-12-16T12:45:00Z",
+   "raw": 0.3866335142962801,
+   "p": 0.30992860655737703,
+   "side": "NO",
+   "price": 0.54,
+   "edge": 0.150071393442623,
+   "grade": "WEAK (50-70c)",
+   "mins": 14.7,
+   "spot": 44105.38,
+   "strike": 44181.76,
+   "dist": -76.38,
+   "vol": 0.001566,
+   "answered": false,
+   "outcome": null,
+   "bet": null,
+   "cross_15": 2,
+   "cross_30": 2,
+   "move_5m": 0.003406,
+   "move_15m": 0.003506,
+   "move_60m": 0.004552,
+   "vol_ratio": 3.041,
+   "hour_utc": 12,
+   "spread": 0.01,
+   "bid_size": 8813.64,
+   "ask_size": 1644.02,
+   "volume": 3014.52,
+   "open_interest": 1189.16
   }
  ],
  "bins_n": [
@@ -105227,7 +105227,7 @@
   38.0,
   72.0,
   117.0,
-  213.0,
+  214.0,
   309.0,
   555.0,
   526.0,
@@ -105249,7 +105249,7 @@
   8.0,
   26.0,
   34.0,
-  64.0,
+  65.0,
   117.0,
   245.0,
   281.0,
@@ -140674,41 +140674,6 @@
   ],
   "KXBTC15M-26DEC160730-30": [
    {
-    "mins": 12.98,
-    "side": "NO",
-    "qual": false
-   },
-   {
-    "mins": 12.72,
-    "side": "NO",
-    "qual": true
-   },
-   {
-    "mins": 12.47,
-    "side": "NO",
-    "qual": false
-   },
-   {
-    "mins": 12.21,
-    "side": "NO",
-    "qual": false
-   },
-   {
-    "mins": 11.95,
-    "side": "NO",
-    "qual": false
-   },
-   {
-    "mins": 11.7,
-    "side": "NO",
-    "qual": false
-   },
-   {
-    "mins": 11.45,
-    "side": "NO",
-    "qual": false
-   },
-   {
     "mins": 11.19,
     "side": "NO",
     "qual": false
@@ -140871,6 +140836,88 @@
    {
     "mins": 3.01,
     "side": "NO",
+    "qual": false
+   },
+   {
+    "mins": 2.75,
+    "side": "NO",
+    "qual": false
+   },
+   {
+    "mins": 2.5,
+    "side": "NO",
+    "qual": false
+   },
+   {
+    "mins": 2.24,
+    "side": "NO",
+    "qual": false
+   },
+   {
+    "mins": 1.99,
+    "side": "NO",
+    "qual": false
+   },
+   {
+    "mins": 1.74,
+    "side": "NO",
+    "qual": false
+   },
+   {
+    "mins": 1.48,
+    "side": "NO",
+    "qual": false
+   },
+   {
+    "mins": 1.23,
+    "side": "YES",
+    "qual": false
+   }
+  ],
+  "KXBTC15M-26DEC160745-45": [
+   {
+    "mins": 14.72,
+    "side": "NO",
+    "qual": false
+   },
+   {
+    "mins": 14.46,
+    "side": "NO",
+    "qual": false
+   },
+   {
+    "mins": 14.2,
+    "side": "NO",
+    "qual": false
+   },
+   {
+    "mins": 13.95,
+    "side": "NO",
+    "qual": false
+   },
+   {
+    "mins": 13.7,
+    "side": "NO",
+    "qual": false
+   },
+   {
+    "mins": 13.44,
+    "side": "NO",
+    "qual": false
+   },
+   {
+    "mins": 13.19,
+    "side": "YES",
+    "qual": false
+   },
+   {
+    "mins": 12.93,
+    "side": "YES",
+    "qual": false
+   },
+   {
+    "mins": 12.68,
+    "side": "YES",
     "qual": false
    }
   ]
