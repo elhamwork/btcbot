@@ -35431,37 +35431,6 @@
    "settle_alert_detail": "HTTP 200"
   },
   {
-   "asked": "2026-11-03T08:15:26.067810+00:00",
-   "ticker": "KXBTC15M-26NOV030330-30",
-   "close_time": "2026-11-03T08:30:00Z",
-   "raw": 0.5829643616862303,
-   "p": 0.5308758823529413,
-   "side": "YES",
-   "price": 0.61,
-   "edge": -0.07912411764705873,
-   "grade": "NONE (no disagreement)",
-   "mins": 14.6,
-   "spot": 76690.13,
-   "strike": 76664.9,
-   "dist": 25.23,
-   "vol": 0.000412,
-   "answered": false,
-   "outcome": 0,
-   "bet": null,
-   "cross_15": 2,
-   "cross_30": 2,
-   "move_5m": 0.001079,
-   "move_15m": 4.7e-05,
-   "move_60m": 0.003098,
-   "vol_ratio": 1.743,
-   "hour_utc": 8,
-   "spread": 0.01,
-   "bid_size": 50.0,
-   "ask_size": 95.0,
-   "volume": 231.0,
-   "open_interest": 231.0
-  },
-  {
    "asked": "2026-11-03T08:30:25.473034+00:00",
    "ticker": "KXBTC15M-26NOV030345-45",
    "close_time": "2026-11-03T08:45:00Z",
@@ -105305,6 +105274,37 @@
    "ask_size": 1448.87,
    "volume": 1240.14,
    "open_interest": 1237.54
+  },
+  {
+   "asked": "2026-12-16T17:00:56.875119+00:00",
+   "ticker": "KXBTC15M-26DEC161215-15",
+   "close_time": "2026-12-16T17:15:00Z",
+   "raw": 0.6499965834367126,
+   "p": 0.6311596865203762,
+   "side": "YES",
+   "price": 0.65,
+   "edge": -0.018840313479623783,
+   "grade": "NONE (no disagreement)",
+   "mins": 14.1,
+   "spot": 42902.07,
+   "strike": 42802.52,
+   "dist": 99.55,
+   "vol": 0.001608,
+   "answered": false,
+   "outcome": null,
+   "bet": null,
+   "cross_15": 5,
+   "cross_30": 5,
+   "move_5m": 0.000191,
+   "move_15m": 0.002556,
+   "move_60m": 0.00054,
+   "vol_ratio": 2.023,
+   "hour_utc": 17,
+   "spread": 0.01,
+   "bid_size": 4864.15,
+   "ask_size": 9018.15,
+   "volume": 237647.02,
+   "open_interest": 159135.65
   }
  ],
  "bins_n": [
@@ -144258,71 +144258,6 @@
   ],
   "KXBTC15M-26DEC161200-00": [
    {
-    "mins": 13.96,
-    "side": "NO",
-    "qual": false
-   },
-   {
-    "mins": 13.7,
-    "side": "NO",
-    "qual": false
-   },
-   {
-    "mins": 13.45,
-    "side": "NO",
-    "qual": false
-   },
-   {
-    "mins": 13.19,
-    "side": "NO",
-    "qual": false
-   },
-   {
-    "mins": 12.94,
-    "side": "NO",
-    "qual": false
-   },
-   {
-    "mins": 12.68,
-    "side": "YES",
-    "qual": false
-   },
-   {
-    "mins": 12.42,
-    "side": "YES",
-    "qual": false
-   },
-   {
-    "mins": 12.17,
-    "side": "YES",
-    "qual": false
-   },
-   {
-    "mins": 11.91,
-    "side": "YES",
-    "qual": false
-   },
-   {
-    "mins": 11.65,
-    "side": "NO",
-    "qual": false
-   },
-   {
-    "mins": 11.39,
-    "side": "YES",
-    "qual": false
-   },
-   {
-    "mins": 11.13,
-    "side": "YES",
-    "qual": false
-   },
-   {
-    "mins": 10.88,
-    "side": "YES",
-    "qual": false
-   },
-   {
     "mins": 10.61,
     "side": "YES",
     "qual": false
@@ -144454,6 +144389,83 @@
    },
    {
     "mins": 3.91,
+    "side": "YES",
+    "qual": false
+   },
+   {
+    "mins": 3.66,
+    "side": "YES",
+    "qual": false
+   },
+   {
+    "mins": 3.4,
+    "side": "YES",
+    "qual": false
+   },
+   {
+    "mins": 3.14,
+    "side": "YES",
+    "qual": false
+   },
+   {
+    "mins": 2.88,
+    "side": "YES",
+    "qual": false
+   },
+   {
+    "mins": 2.63,
+    "side": "YES",
+    "qual": false
+   },
+   {
+    "mins": 2.37,
+    "side": "YES",
+    "qual": false
+   },
+   {
+    "mins": 2.11,
+    "side": "YES",
+    "qual": false
+   },
+   {
+    "mins": 1.86,
+    "side": "YES",
+    "qual": false
+   },
+   {
+    "mins": 1.6,
+    "side": "YES",
+    "qual": false
+   },
+   {
+    "mins": 1.35,
+    "side": "YES",
+    "qual": false
+   },
+   {
+    "mins": 1.09,
+    "side": "YES",
+    "qual": false
+   },
+   {
+    "mins": 0.83,
+    "side": "YES",
+    "qual": false
+   },
+   {
+    "mins": 0.57,
+    "side": "YES",
+    "qual": false
+   }
+  ],
+  "KXBTC15M-26DEC161215-15": [
+   {
+    "mins": 14.05,
+    "side": "YES",
+    "qual": false
+   },
+   {
+    "mins": 13.8,
     "side": "YES",
     "qual": false
    }
