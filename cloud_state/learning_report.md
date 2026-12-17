@@ -1,6 +1,6 @@
 # What the bot has learned
 
-Written 17 Dec 2026 1:46pm California time by `check.py --report`.
+Written 17 Dec 2026 1:51pm California time by `check.py --report`.
 
 ## The short version
 
@@ -10,10 +10,10 @@ Written 17 Dec 2026 1:46pm California time by `check.py --report`.
 | best / worst it has been | $3,981.94 / $746.12 |
 | fees paid | $2,633.90 |
 | contracts looked at | 3019 |
-| of those, settled and learned from | 3017 |
-| actual calls (graded GOOD) | 1019 |
+| of those, settled and learned from | 3018 |
+| actual calls (graded GOOD) | 1020 |
 | calls that have settled | 1019 |
-| alerts that reached the phone | 965 of 967  **2 FAILED** |
+| alerts that reached the phone | 966 of 968  **2 FAILED** |
 | calls made before delivery was recorded | 52 |
 | calls right | 843 of 1019 (83%) |
 | break-even needed | 80% |
@@ -28,7 +28,7 @@ bot a better forecaster than Kalshi -- measured over 63 days, Kalshi's
 own price is the better forecast. The bot's only claim is a narrow
 band where its disagreement with Kalshi has been worth something.
 
-The 63-day study is worth 30 observations per row below. So 3017 live
+The 63-day study is worth 30 observations per row below. So 3018 live
 results spread over 20 rows moves things very little, on purpose --
 three lucky wins should not rewrite the table.
 
@@ -61,8 +61,8 @@ three lucky wins should not rewrite the table.
 
 | grade | times |
 |---|---|
-| NONE (no disagreement) | 1106 |
-| GOOD | 1004 |
+| NONE (no disagreement) | 1105 |
+| GOOD | 1005 |
 | WEAK (50-70c) | 382 |
 | BAD (cheap side) | 338 |
 | WEAK (small disagreement) | 149 |
@@ -76,6 +76,16 @@ three lucky wins should not rewrite the table.
 
 Leaned YES 1486 times, NO 1533 times. Over 63 days of history the
 split is 49.5% YES, so anything near half and half is normal.
+
+## Open right now
+
+| placed | contract | side | price | risking | to win |
+|---|---|---|---|---|---|
+| 21:48 | KXBTC15M-26DEC171700-00 | YES | 0.81 | $322.65 | $71.38 |
+
+These have been called but have not settled yet. A 15-minute
+contract takes about that long, plus a minute or two for Kalshi to
+publish the result, so this list is usually empty.
 
 ## Every call it has made
 
