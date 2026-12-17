@@ -1,21 +1,21 @@
 # What the bot has learned
 
-Written 17 Dec 2026 3:45pm California time by `check.py --report`.
+Written 17 Dec 2026 3:50pm California time by `check.py --report`.
 
 ## The short version
 
 | | |
 |---|---|
-| **paper account** | **$3,297.89** (started $1,000, +229.8%) |
+| **paper account** | **$3,361.51** (started $1,000, +236.2%) |
 | best / worst it has been | $3,981.94 / $746.12 |
-| fees paid | $2,638.20 |
+| fees paid | $2,642.13 |
 | contracts looked at | 3021 |
 | of those, settled and learned from | 3020 |
 | actual calls (graded GOOD) | 1021 |
-| calls that have settled | 1020 |
+| calls that have settled | 1021 |
 | alerts that reached the phone | 967 of 969  **2 FAILED** |
 | calls made before delivery was recorded | 52 |
-| calls right | 844 of 1020 (83%) |
+| calls right | 845 of 1021 (83%) |
 | break-even needed | 80% |
 | paper P&L | +3.7% per dollar staked |
 
@@ -39,7 +39,7 @@ three lucky wins should not rewrite the table.
 | 0-5% | 0.019 | 0.013 | 14 (0 hit) | -0.006 |
 | 5-10% | 0.044 | 0.064 | 6 (1 hit) | +0.021 ** |
 | 10-15% | 0.071 | 0.085 | 7 (1 hit) | +0.014 |
-| 15-20% | 0.167 | 0.245 | 19 (7 hit) | +0.078 ** |
+| 15-20% | 0.167 | 0.240 | 20 (7 hit) | +0.073 ** |
 | 20-25% | 0.178 | 0.196 | 38 (8 hit) | +0.018 |
 | 25-30% | 0.238 | 0.312 | 73 (25 hit) | +0.074 ** |
 | 30-35% | 0.286 | 0.301 | 118 (36 hit) | +0.016 |
@@ -61,9 +61,9 @@ three lucky wins should not rewrite the table.
 
 | grade | times |
 |---|---|
-| NONE (no disagreement) | 1105 |
+| NONE (no disagreement) | 1106 |
 | GOOD | 1006 |
-| WEAK (50-70c) | 382 |
+| WEAK (50-70c) | 381 |
 | BAD (cheap side) | 339 |
 | WEAK (small disagreement) | 149 |
 | BAD (last 5 min) | 18 |
@@ -76,16 +76,6 @@ three lucky wins should not rewrite the table.
 
 Leaned YES 1485 times, NO 1536 times. Over 63 days of history the
 split is 49.5% YES, so anything near half and half is normal.
-
-## Open right now
-
-| placed | contract | side | price | risking | to win |
-|---|---|---|---|---|---|
-| 23:33 | KXBTC15M-26DEC171845-45 | NO | 0.83 | $329.79 | $63.62 |
-
-These have been called but have not settled yet. A 15-minute
-contract takes about that long, plus a minute or two for Kalshi to
-publish the result, so this list is usually empty.
 
 ## Every call it has made
 
@@ -1111,6 +1101,7 @@ publish the result, so this list is usually empty.
 | 19:03 | 2026-12-17 19:15 | NO | 0.74 | -70 | 12 | RIGHT | +101.16 | $3,137.84 |
 | 20:17 | 2026-12-17 20:30 | YES | 0.77 | +88 | 13 | RIGHT | +88.67 | $3,226.51 |
 | 21:48 | 2026-12-17 22:00 | YES | 0.81 | +83 | 12 | RIGHT | +71.38 | $3,297.89 |
+| 23:33 | 2026-12-17 23:45 | NO | 0.83 | -187 | 12 | RIGHT | +63.62 | $3,361.51 |
 
 **The 11 rows above dated before 24 Aug 19:00 UTC may show a stale
 "BTC vs target".** Until then a contract first seen as a decline
@@ -1310,7 +1301,7 @@ the bot being unlucky, and one with a big gap is it being wrong.
 
 | | n | avg price | avg edge | avg min left |
 |---|---|---|---|---|
-| won | 844 | 0.80 | 11% | 11 |
+| won | 845 | 0.80 | 11% | 11 |
 | lost | 176 | 0.78 | 12% | 11 |
 
 **Read this as a thermometer, not a filter.** A rule fitted to
