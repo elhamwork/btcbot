@@ -1,12 +1,12 @@
 # What the bot has learned
 
-Written 17 Dec 2026 4:06pm California time by `check.py --report`.
+Written 17 Dec 2026 4:07pm California time by `check.py --report`.
 
 ## The short version
 
 | | |
 |---|---|
-| **paper account** | **$3,361.47** (started $1,000, +236.1%) |
+| **paper account** | **$3,361.51** (started $1,000, +236.2%) |
 | best / worst it has been | $3,981.94 / $746.12 |
 | fees paid | $2,642.13 |
 | contracts looked at | 3021 |
@@ -48,9 +48,9 @@ three lucky wins should not rewrite the table.
 | 45-50% | 0.497 | 0.439 | 564 (246 hit) | -0.058 ** |
 | 50-55% | 0.558 | 0.539 | 515 (277 hit) | -0.019 |
 | 55-60% | 0.605 | 0.600 | 415 (249 hit) | -0.005 |
-| 60-65% | 0.678 | 0.634 | 289 (182 hit) | -0.044 ** |
+| 60-65% | 0.678 | 0.636 | 288 (182 hit) | -0.042 ** |
 | 65-70% | 0.738 | 0.706 | 191 (134 hit) | -0.031 ** |
-| 70-75% | 0.814 | 0.726 | 107 (75 hit) | -0.088 ** |
+| 70-75% | 0.814 | 0.731 | 106 (75 hit) | -0.083 ** |
 | 75-80% | 0.836 | 0.815 | 56 (45 hit) | -0.021 ** |
 | 80-85% | 0.885 | 0.901 | 35 (32 hit) | +0.016 |
 | 85-90% | 0.920 | 0.858 | 22 (17 hit) | -0.062 ** |
@@ -1101,7 +1101,7 @@ split is 49.5% YES, so anything near half and half is normal.
 | 19:03 | 2026-12-17 19:15 | NO | 0.74 | -70 | 12 | RIGHT | +101.16 | $3,137.84 |
 | 20:17 | 2026-12-17 20:30 | YES | 0.77 | +88 | 13 | RIGHT | +88.67 | $3,226.51 |
 | 21:48 | 2026-12-17 22:00 | YES | 0.81 | +83 | 12 | RIGHT | +71.38 | $3,297.89 |
-| 23:33 | 2026-12-17 23:45 | NO | 0.83 | -187 | 12 | RIGHT | +63.58 | $3,361.47 |
+| 23:33 | 2026-12-17 23:45 | NO | 0.83 | -187 | 12 | RIGHT | +63.62 | $3,361.51 |
 
 **The 11 rows above dated before 24 Aug 19:00 UTC may show a stale
 "BTC vs target".** Until then a contract first seen as a decline
