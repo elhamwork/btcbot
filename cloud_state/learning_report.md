@@ -1,6 +1,6 @@
 # What the bot has learned
 
-Written 18 Dec 2026 8:11am California time by `check.py --report`.
+Written 18 Dec 2026 8:16am California time by `check.py --report`.
 
 ## The short version
 
@@ -10,7 +10,7 @@ Written 18 Dec 2026 8:11am California time by `check.py --report`.
 | best / worst it has been | $3,981.94 / $746.12 |
 | fees paid | $2,671.89 |
 | contracts looked at | 3027 |
-| of those, settled and learned from | 3026 |
+| of those, settled and learned from | 3025 |
 | actual calls (graded GOOD) | 1027 |
 | calls that have settled | 1027 |
 | alerts that reached the phone | 973 of 975  **2 FAILED** |
@@ -28,7 +28,7 @@ bot a better forecaster than Kalshi -- measured over 63 days, Kalshi's
 own price is the better forecast. The bot's only claim is a narrow
 band where its disagreement with Kalshi has been worth something.
 
-The 63-day study is worth 30 observations per row below. So 3026 live
+The 63-day study is worth 30 observations per row below. So 3025 live
 results spread over 20 rows moves things very little, on purpose --
 three lucky wins should not rewrite the table.
 
@@ -61,9 +61,9 @@ three lucky wins should not rewrite the table.
 
 | grade | times |
 |---|---|
-| NONE (no disagreement) | 1101 |
+| NONE (no disagreement) | 1102 |
 | GOOD | 1012 |
-| WEAK (50-70c) | 388 |
+| WEAK (50-70c) | 387 |
 | BAD (cheap side) | 335 |
 | WEAK (small disagreement) | 151 |
 | BAD (last 5 min) | 18 |
@@ -74,7 +74,7 @@ three lucky wins should not rewrite the table.
 | REVENGE (50% of bank, market at 95c after a loss) | 1 |
 | REVENGE (50% of bank, market at 97c after a loss) | 1 |
 
-Leaned YES 1499 times, NO 1528 times. Over 63 days of history the
+Leaned YES 1500 times, NO 1527 times. Over 63 days of history the
 split is 49.5% YES, so anything near half and half is normal.
 
 ## Every call it has made
