@@ -105966,11 +105966,11 @@
    "answered": true,
    "outcome": 1,
    "bet": {
-    "stake": 352.33,
+    "stake": 352.32,
     "contracts": 463.6,
     "fee": 5.92,
     "to_win": 105.34,
-    "bank_before": 3523.26
+    "bank_before": 3523.24
    },
    "cross_15": 2,
    "cross_30": 3,
@@ -105987,8 +105987,8 @@
    "call_alert": true,
    "call_alert_detail": "HTTP 200",
    "correct": true,
-   "paid": 105.34,
-   "bank_after": 3628.6,
+   "paid": 105.36,
+   "bank_after": 3628.62,
    "settle_alert": true,
    "settle_alert_detail": "HTTP 200"
   },
@@ -106008,7 +106008,7 @@
    "dist": 85.62,
    "vol": 0.000942,
    "answered": false,
-   "outcome": null,
+   "outcome": 1,
    "bet": null,
    "cross_15": 4,
    "cross_30": 8,
@@ -106066,10 +106066,10 @@
   210.0,
   313.0,
   557.0,
-  524.0,
+  525.0,
   419.0,
   290.0,
-  194.0,
+  195.0,
   108.0,
   56.0,
   35.0,
@@ -106091,7 +106091,7 @@
   283.0,
   254.0,
   180.0,
-  135.0,
+  136.0,
   76.0,
   45.0,
   32.0,
@@ -142507,11 +142507,71 @@
     "mins": 14.0,
     "side": "YES",
     "qual": false
+   },
+   {
+    "mins": 13.75,
+    "side": "YES",
+    "qual": false
+   },
+   {
+    "mins": 13.49,
+    "side": "YES",
+    "qual": false
+   },
+   {
+    "mins": 13.24,
+    "side": "YES",
+    "qual": true
+   },
+   {
+    "mins": 12.98,
+    "side": "YES",
+    "qual": false
+   },
+   {
+    "mins": 12.72,
+    "side": "YES",
+    "qual": false
+   },
+   {
+    "mins": 12.47,
+    "side": "YES",
+    "qual": false
+   },
+   {
+    "mins": 12.21,
+    "side": "YES",
+    "qual": false
+   },
+   {
+    "mins": 11.96,
+    "side": "YES",
+    "qual": false
+   },
+   {
+    "mins": 11.7,
+    "side": "YES",
+    "qual": false
+   },
+   {
+    "mins": 11.44,
+    "side": "YES",
+    "qual": false
+   },
+   {
+    "mins": 11.19,
+    "side": "YES",
+    "qual": false
+   },
+   {
+    "mins": 10.93,
+    "side": "YES",
+    "qual": false
    }
   ]
  },
  "bank": {
-  "cash": 3628.6,
+  "cash": 3628.62,
   "start": 1000.0,
   "peak": 3981.94,
   "low": 746.12,
