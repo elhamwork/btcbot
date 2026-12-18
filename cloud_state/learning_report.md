@@ -1,16 +1,16 @@
 # What the bot has learned
 
-Written 18 Dec 2026 2:15pm California time by `check.py --report`.
+Written 18 Dec 2026 2:17pm California time by `check.py --report`.
 
 ## The short version
 
 | | |
 |---|---|
-| **paper account** | **$3,334.34** (started $1,000, +233.4%) |
+| **paper account** | **$3,334.36** (started $1,000, +233.4%) |
 | best / worst it has been | $3,981.94 / $746.12 |
 | fees paid | $2,691.46 |
 | contracts looked at | 3031 |
-| of those, settled and learned from | 3029 |
+| of those, settled and learned from | 3030 |
 | actual calls (graded GOOD) | 1031 |
 | calls that have settled | 1031 |
 | alerts that reached the phone | 977 of 979  **2 FAILED** |
@@ -28,7 +28,7 @@ bot a better forecaster than Kalshi -- measured over 63 days, Kalshi's
 own price is the better forecast. The bot's only claim is a narrow
 band where its disagreement with Kalshi has been worth something.
 
-The 63-day study is worth 30 observations per row below. So 3029 live
+The 63-day study is worth 30 observations per row below. So 3030 live
 results spread over 20 rows moves things very little, on purpose --
 three lucky wins should not rewrite the table.
 
@@ -44,13 +44,13 @@ three lucky wins should not rewrite the table.
 | 25-30% | 0.238 | 0.312 | 73 (25 hit) | +0.074 ** |
 | 30-35% | 0.286 | 0.298 | 116 (35 hit) | +0.013 |
 | 35-40% | 0.354 | 0.311 | 210 (64 hit) | -0.043 ** |
-| 40-45% | 0.384 | 0.369 | 313 (115 hit) | -0.015 |
-| 45-50% | 0.497 | 0.436 | 559 (242 hit) | -0.061 ** |
-| 50-55% | 0.558 | 0.539 | 530 (285 hit) | -0.019 |
-| 55-60% | 0.605 | 0.607 | 423 (257 hit) | +0.002 |
-| 60-65% | 0.678 | 0.626 | 290 (180 hit) | -0.052 ** |
-| 65-70% | 0.738 | 0.700 | 196 (136 hit) | -0.038 ** |
-| 70-75% | 0.814 | 0.732 | 110 (78 hit) | -0.082 ** |
+| 40-45% | 0.384 | 0.370 | 309 (114 hit) | -0.014 |
+| 45-50% | 0.497 | 0.437 | 558 (242 hit) | -0.060 ** |
+| 50-55% | 0.558 | 0.542 | 527 (285 hit) | -0.016 |
+| 55-60% | 0.605 | 0.607 | 422 (256 hit) | +0.002 |
+| 60-65% | 0.678 | 0.626 | 287 (178 hit) | -0.052 ** |
+| 65-70% | 0.738 | 0.703 | 195 (136 hit) | -0.035 ** |
+| 70-75% | 0.814 | 0.737 | 109 (78 hit) | -0.077 ** |
 | 75-80% | 0.836 | 0.815 | 56 (45 hit) | -0.021 ** |
 | 80-85% | 0.885 | 0.901 | 35 (32 hit) | +0.016 |
 | 85-90% | 0.920 | 0.858 | 22 (17 hit) | -0.062 ** |
@@ -1109,9 +1109,9 @@ split is 49.5% YES, so anything near half and half is normal.
 | 10:48 | 2026-12-18 11:00 | YES | 0.83 | +134 | 12 | RIGHT | +63.69 | $3,365.14 |
 | 15:49 | 2026-12-18 16:00 | YES | 0.85 | +202 | 11 | RIGHT | +55.84 | $3,420.98 |
 | 16:19 | 2026-12-18 16:30 | YES | 0.76 | +162 | 10 | RIGHT | +102.28 | $3,523.26 |
-| 18:04 | 2026-12-18 18:15 | YES | 0.76 | +123 | 11 | RIGHT | +105.36 | $3,628.62 |
-| 19:49 | 2026-12-18 20:00 | NO | 0.86 | -108 | 10 | **wrong** | -366.42 | $3,262.20 |
-| 21:33 | 2026-12-18 21:45 | YES | 0.81 | +84 | 11 | RIGHT | +72.14 | $3,334.34 |
+| 18:04 | 2026-12-18 18:15 | YES | 0.76 | +123 | 11 | RIGHT | +105.34 | $3,628.60 |
+| 19:49 | 2026-12-18 20:00 | NO | 0.86 | -108 | 10 | **wrong** | -366.42 | $3,262.18 |
+| 21:33 | 2026-12-18 21:45 | YES | 0.81 | +84 | 11 | RIGHT | +72.18 | $3,334.36 |
 
 **The 11 rows above dated before 24 Aug 19:00 UTC may show a stale
 "BTC vs target".** Until then a contract first seen as a decline
