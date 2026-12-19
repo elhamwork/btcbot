@@ -1,16 +1,16 @@
 # What the bot has learned
 
-Written 19 Dec 2026 5:28am California time by `check.py --report`.
+Written 19 Dec 2026 5:33am California time by `check.py --report`.
 
 ## The short version
 
 | | |
 |---|---|
-| **paper account** | **$3,592.86** (started $1,000, +259.3%) |
+| **paper account** | **$3,592.83** (started $1,000, +259.3%) |
 | best / worst it has been | $3,981.94 / $746.12 |
 | fees paid | $2,706.56 |
 | contracts looked at | 3034 |
-| of those, settled and learned from | 3034 |
+| of those, settled and learned from | 3033 |
 | actual calls (graded GOOD) | 1034 |
 | calls that have settled | 1034 |
 | alerts that reached the phone | 980 of 982  **2 FAILED** |
@@ -28,7 +28,7 @@ bot a better forecaster than Kalshi -- measured over 63 days, Kalshi's
 own price is the better forecast. The bot's only claim is a narrow
 band where its disagreement with Kalshi has been worth something.
 
-The 63-day study is worth 30 observations per row below. So 3034 live
+The 63-day study is worth 30 observations per row below. So 3033 live
 results spread over 20 rows moves things very little, on purpose --
 three lucky wins should not rewrite the table.
 
@@ -51,7 +51,7 @@ three lucky wins should not rewrite the table.
 | 60-65% | 0.678 | 0.625 | 292 (181 hit) | -0.053 ** |
 | 65-70% | 0.738 | 0.705 | 197 (138 hit) | -0.032 ** |
 | 70-75% | 0.814 | 0.739 | 110 (79 hit) | -0.075 ** |
-| 75-80% | 0.836 | 0.817 | 57 (46 hit) | -0.019 |
+| 75-80% | 0.836 | 0.819 | 58 (47 hit) | -0.017 |
 | 80-85% | 0.885 | 0.902 | 36 (33 hit) | +0.017 |
 | 85-90% | 0.920 | 0.858 | 22 (17 hit) | -0.062 ** |
 | 90-95% | 0.953 | 0.924 | 15 (13 hit) | -0.029 ** |
@@ -63,10 +63,10 @@ three lucky wins should not rewrite the table.
 |---|---|
 | NONE (no disagreement) | 1095 |
 | GOOD | 1019 |
-| WEAK (50-70c) | 387 |
+| WEAK (50-70c) | 386 |
 | BAD (cheap side) | 338 |
 | WEAK (small disagreement) | 155 |
-| BAD (last 5 min) | 17 |
+| BAD (last 5 min) | 18 |
 | ALMOST (not confirmed yet) | 15 |
 | REVENGE (50% of bank, market at 92c after a loss) | 3 |
 | WEAK (5-10 min) | 2 |
@@ -74,7 +74,7 @@ three lucky wins should not rewrite the table.
 | REVENGE (50% of bank, market at 95c after a loss) | 1 |
 | REVENGE (50% of bank, market at 97c after a loss) | 1 |
 
-Leaned YES 1537 times, NO 1497 times. Over 63 days of history the
+Leaned YES 1538 times, NO 1496 times. Over 63 days of history the
 split is 49.5% YES, so anything near half and half is normal.
 
 ## Every call it has made
@@ -1114,7 +1114,7 @@ split is 49.5% YES, so anything near half and half is normal.
 | 21:33 | 2026-12-18 21:45 | YES | 0.81 | +84 | 11 | RIGHT | +72.18 | $3,334.36 |
 | 00:04 | 2026-12-19 00:15 | YES | 0.77 | +86 | 10 | RIGHT | +94.23 | $3,428.59 |
 | 05:19 | 2026-12-19 05:30 | YES | 0.78 | +80 | 10 | RIGHT | +91.41 | $3,520.00 |
-| 12:47 | 2026-12-19 13:00 | YES | 0.82 | +87 | 13 | RIGHT | +72.86 | $3,592.86 |
+| 12:47 | 2026-12-19 13:00 | YES | 0.82 | +87 | 13 | RIGHT | +72.83 | $3,592.83 |
 
 **The 11 rows above dated before 24 Aug 19:00 UTC may show a stale
 "BTC vs target".** Until then a contract first seen as a decline
