@@ -1,6 +1,6 @@
 # What the bot has learned
 
-Written 19 Dec 2026 9:30am California time by `check.py --report`.
+Written 19 Dec 2026 9:35am California time by `check.py --report`.
 
 ## The short version
 
@@ -10,7 +10,7 @@ Written 19 Dec 2026 9:30am California time by `check.py --report`.
 | best / worst it has been | $3,981.94 / $746.12 |
 | fees paid | $2,706.56 |
 | contracts looked at | 3034 |
-| of those, settled and learned from | 3032 |
+| of those, settled and learned from | 3033 |
 | actual calls (graded GOOD) | 1034 |
 | calls that have settled | 1034 |
 | alerts that reached the phone | 980 of 982  **2 FAILED** |
@@ -28,7 +28,7 @@ bot a better forecaster than Kalshi -- measured over 63 days, Kalshi's
 own price is the better forecast. The bot's only claim is a narrow
 band where its disagreement with Kalshi has been worth something.
 
-The 63-day study is worth 30 observations per row below. So 3032 live
+The 63-day study is worth 30 observations per row below. So 3033 live
 results spread over 20 rows moves things very little, on purpose --
 three lucky wins should not rewrite the table.
 
@@ -46,8 +46,8 @@ three lucky wins should not rewrite the table.
 | 35-40% | 0.354 | 0.306 | 201 (60 hit) | -0.048 ** |
 | 40-45% | 0.384 | 0.370 | 301 (111 hit) | -0.014 |
 | 45-50% | 0.497 | 0.430 | 553 (236 hit) | -0.066 ** |
-| 50-55% | 0.558 | 0.539 | 539 (290 hit) | -0.019 |
-| 55-60% | 0.605 | 0.609 | 425 (259 hit) | +0.004 |
+| 50-55% | 0.558 | 0.540 | 538 (290 hit) | -0.018 |
+| 55-60% | 0.605 | 0.610 | 424 (259 hit) | +0.005 |
 | 60-65% | 0.678 | 0.625 | 292 (181 hit) | -0.053 ** |
 | 65-70% | 0.738 | 0.707 | 198 (139 hit) | -0.031 ** |
 | 70-75% | 0.814 | 0.739 | 110 (79 hit) | -0.075 ** |
@@ -55,7 +55,7 @@ three lucky wins should not rewrite the table.
 | 80-85% | 0.885 | 0.902 | 36 (33 hit) | +0.017 |
 | 85-90% | 0.920 | 0.858 | 22 (17 hit) | -0.062 ** |
 | 90-95% | 0.953 | 0.924 | 15 (13 hit) | -0.029 ** |
-| 95-100% | 0.990 | 0.992 | 6 (6 hit) | +0.002 |
+| 95-100% | 0.990 | 0.965 | 7 (6 hit) | -0.025 ** |
 
 ## How it graded what it saw
 
