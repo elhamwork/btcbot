@@ -11,18 +11,19 @@ prices and sends notifications.
 
 ## Live paper account
 
-**$3,520.00** &nbsp; +252.0% since $1,000 &nbsp;&middot;&nbsp; updated 19 Dec 4:51am California time
+**$3,592.86** &nbsp; +259.3% since $1,000 &nbsp;&middot;&nbsp; updated 19 Dec 5:28am California time
 
 | calls settled | won / lost | win rate | break-even it must beat |
 |---|---|---|---|
-| 1033 | 855 / 178 | 82.8% | 79.8% |
+| 1034 | 856 / 178 | 82.8% | 79.8% |
 
-Best $3,981.94, worst $746.12, fees paid $2,702.12.
+Best $3,981.94, worst $746.12, fees paid $2,706.56.
 
 ### Last 8 calls
 
 | closed | result | paid | account after | side | price |
 |---|---|---|---|---|---|
+| 19 Dec 5:00am | won | +72.86 | $3,592.86 | YES | 0.82 |
 | 18 Dec 9:30pm | won | +91.41 | $3,520.00 | YES | 0.78 |
 | 18 Dec 4:15pm | won | +94.23 | $3,428.59 | YES | 0.77 |
 | 18 Dec 1:45pm | won | +72.18 | $3,334.36 | YES | 0.81 |
@@ -30,9 +31,6 @@ Best $3,981.94, worst $746.12, fees paid $2,702.12.
 | 18 Dec 10:15am | won | +105.34 | $3,628.60 | YES | 0.76 |
 | 18 Dec 8:30am | won | +102.28 | $3,523.26 | YES | 0.76 |
 | 18 Dec 8:00am | won | +55.84 | $3,420.98 | YES | 0.85 |
-| 18 Dec 3:00am | won | +63.69 | $3,365.14 | YES | 0.83 |
-
-1 call open right now.
 
 Collecting in the background: 374,976 order-book snapshots over 103 days (needs about three weeks).
 
