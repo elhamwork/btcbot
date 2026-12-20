@@ -1,6 +1,6 @@
 # What the bot has learned
 
-Written 19 Dec 2026 8:48pm California time by `check.py --report`.
+Written 19 Dec 2026 8:53pm California time by `check.py --report`.
 
 ## The short version
 
@@ -11,9 +11,9 @@ Written 19 Dec 2026 8:48pm California time by `check.py --report`.
 | fees paid | $2,713.61 |
 | contracts looked at | 3035 |
 | of those, settled and learned from | 3034 |
-| actual calls (graded GOOD) | 1035 |
+| actual calls (graded GOOD) | 1036 |
 | calls that have settled | 1035 |
-| alerts that reached the phone | 981 of 983  **2 FAILED** |
+| alerts that reached the phone | 982 of 984  **2 FAILED** |
 | calls made before delivery was recorded | 52 |
 | calls right | 857 of 1035 (83%) |
 | break-even needed | 80% |
@@ -44,7 +44,7 @@ three lucky wins should not rewrite the table.
 | 25-30% | 0.238 | 0.309 | 74 (25 hit) | +0.071 ** |
 | 30-35% | 0.286 | 0.300 | 115 (35 hit) | +0.015 |
 | 35-40% | 0.354 | 0.309 | 202 (61 hit) | -0.045 ** |
-| 40-45% | 0.384 | 0.370 | 296 (109 hit) | -0.015 |
+| 40-45% | 0.384 | 0.371 | 295 (109 hit) | -0.014 |
 | 45-50% | 0.497 | 0.426 | 550 (232 hit) | -0.071 ** |
 | 50-55% | 0.558 | 0.541 | 543 (293 hit) | -0.017 |
 | 55-60% | 0.605 | 0.612 | 418 (256 hit) | +0.007 |
@@ -62,9 +62,9 @@ three lucky wins should not rewrite the table.
 | grade | times |
 |---|---|
 | NONE (no disagreement) | 1082 |
-| GOOD | 1020 |
+| GOOD | 1021 |
 | WEAK (50-70c) | 393 |
-| BAD (cheap side) | 340 |
+| BAD (cheap side) | 339 |
 | WEAK (small disagreement) | 158 |
 | BAD (last 5 min) | 19 |
 | ALMOST (not confirmed yet) | 15 |
@@ -76,6 +76,16 @@ three lucky wins should not rewrite the table.
 
 Leaned YES 1565 times, NO 1470 times. Over 63 days of history the
 split is 49.5% YES, so anything near half and half is normal.
+
+## Open right now
+
+| placed | contract | side | price | risking | to win |
+|---|---|---|---|---|---|
+| 04:49 | KXBTC15M-26DEC200000-00 | YES | 0.85 | $372.55 | $61.82 |
+
+These have been called but have not settled yet. A 15-minute
+contract takes about that long, plus a minute or two for Kalshi to
+publish the result, so this list is usually empty.
 
 ## Every call it has made
 
