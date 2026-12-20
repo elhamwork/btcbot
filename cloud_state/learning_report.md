@@ -1,6 +1,6 @@
 # What the bot has learned
 
-Written 20 Dec 2026 12:00pm California time by `check.py --report`.
+Written 20 Dec 2026 12:05pm California time by `check.py --report`.
 
 ## The short version
 
@@ -49,7 +49,7 @@ three lucky wins should not rewrite the table.
 | 50-55% | 0.558 | 0.539 | 541 (291 hit) | -0.019 |
 | 55-60% | 0.605 | 0.616 | 417 (257 hit) | +0.011 |
 | 60-65% | 0.678 | 0.638 | 298 (189 hit) | -0.040 ** |
-| 65-70% | 0.738 | 0.712 | 202 (143 hit) | -0.026 ** |
+| 65-70% | 0.738 | 0.709 | 203 (143 hit) | -0.029 ** |
 | 70-75% | 0.814 | 0.742 | 108 (78 hit) | -0.072 ** |
 | 75-80% | 0.836 | 0.817 | 57 (46 hit) | -0.019 |
 | 80-85% | 0.885 | 0.902 | 36 (33 hit) | +0.017 |
@@ -74,7 +74,7 @@ three lucky wins should not rewrite the table.
 | REVENGE (50% of bank, market at 95c after a loss) | 1 |
 | REVENGE (50% of bank, market at 97c after a loss) | 1 |
 
-Leaned YES 1585 times, NO 1452 times. Over 63 days of history the
+Leaned YES 1586 times, NO 1451 times. Over 63 days of history the
 split is 49.5% YES, so anything near half and half is normal.
 
 ## Every call it has made
