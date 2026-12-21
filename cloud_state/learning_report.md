@@ -1,16 +1,16 @@
 # What the bot has learned
 
-Written 21 Dec 2026 3:18pm California time by `check.py --report`.
+Written 21 Dec 2026 3:23pm California time by `check.py --report`.
 
 ## The short version
 
 | | |
 |---|---|
-| **paper account** | **$3,837.38** (started $1,000, +283.7%) |
+| **paper account** | **$3,837.35** (started $1,000, +283.7%) |
 | best / worst it has been | $3,981.94 / $746.12 |
 | fees paid | $2,771.82 |
-| contracts looked at | 3047 |
-| of those, settled and learned from | 3046 |
+| contracts looked at | 3046 |
+| of those, settled and learned from | 3045 |
 | actual calls (graded GOOD) | 1047 |
 | calls that have settled | 1046 |
 | alerts that reached the phone | 993 of 995  **2 FAILED** |
@@ -28,7 +28,7 @@ bot a better forecaster than Kalshi -- measured over 63 days, Kalshi's
 own price is the better forecast. The bot's only claim is a narrow
 band where its disagreement with Kalshi has been worth something.
 
-The 63-day study is worth 30 observations per row below. So 3046 live
+The 63-day study is worth 30 observations per row below. So 3045 live
 results spread over 20 rows moves things very little, on purpose --
 three lucky wins should not rewrite the table.
 
@@ -36,23 +36,23 @@ three lucky wins should not rewrite the table.
 
 | formula says | started at | now says | live results | moved |
 |---|---|---|---|---|
-| 0-5% | 0.019 | 0.014 | 11 (0 hit) | -0.005 |
+| 0-5% | 0.019 | 0.014 | 12 (0 hit) | -0.005 |
 | 5-10% | 0.044 | 0.064 | 6 (1 hit) | +0.021 ** |
 | 10-15% | 0.071 | 0.082 | 8 (1 hit) | +0.011 |
 | 15-20% | 0.167 | 0.240 | 20 (7 hit) | +0.073 ** |
 | 20-25% | 0.178 | 0.184 | 37 (7 hit) | +0.006 |
-| 25-30% | 0.238 | 0.305 | 72 (24 hit) | +0.067 ** |
+| 25-30% | 0.238 | 0.302 | 73 (24 hit) | +0.064 ** |
 | 30-35% | 0.286 | 0.297 | 110 (33 hit) | +0.011 |
 | 35-40% | 0.354 | 0.316 | 203 (63 hit) | -0.038 ** |
 | 40-45% | 0.384 | 0.364 | 301 (109 hit) | -0.020 ** |
-| 45-50% | 0.497 | 0.421 | 563 (235 hit) | -0.075 ** |
-| 50-55% | 0.558 | 0.539 | 539 (290 hit) | -0.019 |
+| 45-50% | 0.497 | 0.422 | 565 (236 hit) | -0.075 ** |
+| 50-55% | 0.558 | 0.536 | 544 (291 hit) | -0.022 ** |
 | 55-60% | 0.605 | 0.609 | 427 (260 hit) | +0.004 |
-| 60-65% | 0.678 | 0.642 | 296 (189 hit) | -0.036 ** |
+| 60-65% | 0.678 | 0.640 | 297 (189 hit) | -0.038 ** |
 | 65-70% | 0.738 | 0.706 | 201 (141 hit) | -0.032 ** |
-| 70-75% | 0.814 | 0.753 | 106 (78 hit) | -0.061 ** |
-| 75-80% | 0.836 | 0.803 | 56 (44 hit) | -0.033 ** |
-| 80-85% | 0.885 | 0.916 | 35 (33 hit) | +0.031 ** |
+| 70-75% | 0.814 | 0.755 | 107 (79 hit) | -0.059 ** |
+| 75-80% | 0.836 | 0.805 | 57 (45 hit) | -0.030 ** |
+| 80-85% | 0.885 | 0.902 | 36 (33 hit) | +0.017 |
 | 85-90% | 0.920 | 0.842 | 23 (17 hit) | -0.079 ** |
 | 90-95% | 0.953 | 0.926 | 16 (14 hit) | -0.027 ** |
 | 95-100% | 0.990 | 0.918 | 10 (7 hit) | -0.073 ** |
@@ -61,7 +61,7 @@ three lucky wins should not rewrite the table.
 
 | grade | times |
 |---|---|
-| NONE (no disagreement) | 1054 |
+| NONE (no disagreement) | 1053 |
 | GOOD | 1032 |
 | WEAK (50-70c) | 407 |
 | BAD (cheap side) | 345 |
@@ -74,7 +74,7 @@ three lucky wins should not rewrite the table.
 | REVENGE (50% of bank, market at 95c after a loss) | 1 |
 | REVENGE (50% of bank, market at 97c after a loss) | 1 |
 
-Leaned YES 1613 times, NO 1434 times. Over 63 days of history the
+Leaned YES 1613 times, NO 1433 times. Over 63 days of history the
 split is 49.5% YES, so anything near half and half is normal.
 
 ## Open right now
@@ -1134,9 +1134,9 @@ publish the result, so this list is usually empty.
 | 11:04 | 2026-12-21 11:15 | NO | 0.70 | -73 | 11 | RIGHT | +152.43 | $3,892.40 |
 | 11:34 | 2026-12-21 11:45 | NO | 0.84 | -175 | 11 | **wrong** | -393.60 | $3,498.80 |
 | 13:03 | 2026-12-21 13:15 | YES | 0.76 | +69 | 12 | RIGHT | +104.61 | $3,603.41 |
-| 21:04 | 2026-12-21 21:15 | YES | 0.83 | +119 | 11 | RIGHT | +69.51 | $3,672.92 |
-| 21:49 | 2026-12-21 22:00 | YES | 0.80 | +67 | 10 | RIGHT | +86.67 | $3,759.59 |
-| 22:04 | 2026-12-21 22:15 | YES | 0.82 | +85 | 10 | RIGHT | +77.79 | $3,837.38 |
+| 21:04 | 2026-12-21 21:15 | YES | 0.83 | +119 | 11 | RIGHT | +69.47 | $3,672.88 |
+| 21:49 | 2026-12-21 22:00 | YES | 0.80 | +67 | 10 | RIGHT | +86.66 | $3,759.54 |
+| 22:04 | 2026-12-21 22:15 | YES | 0.82 | +85 | 10 | RIGHT | +77.81 | $3,837.35 |
 
 **The 11 rows above dated before 24 Aug 19:00 UTC may show a stale
 "BTC vs target".** Until then a contract first seen as a decline
