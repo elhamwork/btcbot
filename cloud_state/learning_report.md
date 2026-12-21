@@ -1,19 +1,19 @@
 # What the bot has learned
 
-Written 21 Dec 2026 2:02pm California time by `check.py --report`.
+Written 21 Dec 2026 2:07pm California time by `check.py --report`.
 
 ## The short version
 
 | | |
 |---|---|
-| **paper account** | **$3,759.58** (started $1,000, +276.0%) |
+| **paper account** | **$3,759.59** (started $1,000, +276.0%) |
 | best / worst it has been | $3,981.94 / $746.12 |
 | fees paid | $2,767.08 |
 | contracts looked at | 3045 |
 | of those, settled and learned from | 3044 |
-| actual calls (graded GOOD) | 1045 |
+| actual calls (graded GOOD) | 1046 |
 | calls that have settled | 1045 |
-| alerts that reached the phone | 991 of 993  **2 FAILED** |
+| alerts that reached the phone | 992 of 994  **2 FAILED** |
 | calls made before delivery was recorded | 52 |
 | calls right | 865 of 1045 (83%) |
 | break-even needed | 80% |
@@ -62,8 +62,8 @@ three lucky wins should not rewrite the table.
 | grade | times |
 |---|---|
 | NONE (no disagreement) | 1055 |
-| GOOD | 1030 |
-| WEAK (50-70c) | 408 |
+| GOOD | 1031 |
+| WEAK (50-70c) | 407 |
 | BAD (cheap side) | 343 |
 | WEAK (small disagreement) | 171 |
 | BAD (last 5 min) | 17 |
@@ -76,6 +76,16 @@ three lucky wins should not rewrite the table.
 
 Leaned YES 1612 times, NO 1433 times. Over 63 days of history the
 split is 49.5% YES, so anything near half and half is normal.
+
+## Open right now
+
+| placed | contract | side | price | risking | to win |
+|---|---|---|---|---|---|
+| 22:04 | KXBTC15M-26DEC211715-15 | YES | 0.82 | $375.95 | $77.79 |
+
+These have been called but have not settled yet. A 15-minute
+contract takes about that long, plus a minute or two for Kalshi to
+publish the result, so this list is usually empty.
 
 ## Every call it has made
 
@@ -1125,7 +1135,7 @@ split is 49.5% YES, so anything near half and half is normal.
 | 11:34 | 2026-12-21 11:45 | NO | 0.84 | -175 | 11 | **wrong** | -393.60 | $3,498.80 |
 | 13:03 | 2026-12-21 13:15 | YES | 0.76 | +69 | 12 | RIGHT | +104.61 | $3,603.41 |
 | 21:04 | 2026-12-21 21:15 | YES | 0.83 | +119 | 11 | RIGHT | +69.51 | $3,672.92 |
-| 21:49 | 2026-12-21 22:00 | YES | 0.80 | +67 | 10 | RIGHT | +86.66 | $3,759.58 |
+| 21:49 | 2026-12-21 22:00 | YES | 0.80 | +67 | 10 | RIGHT | +86.67 | $3,759.59 |
 
 **The 11 rows above dated before 24 Aug 19:00 UTC may show a stale
 "BTC vs target".** Until then a contract first seen as a decline
