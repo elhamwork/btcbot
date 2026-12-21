@@ -37675,37 +37675,6 @@
    "settle_alert_detail": "HTTP 200"
   },
   {
-   "asked": "2026-11-08T18:45:27.425833+00:00",
-   "ticker": "KXBTC15M-26NOV081400-00",
-   "close_time": "2026-11-08T19:00:00Z",
-   "raw": 0.5152498956866824,
-   "p": 0.48094089285714287,
-   "side": "NO",
-   "price": 0.49,
-   "edge": 0.0290591071428572,
-   "grade": "BAD (cheap side)",
-   "mins": 14.5,
-   "spot": 75839.62,
-   "strike": 75837.64,
-   "dist": 1.98,
-   "vol": 0.000179,
-   "answered": false,
-   "outcome": 1,
-   "bet": null,
-   "cross_15": 1,
-   "cross_30": 6,
-   "move_5m": -0.000209,
-   "move_15m": 0.000274,
-   "move_60m": 0.002177,
-   "vol_ratio": 1.176,
-   "hour_utc": 18,
-   "spread": 0.01,
-   "bid_size": 5008.9,
-   "ask_size": 4479.98,
-   "volume": 17664.48,
-   "open_interest": 15210.42
-  },
-  {
    "asked": "2026-11-08T19:00:46.789966+00:00",
    "ticker": "KXBTC15M-26NOV081415-15",
    "close_time": "2026-11-08T19:15:00Z",
@@ -106655,7 +106624,7 @@
    "dist": 44.37,
    "vol": 0.000662,
    "answered": false,
-   "outcome": null,
+   "outcome": 0,
    "bet": null,
    "cross_15": 3,
    "cross_30": 3,
@@ -106669,6 +106638,37 @@
    "ask_size": 1243.59,
    "volume": 1018.02,
    "open_interest": 1018.02
+  },
+  {
+   "asked": "2026-12-21T17:45:06.317971+00:00",
+   "ticker": "KXBTC15M-26DEC211300-00",
+   "close_time": "2026-12-21T18:00:00Z",
+   "raw": 0.5637966205588802,
+   "p": 0.607869933481153,
+   "side": "YES",
+   "price": 0.52,
+   "edge": 0.08786993348115302,
+   "grade": "WEAK (50-70c)",
+   "mins": 14.9,
+   "spot": 44962.38,
+   "strike": 44941.16,
+   "dist": 21.22,
+   "vol": 0.000762,
+   "answered": false,
+   "outcome": null,
+   "bet": null,
+   "cross_15": 4,
+   "cross_30": 6,
+   "move_5m": -0.001988,
+   "move_15m": -0.000668,
+   "move_60m": -0.00522,
+   "vol_ratio": 1.18,
+   "hour_utc": 17,
+   "spread": 0.01,
+   "bid_size": 1668.69,
+   "ask_size": 1244.02,
+   "volume": 260.58,
+   "open_interest": 204.03
   }
  ],
  "bins_n": [
@@ -106685,7 +106685,7 @@
   543.0,
   420.0,
   295.0,
-  201.0,
+  202.0,
   107.0,
   57.0,
   36.0,
@@ -137337,26 +137337,6 @@
   ],
   "KXBTC15M-26DEC211245-45": [
    {
-    "mins": 11.18,
-    "side": "YES",
-    "qual": false
-   },
-   {
-    "mins": 10.93,
-    "side": "YES",
-    "qual": false
-   },
-   {
-    "mins": 10.67,
-    "side": "NO",
-    "qual": false
-   },
-   {
-    "mins": 10.42,
-    "side": "NO",
-    "qual": false
-   },
-   {
     "mins": 10.16,
     "side": "NO",
     "qual": false
@@ -137533,6 +137513,108 @@
    },
    {
     "mins": 1.18,
+    "side": "NO",
+    "qual": false
+   },
+   {
+    "mins": 0.92,
+    "side": "NO",
+    "qual": false
+   },
+   {
+    "mins": 0.67,
+    "side": "NO",
+    "qual": false
+   },
+   {
+    "mins": 0.41,
+    "side": "NO",
+    "qual": false
+   },
+   {
+    "mins": 0.15,
+    "side": "NO",
+    "qual": false
+   }
+  ],
+  "KXBTC15M-26DEC211300-00": [
+   {
+    "mins": 14.9,
+    "side": "YES",
+    "qual": false
+   },
+   {
+    "mins": 14.64,
+    "side": "YES",
+    "qual": false
+   },
+   {
+    "mins": 14.38,
+    "side": "YES",
+    "qual": false
+   },
+   {
+    "mins": 14.13,
+    "side": "YES",
+    "qual": false
+   },
+   {
+    "mins": 13.87,
+    "side": "YES",
+    "qual": false
+   },
+   {
+    "mins": 13.61,
+    "side": "YES",
+    "qual": false
+   },
+   {
+    "mins": 13.35,
+    "side": "YES",
+    "qual": false
+   },
+   {
+    "mins": 13.1,
+    "side": "YES",
+    "qual": false
+   },
+   {
+    "mins": 12.84,
+    "side": "YES",
+    "qual": false
+   },
+   {
+    "mins": 12.58,
+    "side": "YES",
+    "qual": false
+   },
+   {
+    "mins": 12.33,
+    "side": "YES",
+    "qual": false
+   },
+   {
+    "mins": 12.07,
+    "side": "YES",
+    "qual": false
+   },
+   {
+    "mins": 11.82,
+    "side": "YES",
+    "qual": false
+   },
+   {
+    "mins": 11.56,
+    "side": "NO",
+    "qual": false
+   },
+   {
+    "mins": 11.3,
+    "side": "NO",
+    "qual": false
+   },
+   {
+    "mins": 11.05,
     "side": "NO",
     "qual": false
    }
