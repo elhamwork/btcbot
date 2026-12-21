@@ -1,23 +1,23 @@
 # What the bot has learned
 
-Written 20 Dec 2026 10:28pm California time by `check.py --report`.
+Written 20 Dec 2026 10:34pm California time by `check.py --report`.
 
 ## The short version
 
 | | |
 |---|---|
-| **paper account** | **$3,409.06** (started $1,000, +240.9%) |
+| **paper account** | **$3,534.95** (started $1,000, +253.5%) |
 | best / worst it has been | $3,981.94 / $746.12 |
-| fees paid | $2,721.29 |
+| fees paid | $2,727.98 |
 | contracts looked at | 3038 |
 | of those, settled and learned from | 3037 |
 | actual calls (graded GOOD) | 1038 |
-| calls that have settled | 1037 |
+| calls that have settled | 1038 |
 | alerts that reached the phone | 984 of 986  **2 FAILED** |
 | calls made before delivery was recorded | 52 |
-| calls right | 858 of 1037 (83%) |
+| calls right | 859 of 1038 (83%) |
 | break-even needed | 80% |
-| paper P&L | +3.7% per dollar staked |
+| paper P&L | +3.8% per dollar staked |
 
 ## What it is actually learning
 
@@ -50,7 +50,7 @@ three lucky wins should not rewrite the table.
 | 55-60% | 0.605 | 0.609 | 420 (256 hit) | +0.004 |
 | 60-65% | 0.678 | 0.643 | 294 (188 hit) | -0.035 ** |
 | 65-70% | 0.738 | 0.708 | 199 (140 hit) | -0.030 ** |
-| 70-75% | 0.814 | 0.737 | 109 (78 hit) | -0.077 ** |
+| 70-75% | 0.814 | 0.739 | 110 (79 hit) | -0.075 ** |
 | 75-80% | 0.836 | 0.805 | 57 (45 hit) | -0.030 ** |
 | 80-85% | 0.885 | 0.902 | 36 (33 hit) | +0.017 |
 | 85-90% | 0.920 | 0.842 | 23 (17 hit) | -0.079 ** |
@@ -61,10 +61,10 @@ three lucky wins should not rewrite the table.
 
 | grade | times |
 |---|---|
-| NONE (no disagreement) | 1064 |
+| NONE (no disagreement) | 1063 |
 | GOOD | 1023 |
 | WEAK (50-70c) | 404 |
-| BAD (cheap side) | 342 |
+| BAD (cheap side) | 343 |
 | WEAK (small disagreement) | 164 |
 | BAD (last 5 min) | 18 |
 | ALMOST (not confirmed yet) | 15 |
@@ -74,18 +74,8 @@ three lucky wins should not rewrite the table.
 | REVENGE (50% of bank, market at 95c after a loss) | 1 |
 | REVENGE (50% of bank, market at 97c after a loss) | 1 |
 
-Leaned YES 1595 times, NO 1443 times. Over 63 days of history the
+Leaned YES 1596 times, NO 1442 times. Over 63 days of history the
 split is 49.5% YES, so anything near half and half is normal.
-
-## Open right now
-
-| placed | contract | side | price | risking | to win |
-|---|---|---|---|---|---|
-| 06:17 | KXBTC15M-26DEC210130-30 | YES | 0.72 | $340.91 | $125.89 |
-
-These have been called but have not settled yet. A 15-minute
-contract takes about that long, plus a minute or two for Kalshi to
-publish the result, so this list is usually empty.
 
 ## Every call it has made
 
@@ -1128,6 +1118,7 @@ publish the result, so this list is usually empty.
 | 23:48 | 2026-12-20 00:00 | NO | 0.72 | -35 | 11 | RIGHT | +132.67 | $3,725.50 |
 | 04:49 | 2026-12-20 05:00 | YES | 0.85 | +79 | 10 | **wrong** | -376.47 | $3,349.03 |
 | 13:03 | 2026-12-20 13:15 | YES | 0.84 | +71 | 11 | RIGHT | +60.03 | $3,409.06 |
+| 06:17 | 2026-12-21 06:30 | YES | 0.72 | +54 | 13 | RIGHT | +125.89 | $3,534.95 |
 
 **The 11 rows above dated before 24 Aug 19:00 UTC may show a stale
 "BTC vs target".** Until then a contract first seen as a decline
@@ -1330,7 +1321,7 @@ the bot being unlucky, and one with a big gap is it being wrong.
 
 | | n | avg price | avg edge | avg min left |
 |---|---|---|---|---|
-| won | 858 | 0.80 | 11% | 11 |
+| won | 859 | 0.80 | 11% | 11 |
 | lost | 179 | 0.78 | 12% | 11 |
 
 **Read this as a thermometer, not a filter.** A rule fitted to
