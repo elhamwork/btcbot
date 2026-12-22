@@ -1,6 +1,6 @@
 # What the bot has learned
 
-Written 22 Dec 2026 3:03pm California time by `check.py --report`.
+Written 22 Dec 2026 3:08pm California time by `check.py --report`.
 
 ## The short version
 
@@ -11,9 +11,9 @@ Written 22 Dec 2026 3:03pm California time by `check.py --report`.
 | fees paid | $2,832.78 |
 | contracts looked at | 3057 |
 | of those, settled and learned from | 3056 |
-| actual calls (graded GOOD) | 1057 |
+| actual calls (graded GOOD) | 1058 |
 | calls that have settled | 1057 |
-| alerts that reached the phone | 1003 of 1005  **2 FAILED** |
+| alerts that reached the phone | 1004 of 1006  **2 FAILED** |
 | calls made before delivery was recorded | 52 |
 | calls right | 873 of 1057 (83%) |
 | break-even needed | 80% |
@@ -40,7 +40,7 @@ three lucky wins should not rewrite the table.
 | 5-10% | 0.044 | 0.062 | 7 (1 hit) | +0.019 |
 | 10-15% | 0.071 | 0.082 | 8 (1 hit) | +0.011 |
 | 15-20% | 0.167 | 0.240 | 20 (7 hit) | +0.073 ** |
-| 20-25% | 0.178 | 0.184 | 37 (7 hit) | +0.006 |
+| 20-25% | 0.178 | 0.172 | 36 (6 hit) | -0.006 |
 | 25-30% | 0.238 | 0.298 | 71 (23 hit) | +0.061 ** |
 | 30-35% | 0.286 | 0.316 | 108 (35 hit) | +0.030 ** |
 | 35-40% | 0.354 | 0.319 | 204 (64 hit) | -0.035 ** |
@@ -61,8 +61,8 @@ three lucky wins should not rewrite the table.
 
 | grade | times |
 |---|---|
-| GOOD | 1042 |
-| NONE (no disagreement) | 1022 |
+| GOOD | 1043 |
+| NONE (no disagreement) | 1021 |
 | WEAK (50-70c) | 430 |
 | BAD (cheap side) | 347 |
 | WEAK (small disagreement) | 177 |
@@ -76,6 +76,16 @@ three lucky wins should not rewrite the table.
 
 Leaned YES 1636 times, NO 1421 times. Over 63 days of history the
 split is 49.5% YES, so anything near half and half is normal.
+
+## Open right now
+
+| placed | contract | side | price | risking | to win |
+|---|---|---|---|---|---|
+| 23:04 | KXBTC15M-26DEC221815-15 | NO | 0.84 | $304.41 | $54.57 |
+
+These have been called but have not settled yet. A 15-minute
+contract takes about that long, plus a minute or two for Kalshi to
+publish the result, so this list is usually empty.
 
 ## Every call it has made
 
