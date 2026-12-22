@@ -106275,8 +106275,8 @@
    "call_alert": true,
    "call_alert_detail": "HTTP 200",
    "correct": true,
-   "paid": 69.51,
-   "bank_after": 3672.92,
+   "paid": 69.47,
+   "bank_after": 3672.88,
    "settle_alert": true,
    "settle_alert_detail": "HTTP 200"
   },
@@ -106364,7 +106364,7 @@
     "contracts": 459.1,
     "fee": 5.15,
     "to_win": 86.67,
-    "bank_before": 3672.92
+    "bank_before": 3672.88
    },
    "cross_15": 4,
    "cross_30": 6,
@@ -106381,8 +106381,8 @@
    "call_alert": true,
    "call_alert_detail": "HTTP 200",
    "correct": true,
-   "paid": 86.67,
-   "bank_after": 3759.59,
+   "paid": 86.66,
+   "bank_after": 3759.54,
    "settle_alert": true,
    "settle_alert_detail": "HTTP 200"
   },
@@ -106404,11 +106404,11 @@
    "answered": true,
    "outcome": 1,
    "bet": {
-    "stake": 375.96,
+    "stake": 375.95,
     "contracts": 458.5,
     "fee": 4.74,
     "to_win": 77.79,
-    "bank_before": 3759.59
+    "bank_before": 3759.54
    },
    "cross_15": 1,
    "cross_30": 1,
@@ -106425,8 +106425,8 @@
    "call_alert": true,
    "call_alert_detail": "HTTP 200",
    "correct": true,
-   "paid": 77.79,
-   "bank_after": 3837.38,
+   "paid": 77.81,
+   "bank_after": 3837.35,
    "settle_alert": true,
    "settle_alert_detail": "HTTP 200"
   },
@@ -106576,7 +106576,7 @@
     "contracts": 485.7,
     "fee": 5.65,
     "to_win": 96.36,
-    "bank_before": 3837.38
+    "bank_before": 3837.35
    },
    "cross_15": 6,
    "cross_30": 6,
@@ -106594,7 +106594,7 @@
    "call_alert_detail": "HTTP 200",
    "correct": false,
    "paid": -389.39,
-   "bank_after": 3447.99,
+   "bank_after": 3447.96,
    "settle_alert": true,
    "settle_alert_detail": "HTTP 200"
   },
@@ -106620,7 +106620,7 @@
     "contracts": 453.7,
     "fee": 5.8,
     "to_win": 103.08,
-    "bank_before": 3447.99
+    "bank_before": 3447.96
    },
    "cross_15": 1,
    "cross_30": 1,
@@ -106638,7 +106638,7 @@
    "call_alert_detail": "HTTP 200",
    "correct": false,
    "paid": -350.6,
-   "bank_after": 3097.39,
+   "bank_after": 3097.36,
    "settle_alert": true,
    "settle_alert_detail": "HTTP 200"
   },
@@ -106892,23 +106892,23 @@
   }
  ],
  "bins_n": [
-  11.0,
+  12.0,
   7.0,
   8.0,
   20.0,
   37.0,
-  72.0,
+  73.0,
   110.0,
   204.0,
   301.0,
-  562.0,
-  537.0,
-  428.0,
-  297.0,
+  566.0,
+  545.0,
+  429.0,
+  299.0,
   202.0,
-  106.0,
-  56.0,
-  34.0,
+  107.0,
+  57.0,
+  36.0,
   23.0,
   16.0,
   10.0
@@ -106923,14 +106923,14 @@
   33.0,
   64.0,
   109.0,
-  234.0,
-  289.0,
+  236.0,
+  291.0,
   262.0,
-  188.0,
+  189.0,
   142.0,
-  78.0,
-  44.0,
-  32.0,
+  79.0,
+  45.0,
+  33.0,
   17.0,
   14.0,
   7.0
@@ -144021,31 +144021,6 @@
   ],
   "KXBTC15M-26DEC212045-45": [
    {
-    "mins": 14.72,
-    "side": "NO",
-    "qual": false
-   },
-   {
-    "mins": 14.46,
-    "side": "YES",
-    "qual": false
-   },
-   {
-    "mins": 14.2,
-    "side": "NO",
-    "qual": false
-   },
-   {
-    "mins": 13.94,
-    "side": "NO",
-    "qual": false
-   },
-   {
-    "mins": 13.68,
-    "side": "NO",
-    "qual": false
-   },
-   {
     "mins": 13.42,
     "side": "NO",
     "qual": false
@@ -144184,11 +144159,71 @@
     "mins": 6.48,
     "side": "NO",
     "qual": false
+   },
+   {
+    "mins": 6.23,
+    "side": "NO",
+    "qual": false
+   },
+   {
+    "mins": 5.97,
+    "side": "NO",
+    "qual": false
+   },
+   {
+    "mins": 5.71,
+    "side": "NO",
+    "qual": false
+   },
+   {
+    "mins": 5.45,
+    "side": "NO",
+    "qual": false
+   },
+   {
+    "mins": 5.19,
+    "side": "YES",
+    "qual": false
+   },
+   {
+    "mins": 4.94,
+    "side": "NO",
+    "qual": false
+   },
+   {
+    "mins": 4.68,
+    "side": "YES",
+    "qual": false
+   },
+   {
+    "mins": 4.42,
+    "side": "YES",
+    "qual": false
+   },
+   {
+    "mins": 4.17,
+    "side": "YES",
+    "qual": false
+   },
+   {
+    "mins": 3.91,
+    "side": "NO",
+    "qual": false
+   },
+   {
+    "mins": 3.66,
+    "side": "NO",
+    "qual": false
+   },
+   {
+    "mins": 3.4,
+    "side": "NO",
+    "qual": false
    }
   ]
  },
  "bank": {
-  "cash": 3097.39,
+  "cash": 3097.36,
   "start": 1000.0,
   "peak": 3981.94,
   "low": 746.12,
@@ -144236,11 +144271,6 @@
   "KXBTC15M-26DEC210615-15",
   "KXBTC15M-26DEC210645-45",
   "KXBTC15M-26DEC210815-15",
-  "KXBTC15M-26DEC211615-15",
-  "KXBTC15M-26DEC211700-00",
-  "KXBTC15M-26DEC211715-15",
-  "KXBTC15M-26DEC211830-30",
-  "KXBTC15M-26DEC211845-45",
   "KXBTC15M-26NOV010100EST-00",
   "KXBTC15M-26NOV010145-45",
   "KXBTC15M-26NOV010215-15",
@@ -144395,6 +144425,11 @@
   "KXBTC15M-26OCT311630-30",
   "KXBTC15M-26OCT311900-00",
   "KXBTC15M-26OCT312015-15",
-  "KXBTC15M-26OCT312215-15"
+  "KXBTC15M-26OCT312215-15",
+  "KXBTC15M-26DEC211615-15",
+  "KXBTC15M-26DEC211700-00",
+  "KXBTC15M-26DEC211715-15",
+  "KXBTC15M-26DEC211830-30",
+  "KXBTC15M-26DEC211845-45"
  ]
 }
