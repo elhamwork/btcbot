@@ -107227,7 +107227,7 @@
    "dist": 92.93,
    "vol": 0.000342,
    "answered": true,
-   "outcome": null,
+   "outcome": 1,
    "bet": {
     "stake": 298.65,
     "contracts": 359.8,
@@ -107248,7 +107248,12 @@
    "volume": 565717.33,
    "open_interest": 277641.83,
    "call_alert": true,
-   "call_alert_detail": "HTTP 200"
+   "call_alert_detail": "HTTP 200",
+   "correct": true,
+   "paid": 57.61,
+   "bank_after": 3044.11,
+   "settle_alert": true,
+   "settle_alert_detail": "HTTP 200"
   },
   {
    "asked": "2026-12-22T18:45:11.708758+00:00",
@@ -107295,7 +107300,7 @@
   569.0,
   533.0,
   432.0,
-  299.0,
+  300.0,
   201.0,
   107.0,
   56.0,
@@ -107317,7 +107322,7 @@
   236.0,
   287.0,
   264.0,
-  187.0,
+  188.0,
   142.0,
   79.0,
   44.0,
@@ -137981,16 +137986,116 @@
     "mins": 13.28,
     "side": "NO",
     "qual": false
+   },
+   {
+    "mins": 13.02,
+    "side": "NO",
+    "qual": false
+   },
+   {
+    "mins": 12.76,
+    "side": "YES",
+    "qual": false
+   },
+   {
+    "mins": 12.51,
+    "side": "NO",
+    "qual": false
+   },
+   {
+    "mins": 12.25,
+    "side": "NO",
+    "qual": false
+   },
+   {
+    "mins": 12.0,
+    "side": "YES",
+    "qual": false
+   },
+   {
+    "mins": 11.75,
+    "side": "YES",
+    "qual": false
+   },
+   {
+    "mins": 11.49,
+    "side": "YES",
+    "qual": false
+   },
+   {
+    "mins": 11.23,
+    "side": "YES",
+    "qual": false
+   },
+   {
+    "mins": 10.98,
+    "side": "YES",
+    "qual": false
+   },
+   {
+    "mins": 10.73,
+    "side": "YES",
+    "qual": false
+   },
+   {
+    "mins": 10.47,
+    "side": "YES",
+    "qual": false
+   },
+   {
+    "mins": 10.21,
+    "side": "YES",
+    "qual": false
+   },
+   {
+    "mins": 9.96,
+    "side": "YES",
+    "qual": false
+   },
+   {
+    "mins": 9.7,
+    "side": "YES",
+    "qual": false
+   },
+   {
+    "mins": 9.45,
+    "side": "YES",
+    "qual": false
+   },
+   {
+    "mins": 9.19,
+    "side": "NO",
+    "qual": false
+   },
+   {
+    "mins": 8.94,
+    "side": "NO",
+    "qual": false
+   },
+   {
+    "mins": 8.68,
+    "side": "NO",
+    "qual": false
+   },
+   {
+    "mins": 8.43,
+    "side": "NO",
+    "qual": false
+   },
+   {
+    "mins": 8.17,
+    "side": "NO",
+    "qual": false
    }
   ]
  },
  "bank": {
-  "cash": 2986.5,
+  "cash": 3044.11,
   "start": 1000.0,
   "peak": 3981.94,
   "low": 746.12,
-  "settled": 1056,
-  "fees": 2829.22
+  "settled": 1057,
+  "fees": 2832.78
  },
  "alerted": [
   "KXBTC15M-26DEC161715-15",
