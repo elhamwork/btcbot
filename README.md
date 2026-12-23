@@ -11,7 +11,7 @@ prices and sends notifications.
 
 ## Live paper account
 
-**$3,778.13** &nbsp; +277.8% since $1,000 &nbsp;&middot;&nbsp; updated 23 Dec 12:23pm California time
+**$3,778.14** &nbsp; +277.8% since $1,000 &nbsp;&middot;&nbsp; updated 23 Dec 12:24pm California time
 
 | calls settled | won / lost | win rate | break-even it must beat |
 |---|---|---|---|
@@ -23,9 +23,9 @@ Best $3,981.94, worst $746.12, fees paid $2,876.53.
 
 | closed | result | paid | account after | side | price |
 |---|---|---|---|---|---|
-| 23 Dec 12:15pm | won | +76.57 | $3,778.13 | YES | 0.82 |
-| 23 Dec 11:45am | won | +96.09 | $3,701.56 | YES | 0.78 |
-| 23 Dec 11:15am | won | +99.12 | $3,605.47 | YES | 0.77 |
+| 23 Dec 12:15pm | won | +76.58 | $3,778.14 | YES | 0.82 |
+| 23 Dec 11:45am | won | +96.13 | $3,701.56 | YES | 0.78 |
+| 23 Dec 11:15am | won | +99.08 | $3,605.43 | YES | 0.77 |
 | 23 Dec 7:30am | won | +40.17 | $3,506.35 | NO | 0.89 |
 | 23 Dec 6:45am | won | +65.60 | $3,466.18 | NO | 0.83 |
 | 22 Dec 10:00pm | won | +109.64 | $3,400.58 | YES | 0.74 |
