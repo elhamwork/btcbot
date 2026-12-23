@@ -1,6 +1,6 @@
 # What the bot has learned
 
-Written 22 Dec 2026 9:48pm California time by `check.py --report`.
+Written 22 Dec 2026 9:53pm California time by `check.py --report`.
 
 ## The short version
 
@@ -11,9 +11,9 @@ Written 22 Dec 2026 9:48pm California time by `check.py --report`.
 | fees paid | $2,847.94 |
 | contracts looked at | 3061 |
 | of those, settled and learned from | 3060 |
-| actual calls (graded GOOD) | 1061 |
+| actual calls (graded GOOD) | 1062 |
 | calls that have settled | 1061 |
-| alerts that reached the phone | 1007 of 1009  **2 FAILED** |
+| alerts that reached the phone | 1008 of 1010  **2 FAILED** |
 | calls made before delivery was recorded | 52 |
 | calls right | 877 of 1061 (83%) |
 | break-even needed | 80% |
@@ -45,7 +45,7 @@ three lucky wins should not rewrite the table.
 | 30-35% | 0.286 | 0.306 | 106 (33 hit) | +0.020 ** |
 | 35-40% | 0.354 | 0.316 | 203 (63 hit) | -0.038 ** |
 | 40-45% | 0.384 | 0.375 | 305 (114 hit) | -0.010 |
-| 45-50% | 0.497 | 0.418 | 572 (237 hit) | -0.078 ** |
+| 45-50% | 0.497 | 0.419 | 571 (237 hit) | -0.078 ** |
 | 50-55% | 0.558 | 0.544 | 538 (292 hit) | -0.014 |
 | 55-60% | 0.605 | 0.613 | 429 (263 hit) | +0.008 |
 | 60-65% | 0.678 | 0.629 | 303 (189 hit) | -0.049 ** |
@@ -61,8 +61,8 @@ three lucky wins should not rewrite the table.
 
 | grade | times |
 |---|---|
-| GOOD | 1046 |
-| NONE (no disagreement) | 1016 |
+| GOOD | 1047 |
+| NONE (no disagreement) | 1015 |
 | WEAK (50-70c) | 434 |
 | BAD (cheap side) | 351 |
 | WEAK (small disagreement) | 176 |
@@ -74,8 +74,18 @@ three lucky wins should not rewrite the table.
 | REVENGE (50% of bank, market at 95c after a loss) | 1 |
 | REVENGE (50% of bank, market at 97c after a loss) | 1 |
 
-Leaned YES 1646 times, NO 1415 times. Over 63 days of history the
+Leaned YES 1647 times, NO 1414 times. Over 63 days of history the
 split is 49.5% YES, so anything near half and half is normal.
+
+## Open right now
+
+| placed | contract | side | price | risking | to win |
+|---|---|---|---|---|---|
+| 05:49 | KXBTC15M-26DEC230100-00 | YES | 0.74 | $329.09 | $109.64 |
+
+These have been called but have not settled yet. A 15-minute
+contract takes about that long, plus a minute or two for Kalshi to
+publish the result, so this list is usually empty.
 
 ## Every call it has made
 
