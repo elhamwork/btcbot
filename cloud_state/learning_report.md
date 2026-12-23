@@ -1,6 +1,6 @@
 # What the bot has learned
 
-Written 23 Dec 2026 6:32am California time by `check.py --report`.
+Written 23 Dec 2026 6:35am California time by `check.py --report`.
 
 ## The short version
 
@@ -11,9 +11,9 @@ Written 23 Dec 2026 6:32am California time by `check.py --report`.
 | fees paid | $2,853.93 |
 | contracts looked at | 3062 |
 | of those, settled and learned from | 3061 |
-| actual calls (graded GOOD) | 1062 |
+| actual calls (graded GOOD) | 1063 |
 | calls that have settled | 1062 |
-| alerts that reached the phone | 1008 of 1010  **2 FAILED** |
+| alerts that reached the phone | 1009 of 1011  **2 FAILED** |
 | calls made before delivery was recorded | 52 |
 | calls right | 878 of 1062 (83%) |
 | break-even needed | 80% |
@@ -43,14 +43,14 @@ three lucky wins should not rewrite the table.
 | 20-25% | 0.178 | 0.199 | 37 (8 hit) | +0.021 ** |
 | 25-30% | 0.238 | 0.287 | 68 (21 hit) | +0.049 ** |
 | 30-35% | 0.286 | 0.303 | 107 (33 hit) | +0.018 |
-| 35-40% | 0.354 | 0.306 | 204 (61 hit) | -0.048 ** |
+| 35-40% | 0.354 | 0.309 | 205 (62 hit) | -0.045 ** |
 | 40-45% | 0.384 | 0.380 | 311 (118 hit) | -0.005 |
-| 45-50% | 0.497 | 0.421 | 566 (236 hit) | -0.076 ** |
-| 50-55% | 0.558 | 0.539 | 537 (289 hit) | -0.018 |
-| 55-60% | 0.605 | 0.617 | 432 (267 hit) | +0.012 |
+| 45-50% | 0.497 | 0.422 | 570 (238 hit) | -0.075 ** |
+| 50-55% | 0.558 | 0.541 | 543 (293 hit) | -0.017 |
+| 55-60% | 0.605 | 0.616 | 433 (267 hit) | +0.011 |
 | 60-65% | 0.678 | 0.629 | 303 (189 hit) | -0.049 ** |
-| 65-70% | 0.738 | 0.711 | 201 (142 hit) | -0.027 ** |
-| 70-75% | 0.814 | 0.751 | 105 (77 hit) | -0.063 ** |
+| 65-70% | 0.738 | 0.707 | 202 (142 hit) | -0.030 ** |
+| 70-75% | 0.814 | 0.755 | 107 (79 hit) | -0.059 ** |
 | 75-80% | 0.836 | 0.801 | 55 (43 hit) | -0.035 ** |
 | 80-85% | 0.885 | 0.915 | 34 (32 hit) | +0.030 ** |
 | 85-90% | 0.920 | 0.847 | 25 (19 hit) | -0.073 ** |
@@ -61,8 +61,8 @@ three lucky wins should not rewrite the table.
 
 | grade | times |
 |---|---|
-| GOOD | 1047 |
-| NONE (no disagreement) | 1005 |
+| GOOD | 1048 |
+| NONE (no disagreement) | 1004 |
 | WEAK (50-70c) | 444 |
 | BAD (cheap side) | 348 |
 | WEAK (small disagreement) | 180 |
@@ -74,8 +74,18 @@ three lucky wins should not rewrite the table.
 | REVENGE (50% of bank, market at 95c after a loss) | 1 |
 | REVENGE (50% of bank, market at 97c after a loss) | 1 |
 
-Leaned YES 1653 times, NO 1409 times. Over 63 days of history the
+Leaned YES 1652 times, NO 1410 times. Over 63 days of history the
 split is 49.5% YES, so anything near half and half is normal.
+
+## Open right now
+
+| placed | contract | side | price | risking | to win |
+|---|---|---|---|---|---|
+| 14:33 | KXBTC15M-26DEC230945-45 | NO | 0.83 | $340.06 | $65.60 |
+
+These have been called but have not settled yet. A 15-minute
+contract takes about that long, plus a minute or two for Kalshi to
+publish the result, so this list is usually empty.
 
 ## Every call it has made
 
