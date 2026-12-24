@@ -1,6 +1,6 @@
 # What the bot has learned
 
-Written 24 Dec 2026 1:47pm California time by `check.py --report`.
+Written 24 Dec 2026 1:52pm California time by `check.py --report`.
 
 ## The short version
 
@@ -11,9 +11,9 @@ Written 24 Dec 2026 1:47pm California time by `check.py --report`.
 | fees paid | $2,909.49 |
 | contracts looked at | 3074 |
 | of those, settled and learned from | 3073 |
-| actual calls (graded GOOD) | 1074 |
+| actual calls (graded GOOD) | 1075 |
 | calls that have settled | 1074 |
-| alerts that reached the phone | 1018 of 1022  **4 FAILED** |
+| alerts that reached the phone | 1019 of 1023  **4 FAILED** |
 | calls made before delivery was recorded | 52 |
 | calls right | 887 of 1074 (83%) |
 | break-even needed | 80% |
@@ -61,9 +61,9 @@ three lucky wins should not rewrite the table.
 
 | grade | times |
 |---|---|
-| GOOD | 1059 |
+| GOOD | 1060 |
 | NONE (no disagreement) | 981 |
-| WEAK (50-70c) | 457 |
+| WEAK (50-70c) | 456 |
 | BAD (cheap side) | 348 |
 | WEAK (small disagreement) | 187 |
 | ALMOST (not confirmed yet) | 18 |
@@ -76,6 +76,16 @@ three lucky wins should not rewrite the table.
 
 Leaned YES 1681 times, NO 1393 times. Over 63 days of history the
 split is 49.5% YES, so anything near half and half is normal.
+
+## Open right now
+
+| placed | contract | side | price | risking | to win |
+|---|---|---|---|---|---|
+| 21:49 | KXBTC15M-26DEC241700-00 | YES | 0.79 | $302.50 | $75.96 |
+
+These have been called but have not settled yet. A 15-minute
+contract takes about that long, plus a minute or two for Kalshi to
+publish the result, so this list is usually empty.
 
 ## Every call it has made
 
