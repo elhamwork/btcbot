@@ -1,6 +1,6 @@
 # What the bot has learned
 
-Written 23 Dec 2026 6:48pm California time by `check.py --report`.
+Written 23 Dec 2026 6:53pm California time by `check.py --report`.
 
 ## The short version
 
@@ -11,9 +11,9 @@ Written 23 Dec 2026 6:48pm California time by `check.py --report`.
 | fees paid | $2,888.27 |
 | contracts looked at | 3069 |
 | of those, settled and learned from | 3068 |
-| actual calls (graded GOOD) | 1069 |
+| actual calls (graded GOOD) | 1070 |
 | calls that have settled | 1069 |
-| alerts that reached the phone | 1015 of 1017  **2 FAILED** |
+| alerts that reached the phone | 1016 of 1018  **2 FAILED** |
 | calls made before delivery was recorded | 52 |
 | calls right | 883 of 1069 (83%) |
 | break-even needed | 80% |
@@ -48,7 +48,7 @@ three lucky wins should not rewrite the table.
 | 45-50% | 0.497 | 0.424 | 567 (238 hit) | -0.073 ** |
 | 50-55% | 0.558 | 0.534 | 541 (288 hit) | -0.024 ** |
 | 55-60% | 0.605 | 0.623 | 434 (271 hit) | +0.018 |
-| 60-65% | 0.678 | 0.638 | 301 (191 hit) | -0.040 ** |
+| 60-65% | 0.678 | 0.640 | 300 (191 hit) | -0.038 ** |
 | 65-70% | 0.738 | 0.714 | 200 (142 hit) | -0.024 ** |
 | 70-75% | 0.814 | 0.751 | 105 (77 hit) | -0.063 ** |
 | 75-80% | 0.836 | 0.785 | 58 (44 hit) | -0.051 ** |
@@ -61,10 +61,10 @@ three lucky wins should not rewrite the table.
 
 | grade | times |
 |---|---|
-| GOOD | 1054 |
+| GOOD | 1055 |
 | NONE (no disagreement) | 995 |
 | WEAK (50-70c) | 446 |
-| BAD (cheap side) | 349 |
+| BAD (cheap side) | 348 |
 | WEAK (small disagreement) | 184 |
 | ALMOST (not confirmed yet) | 17 |
 | BAD (last 5 min) | 16 |
@@ -76,6 +76,16 @@ three lucky wins should not rewrite the table.
 
 Leaned YES 1669 times, NO 1400 times. Over 63 days of history the
 split is 49.5% YES, so anything near half and half is normal.
+
+## Open right now
+
+| placed | contract | side | price | risking | to win |
+|---|---|---|---|---|---|
+| 02:49 | KXBTC15M-26DEC232200-00 | YES | 0.78 | $304.94 | $81.31 |
+
+These have been called but have not settled yet. A 15-minute
+contract takes about that long, plus a minute or two for Kalshi to
+publish the result, so this list is usually empty.
 
 ## Every call it has made
 
