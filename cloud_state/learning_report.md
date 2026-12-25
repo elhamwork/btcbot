@@ -1,12 +1,12 @@
 # What the bot has learned
 
-Written 24 Dec 2026 6:00pm California time by `check.py --report`.
+Written 24 Dec 2026 6:04pm California time by `check.py --report`.
 
 ## The short version
 
 | | |
 |---|---|
-| **paper account** | **$3,273.58** (started $1,000, +227.4%) |
+| **paper account** | **$3,273.66** (started $1,000, +227.4%) |
 | best / worst it has been | $3,981.94 / $746.12 |
 | fees paid | $2,923.85 |
 | contracts looked at | 3077 |
@@ -41,17 +41,17 @@ three lucky wins should not rewrite the table.
 | 10-15% | 0.071 | 0.085 | 7 (1 hit) | +0.014 |
 | 15-20% | 0.167 | 0.226 | 23 (7 hit) | +0.060 ** |
 | 20-25% | 0.178 | 0.226 | 38 (10 hit) | +0.047 ** |
-| 25-30% | 0.238 | 0.269 | 67 (19 hit) | +0.032 ** |
+| 25-30% | 0.238 | 0.277 | 68 (20 hit) | +0.039 ** |
 | 30-35% | 0.286 | 0.287 | 108 (31 hit) | +0.001 |
-| 35-40% | 0.354 | 0.322 | 208 (66 hit) | -0.032 ** |
+| 35-40% | 0.354 | 0.317 | 212 (66 hit) | -0.037 ** |
 | 40-45% | 0.384 | 0.384 | 315 (121 hit) | -0.000 |
-| 45-50% | 0.497 | 0.427 | 564 (239 hit) | -0.069 ** |
-| 50-55% | 0.558 | 0.536 | 546 (292 hit) | -0.022 ** |
-| 55-60% | 0.605 | 0.623 | 428 (267 hit) | +0.018 |
-| 60-65% | 0.678 | 0.643 | 297 (190 hit) | -0.035 ** |
+| 45-50% | 0.497 | 0.425 | 567 (239 hit) | -0.071 ** |
+| 50-55% | 0.558 | 0.536 | 550 (294 hit) | -0.022 ** |
+| 55-60% | 0.605 | 0.626 | 435 (273 hit) | +0.021 ** |
+| 60-65% | 0.678 | 0.646 | 302 (194 hit) | -0.032 ** |
 | 65-70% | 0.738 | 0.712 | 199 (141 hit) | -0.025 ** |
-| 70-75% | 0.814 | 0.755 | 107 (79 hit) | -0.059 ** |
-| 75-80% | 0.836 | 0.774 | 58 (43 hit) | -0.062 ** |
+| 70-75% | 0.814 | 0.757 | 108 (80 hit) | -0.057 ** |
+| 75-80% | 0.836 | 0.776 | 59 (44 hit) | -0.060 ** |
 | 80-85% | 0.885 | 0.902 | 36 (33 hit) | +0.017 |
 | 85-90% | 0.920 | 0.847 | 25 (19 hit) | -0.073 ** |
 | 90-95% | 0.953 | 0.926 | 16 (14 hit) | -0.027 ** |
@@ -62,8 +62,8 @@ three lucky wins should not rewrite the table.
 | grade | times |
 |---|---|
 | GOOD | 1062 |
-| NONE (no disagreement) | 978 |
-| WEAK (50-70c) | 457 |
+| NONE (no disagreement) | 977 |
+| WEAK (50-70c) | 458 |
 | BAD (cheap side) | 351 |
 | WEAK (small disagreement) | 187 |
 | ALMOST (not confirmed yet) | 18 |
@@ -74,7 +74,7 @@ three lucky wins should not rewrite the table.
 | REVENGE (50% of bank, market at 95c after a loss) | 1 |
 | REVENGE (50% of bank, market at 97c after a loss) | 1 |
 
-Leaned YES 1684 times, NO 1393 times. Over 63 days of history the
+Leaned YES 1685 times, NO 1392 times. Over 63 days of history the
 split is 49.5% YES, so anything near half and half is normal.
 
 ## Every call it has made
@@ -1155,9 +1155,9 @@ split is 49.5% YES, so anything near half and half is normal.
 | 14:04 | 2026-12-24 14:15 | NO | 0.84 | -94 | 10 | RIGHT | +50.42 | $2,863.18 |
 | 14:49 | 2026-12-24 15:00 | YES | 0.82 | +170 | 11 | RIGHT | +59.24 | $2,922.42 |
 | 16:47 | 2026-12-24 17:00 | YES | 0.73 | +122 | 12 | RIGHT | +102.56 | $3,024.98 |
-| 21:49 | 2026-12-24 22:00 | YES | 0.79 | +74 | 10 | RIGHT | +75.96 | $3,100.94 |
-| 00:04 | 2026-12-25 00:15 | NO | 0.78 | -88 | 11 | RIGHT | +82.68 | $3,183.62 |
-| 01:04 | 2026-12-25 01:15 | YES | 0.77 | +84 | 10 | RIGHT | +89.96 | $3,273.58 |
+| 21:49 | 2026-12-24 22:00 | YES | 0.79 | +74 | 10 | RIGHT | +75.95 | $3,100.93 |
+| 00:04 | 2026-12-25 00:15 | NO | 0.78 | -88 | 11 | RIGHT | +82.73 | $3,183.66 |
+| 01:04 | 2026-12-25 01:15 | YES | 0.77 | +84 | 10 | RIGHT | +90.00 | $3,273.66 |
 
 **The 11 rows above dated before 24 Aug 19:00 UTC may show a stale
 "BTC vs target".** Until then a contract first seen as a decline
