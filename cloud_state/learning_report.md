@@ -1,23 +1,23 @@
 # What the bot has learned
 
-Written 24 Dec 2026 6:42pm California time by `check.py --report`.
+Written 24 Dec 2026 6:47pm California time by `check.py --report`.
 
 ## The short version
 
 | | |
 |---|---|
-| **paper account** | **$3,273.58** (started $1,000, +227.4%) |
+| **paper account** | **$2,941.17** (started $1,000, +194.1%) |
 | best / worst it has been | $3,981.94 / $746.12 |
-| fees paid | $2,923.85 |
-| contracts looked at | 3077 |
-| of those, settled and learned from | 3076 |
+| fees paid | $2,928.90 |
+| contracts looked at | 3078 |
+| of those, settled and learned from | 3077 |
 | actual calls (graded GOOD) | 1078 |
-| calls that have settled | 1077 |
+| calls that have settled | 1078 |
 | alerts that reached the phone | 1022 of 1026  **4 FAILED** |
 | calls made before delivery was recorded | 52 |
-| calls right | 890 of 1077 (83%) |
+| calls right | 890 of 1078 (83%) |
 | break-even needed | 80% |
-| paper P&L | +3.7% per dollar staked |
+| paper P&L | +3.6% per dollar staked |
 
 ## What it is actually learning
 
@@ -28,7 +28,7 @@ bot a better forecaster than Kalshi -- measured over 63 days, Kalshi's
 own price is the better forecast. The bot's only claim is a narrow
 band where its disagreement with Kalshi has been worth something.
 
-The 63-day study is worth 30 observations per row below. So 3076 live
+The 63-day study is worth 30 observations per row below. So 3077 live
 results spread over 20 rows moves things very little, on purpose --
 three lucky wins should not rewrite the table.
 
@@ -47,7 +47,7 @@ three lucky wins should not rewrite the table.
 | 40-45% | 0.384 | 0.384 | 315 (121 hit) | -0.000 |
 | 45-50% | 0.497 | 0.427 | 564 (239 hit) | -0.069 ** |
 | 50-55% | 0.558 | 0.537 | 545 (292 hit) | -0.021 ** |
-| 55-60% | 0.605 | 0.622 | 430 (268 hit) | +0.017 |
+| 55-60% | 0.605 | 0.621 | 431 (268 hit) | +0.016 |
 | 60-65% | 0.678 | 0.643 | 297 (190 hit) | -0.035 ** |
 | 65-70% | 0.738 | 0.712 | 199 (141 hit) | -0.025 ** |
 | 70-75% | 0.814 | 0.755 | 107 (79 hit) | -0.059 ** |
@@ -63,7 +63,7 @@ three lucky wins should not rewrite the table.
 |---|---|
 | GOOD | 1063 |
 | NONE (no disagreement) | 977 |
-| WEAK (50-70c) | 458 |
+| WEAK (50-70c) | 459 |
 | BAD (cheap side) | 350 |
 | WEAK (small disagreement) | 187 |
 | ALMOST (not confirmed yet) | 18 |
@@ -74,18 +74,8 @@ three lucky wins should not rewrite the table.
 | REVENGE (50% of bank, market at 95c after a loss) | 1 |
 | REVENGE (50% of bank, market at 97c after a loss) | 1 |
 
-Leaned YES 1686 times, NO 1391 times. Over 63 days of history the
+Leaned YES 1687 times, NO 1391 times. Over 63 days of history the
 split is 49.5% YES, so anything near half and half is normal.
-
-## Open right now
-
-| placed | contract | side | price | risking | to win |
-|---|---|---|---|---|---|
-| 02:33 | KXBTC15M-26DEC242145-45 | YES | 0.78 | $327.37 | $87.29 |
-
-These have been called but have not settled yet. A 15-minute
-contract takes about that long, plus a minute or two for Kalshi to
-publish the result, so this list is usually empty.
 
 ## Every call it has made
 
@@ -1168,6 +1158,7 @@ publish the result, so this list is usually empty.
 | 21:49 | 2026-12-24 22:00 | YES | 0.79 | +74 | 10 | RIGHT | +75.96 | $3,100.94 |
 | 00:04 | 2026-12-25 00:15 | NO | 0.78 | -88 | 11 | RIGHT | +82.68 | $3,183.62 |
 | 01:04 | 2026-12-25 01:15 | YES | 0.77 | +84 | 10 | RIGHT | +89.96 | $3,273.58 |
+| 02:33 | 2026-12-25 02:45 | YES | 0.78 | +98 | 12 | **wrong** | -332.41 | $2,941.17 |
 
 **The 11 rows above dated before 24 Aug 19:00 UTC may show a stale
 "BTC vs target".** Until then a contract first seen as a decline
@@ -1375,11 +1366,12 @@ the bot being unlucky, and one with a big gap is it being wrong.
 | 12-24 00:15 | YES | 0.70 | 20% | +66 | 10 |
 | 12-24 01:15 | NO | 0.84 | 10% | -89 | 11 |
 | 12-24 03:00 | YES | 0.78 | 12% | +61 | 10 |
+| 12-25 02:45 | YES | 0.78 | 12% | +98 | 12 |
 
 | | n | avg price | avg edge | avg min left |
 |---|---|---|---|---|
 | won | 890 | 0.80 | 11% | 11 |
-| lost | 187 | 0.78 | 12% | 11 |
+| lost | 188 | 0.78 | 12% | 11 |
 
 **Read this as a thermometer, not a filter.** A rule fitted to
 avoid these particular losses was built and measured: it reached a
