@@ -1,6 +1,6 @@
 # What the bot has learned
 
-Written 25 Dec 2026 4:18pm California time by `check.py --report`.
+Written 25 Dec 2026 4:23pm California time by `check.py --report`.
 
 ## The short version
 
@@ -48,7 +48,7 @@ three lucky wins should not rewrite the table.
 | 45-50% | 0.497 | 0.438 | 554 (241 hit) | -0.059 ** |
 | 50-55% | 0.558 | 0.539 | 545 (293 hit) | -0.019 |
 | 55-60% | 0.605 | 0.623 | 434 (271 hit) | +0.018 |
-| 60-65% | 0.678 | 0.652 | 302 (196 hit) | -0.026 ** |
+| 60-65% | 0.678 | 0.651 | 301 (195 hit) | -0.027 ** |
 | 65-70% | 0.738 | 0.714 | 204 (145 hit) | -0.024 ** |
 | 70-75% | 0.814 | 0.753 | 110 (81 hit) | -0.061 ** |
 | 75-80% | 0.836 | 0.782 | 57 (43 hit) | -0.053 ** |
