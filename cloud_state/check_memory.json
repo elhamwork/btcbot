@@ -38687,37 +38687,6 @@
    "settle_alert_detail": "HTTP 200"
   },
   {
-   "asked": "2026-11-13T07:30:15.774537+00:00",
-   "ticker": "KXBTC15M-26NOV130245-45",
-   "close_time": "2026-11-13T07:45:00Z",
-   "raw": 0.5034434821021601,
-   "p": 0.47639857142857145,
-   "side": "NO",
-   "price": 0.54,
-   "edge": -0.016398571428571485,
-   "grade": "NONE (no disagreement)",
-   "mins": 14.7,
-   "spot": 68945.25,
-   "strike": 68943.42,
-   "dist": 1.83,
-   "vol": 0.000801,
-   "answered": false,
-   "outcome": 0,
-   "bet": null,
-   "cross_15": 1,
-   "cross_30": 1,
-   "move_5m": -0.002147,
-   "move_15m": -0.002259,
-   "move_60m": 0.003662,
-   "vol_ratio": 1.269,
-   "hour_utc": 7,
-   "spread": 0.01,
-   "bid_size": 630.52,
-   "ask_size": 12740.46,
-   "volume": 265.11,
-   "open_interest": 265.09
-  },
-  {
    "asked": "2026-11-13T07:45:35.878290+00:00",
    "ticker": "KXBTC15M-26NOV130300-00",
    "close_time": "2026-11-13T08:00:00Z",
@@ -108358,7 +108327,7 @@
    "dist": 89.52,
    "vol": 0.000631,
    "answered": true,
-   "outcome": null,
+   "outcome": 1,
    "bet": {
     "stake": 276.56,
     "contracts": 333.2,
@@ -108379,7 +108348,43 @@
    "volume": 971985.76,
    "open_interest": 403886.29,
    "call_alert": true,
-   "call_alert_detail": "HTTP 200"
+   "call_alert_detail": "HTTP 200",
+   "correct": true,
+   "paid": 53.34,
+   "bank_after": 2818.93,
+   "settle_alert": true,
+   "settle_alert_detail": "HTTP 200"
+  },
+  {
+   "asked": "2026-12-26T01:30:48.904220+00:00",
+   "ticker": "KXBTC15M-26DEC252045-45",
+   "close_time": "2026-12-26T01:45:00Z",
+   "raw": 0.6519507408042344,
+   "p": 0.7142542735042735,
+   "side": "YES",
+   "price": 0.62,
+   "edge": 0.09425427350427351,
+   "grade": "WEAK (50-70c)",
+   "mins": 14.2,
+   "spot": 50018.07,
+   "strike": 49971.66,
+   "dist": 46.41,
+   "vol": 0.000631,
+   "answered": false,
+   "outcome": null,
+   "bet": null,
+   "cross_15": 3,
+   "cross_30": 3,
+   "move_5m": 5.1e-05,
+   "move_15m": 0.003475,
+   "move_60m": 0.004355,
+   "vol_ratio": 2.439,
+   "hour_utc": 1,
+   "spread": 0.01,
+   "bid_size": 5716.35,
+   "ask_size": 10670.84,
+   "volume": 199666.04,
+   "open_interest": 102963.5
   }
  ],
  "bins_n": [
@@ -108402,7 +108407,7 @@
   35.0,
   26.0,
   16.0,
-  11.0
+  12.0
  ],
  "bins_wins": [
   0.0,
@@ -108424,7 +108429,7 @@
   32.0,
   20.0,
   14.0,
-  8.0
+  9.0
  ],
  "polls": {
   "KXBTC15M-26DEC240545-45": [
@@ -139739,16 +139744,6 @@
   ],
   "KXBTC15M-26DEC252030-30": [
    {
-    "mins": 12.83,
-    "side": "YES",
-    "qual": false
-   },
-   {
-    "mins": 12.58,
-    "side": "YES",
-    "qual": false
-   },
-   {
     "mins": 12.33,
     "side": "YES",
     "qual": false
@@ -139937,16 +139932,88 @@
     "mins": 2.92,
     "side": "YES",
     "qual": false
+   },
+   {
+    "mins": 1.48,
+    "side": "YES",
+    "qual": false
+   },
+   {
+    "mins": 1.23,
+    "side": "YES",
+    "qual": false
+   }
+  ],
+  "KXBTC15M-26DEC252045-45": [
+   {
+    "mins": 14.19,
+    "side": "YES",
+    "qual": false
+   },
+   {
+    "mins": 13.93,
+    "side": "YES",
+    "qual": false
+   },
+   {
+    "mins": 13.67,
+    "side": "YES",
+    "qual": false
+   },
+   {
+    "mins": 13.42,
+    "side": "YES",
+    "qual": false
+   },
+   {
+    "mins": 13.16,
+    "side": "YES",
+    "qual": false
+   },
+   {
+    "mins": 12.9,
+    "side": "YES",
+    "qual": false
+   },
+   {
+    "mins": 12.64,
+    "side": "YES",
+    "qual": false
+   },
+   {
+    "mins": 12.39,
+    "side": "YES",
+    "qual": false
+   },
+   {
+    "mins": 12.13,
+    "side": "YES",
+    "qual": false
+   },
+   {
+    "mins": 11.87,
+    "side": "YES",
+    "qual": false
+   },
+   {
+    "mins": 11.61,
+    "side": "YES",
+    "qual": false
+   },
+   {
+    "mins": 11.35,
+    "side": "YES",
+    "qual": false
    }
   ]
  },
  "bank": {
-  "cash": 2765.59,
+  "cash": 2818.93,
   "start": 1000.0,
   "peak": 3981.94,
   "low": 746.12,
-  "settled": 1081,
-  "fees": 2940.42
+  "settled": 1082,
+  "fees": 2943.72
  },
  "alerted": [
   "KXBTC15M-26DEC210130-30",
