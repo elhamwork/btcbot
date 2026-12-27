@@ -1,6 +1,6 @@
 # What the bot has learned
 
-Written 27 Dec 2026 1:46pm California time by `check.py --report`.
+Written 27 Dec 2026 1:48pm California time by `check.py --report`.
 
 ## The short version
 
@@ -10,7 +10,7 @@ Written 27 Dec 2026 1:46pm California time by `check.py --report`.
 | best / worst it has been | $3,981.94 / $746.12 |
 | fees paid | $3,019.43 |
 | contracts looked at | 3098 |
-| of those, settled and learned from | 3096 |
+| of those, settled and learned from | 3097 |
 | actual calls (graded GOOD) | 1098 |
 | calls that have settled | 1098 |
 | alerts that reached the phone | 1042 of 1046  **4 FAILED** |
@@ -28,7 +28,7 @@ bot a better forecaster than Kalshi -- measured over 63 days, Kalshi's
 own price is the better forecast. The bot's only claim is a narrow
 band where its disagreement with Kalshi has been worth something.
 
-The 63-day study is worth 30 observations per row below. So 3096 live
+The 63-day study is worth 30 observations per row below. So 3097 live
 results spread over 20 rows moves things very little, on purpose --
 three lucky wins should not rewrite the table.
 
@@ -46,7 +46,7 @@ three lucky wins should not rewrite the table.
 | 35-40% | 0.354 | 0.315 | 213 (66 hit) | -0.039 ** |
 | 40-45% | 0.384 | 0.391 | 306 (120 hit) | +0.007 |
 | 45-50% | 0.497 | 0.432 | 544 (233 hit) | -0.065 ** |
-| 50-55% | 0.558 | 0.537 | 543 (291 hit) | -0.021 ** |
+| 50-55% | 0.558 | 0.536 | 544 (291 hit) | -0.022 ** |
 | 55-60% | 0.605 | 0.617 | 442 (273 hit) | +0.012 |
 | 60-65% | 0.678 | 0.657 | 310 (203 hit) | -0.021 ** |
 | 65-70% | 0.738 | 0.712 | 213 (151 hit) | -0.025 ** |
@@ -54,7 +54,7 @@ three lucky wins should not rewrite the table.
 | 75-80% | 0.836 | 0.786 | 63 (48 hit) | -0.050 ** |
 | 80-85% | 0.885 | 0.902 | 36 (33 hit) | +0.017 |
 | 85-90% | 0.920 | 0.855 | 28 (22 hit) | -0.065 ** |
-| 90-95% | 0.953 | 0.926 | 16 (14 hit) | -0.027 ** |
+| 90-95% | 0.953 | 0.924 | 15 (13 hit) | -0.029 ** |
 | 95-100% | 0.990 | 0.924 | 13 (10 hit) | -0.067 ** |
 
 ## How it graded what it saw
