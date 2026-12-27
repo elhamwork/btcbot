@@ -1,6 +1,6 @@
 # What the bot has learned
 
-Written 27 Dec 2026 1:16am California time by `check.py --report`.
+Written 27 Dec 2026 1:21am California time by `check.py --report`.
 
 ## The short version
 
@@ -10,7 +10,7 @@ Written 27 Dec 2026 1:16am California time by `check.py --report`.
 | best / worst it has been | $3,981.94 / $746.12 |
 | fees paid | $3,008.29 |
 | contracts looked at | 3096 |
-| of those, settled and learned from | 3094 |
+| of those, settled and learned from | 3095 |
 | actual calls (graded GOOD) | 1096 |
 | calls that have settled | 1096 |
 | alerts that reached the phone | 1040 of 1044  **4 FAILED** |
@@ -28,7 +28,7 @@ bot a better forecaster than Kalshi -- measured over 63 days, Kalshi's
 own price is the better forecast. The bot's only claim is a narrow
 band where its disagreement with Kalshi has been worth something.
 
-The 63-day study is worth 30 observations per row below. So 3094 live
+The 63-day study is worth 30 observations per row below. So 3095 live
 results spread over 20 rows moves things very little, on purpose --
 three lucky wins should not rewrite the table.
 
@@ -42,7 +42,7 @@ three lucky wins should not rewrite the table.
 | 15-20% | 0.167 | 0.204 | 24 (6 hit) | +0.037 ** |
 | 20-25% | 0.178 | 0.226 | 38 (10 hit) | +0.047 ** |
 | 25-30% | 0.238 | 0.237 | 72 (17 hit) | -0.001 |
-| 30-35% | 0.286 | 0.288 | 97 (28 hit) | +0.002 |
+| 30-35% | 0.286 | 0.293 | 98 (29 hit) | +0.008 |
 | 35-40% | 0.354 | 0.324 | 216 (69 hit) | -0.030 ** |
 | 40-45% | 0.384 | 0.392 | 313 (123 hit) | +0.008 |
 | 45-50% | 0.497 | 0.436 | 548 (237 hit) | -0.061 ** |
@@ -51,7 +51,7 @@ three lucky wins should not rewrite the table.
 | 60-65% | 0.678 | 0.657 | 307 (201 hit) | -0.021 ** |
 | 65-70% | 0.738 | 0.711 | 208 (147 hit) | -0.027 ** |
 | 70-75% | 0.814 | 0.748 | 111 (81 hit) | -0.066 ** |
-| 75-80% | 0.836 | 0.777 | 64 (48 hit) | -0.058 ** |
+| 75-80% | 0.836 | 0.786 | 63 (48 hit) | -0.050 ** |
 | 80-85% | 0.885 | 0.902 | 36 (33 hit) | +0.017 |
 | 85-90% | 0.920 | 0.853 | 27 (21 hit) | -0.068 ** |
 | 90-95% | 0.953 | 0.926 | 16 (14 hit) | -0.027 ** |
