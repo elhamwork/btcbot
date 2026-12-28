@@ -1,23 +1,23 @@
 # What the bot has learned
 
-Written 27 Dec 2026 11:16pm California time by `check.py --report`.
+Written 27 Dec 2026 11:21pm California time by `check.py --report`.
 
 ## The short version
 
 | | |
 |---|---|
-| **paper account** | **$3,855.24** (started $1,000, +285.5%) |
+| **paper account** | **$3,465.13** (started $1,000, +246.5%) |
 | best / worst it has been | $3,981.94 / $746.12 |
-| fees paid | $3,024.45 |
+| fees paid | $3,029.04 |
 | contracts looked at | 3100 |
-| of those, settled and learned from | 3098 |
-| actual calls (graded GOOD) | 1100 |
-| calls that have settled | 1099 |
-| alerts that reached the phone | 1044 of 1048  **4 FAILED** |
+| of those, settled and learned from | 3099 |
+| actual calls (graded GOOD) | 1101 |
+| calls that have settled | 1100 |
+| alerts that reached the phone | 1045 of 1049  **4 FAILED** |
 | calls made before delivery was recorded | 52 |
-| calls right | 909 of 1099 (83%) |
+| calls right | 909 of 1100 (83%) |
 | break-even needed | 80% |
-| paper P&L | +3.8% per dollar staked |
+| paper P&L | +3.7% per dollar staked |
 
 ## What it is actually learning
 
@@ -28,7 +28,7 @@ bot a better forecaster than Kalshi -- measured over 63 days, Kalshi's
 own price is the better forecast. The bot's only claim is a narrow
 band where its disagreement with Kalshi has been worth something.
 
-The 63-day study is worth 30 observations per row below. So 3098 live
+The 63-day study is worth 30 observations per row below. So 3099 live
 results spread over 20 rows moves things very little, on purpose --
 three lucky wins should not rewrite the table.
 
@@ -45,14 +45,14 @@ three lucky wins should not rewrite the table.
 | 30-35% | 0.286 | 0.306 | 96 (30 hit) | +0.021 ** |
 | 35-40% | 0.354 | 0.305 | 218 (65 hit) | -0.049 ** |
 | 40-45% | 0.384 | 0.391 | 306 (120 hit) | +0.007 |
-| 45-50% | 0.497 | 0.432 | 537 (230 hit) | -0.065 ** |
+| 45-50% | 0.497 | 0.433 | 536 (230 hit) | -0.064 ** |
 | 50-55% | 0.558 | 0.534 | 542 (289 hit) | -0.023 ** |
 | 55-60% | 0.605 | 0.618 | 446 (276 hit) | +0.013 |
 | 60-65% | 0.678 | 0.659 | 312 (205 hit) | -0.019 |
 | 65-70% | 0.738 | 0.710 | 214 (151 hit) | -0.028 ** |
 | 70-75% | 0.814 | 0.751 | 113 (83 hit) | -0.063 ** |
 | 75-80% | 0.836 | 0.786 | 63 (48 hit) | -0.050 ** |
-| 80-85% | 0.885 | 0.901 | 35 (32 hit) | +0.016 |
+| 80-85% | 0.885 | 0.887 | 36 (32 hit) | +0.002 |
 | 85-90% | 0.920 | 0.855 | 28 (22 hit) | -0.065 ** |
 | 90-95% | 0.953 | 0.924 | 15 (13 hit) | -0.029 ** |
 | 95-100% | 0.990 | 0.922 | 12 (9 hit) | -0.069 ** |
@@ -61,8 +61,8 @@ three lucky wins should not rewrite the table.
 
 | grade | times |
 |---|---|
-| GOOD | 1085 |
-| NONE (no disagreement) | 921 |
+| GOOD | 1086 |
+| NONE (no disagreement) | 920 |
 | WEAK (50-70c) | 501 |
 | BAD (cheap side) | 345 |
 | WEAK (small disagreement) | 207 |
@@ -81,7 +81,7 @@ split is 49.5% YES, so anything near half and half is normal.
 
 | placed | contract | side | price | risking | to win |
 |---|---|---|---|---|---|
-| 07:04 | KXBTC15M-26DEC280215-15 | YES | 0.83 | $385.53 | $74.37 |
+| 07:19 | KXBTC15M-26DEC280230-30 | NO | 0.83 | $346.52 | $66.84 |
 
 These have been called but have not settled yet. A 15-minute
 contract takes about that long, plus a minute or two for Kalshi to
@@ -1190,6 +1190,7 @@ publish the result, so this list is usually empty.
 | 11:49 | 2026-12-27 12:00 | YES | 0.84 | +96 | 11 | RIGHT | +64.05 | $3,637.46 |
 | 20:18 | 2026-12-27 20:30 | YES | 0.72 | +51 | 11 | RIGHT | +134.33 | $3,771.79 |
 | 03:48 | 2026-12-28 04:00 | YES | 0.81 | +93 | 12 | RIGHT | +83.45 | $3,855.24 |
+| 07:04 | 2026-12-28 07:15 | YES | 0.83 | +98 | 11 | **wrong** | -390.11 | $3,465.13 |
 
 **The 11 rows above dated before 24 Aug 19:00 UTC may show a stale
 "BTC vs target".** Until then a contract first seen as a decline
@@ -1400,11 +1401,12 @@ the bot being unlucky, and one with a big gap is it being wrong.
 | 12-25 02:45 | YES | 0.78 | 12% | +98 | 12 |
 | 12-25 12:30 | NO | 0.82 | 12% | -107 | 12 |
 | 12-26 06:00 | YES | 0.78 | 7% | +60 | 10 |
+| 12-28 07:15 | YES | 0.83 | 7% | +98 | 11 |
 
 | | n | avg price | avg edge | avg min left |
 |---|---|---|---|---|
 | won | 909 | 0.80 | 11% | 11 |
-| lost | 190 | 0.78 | 12% | 11 |
+| lost | 191 | 0.78 | 12% | 11 |
 
 **Read this as a thermometer, not a filter.** A rule fitted to
 avoid these particular losses was built and measured: it reached a
