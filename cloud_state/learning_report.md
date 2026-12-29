@@ -1,6 +1,6 @@
 # What the bot has learned
 
-Written 29 Dec 2026 6:30am California time by `check.py --report`.
+Written 29 Dec 2026 6:36am California time by `check.py --report`.
 
 ## The short version
 
@@ -10,10 +10,10 @@ Written 29 Dec 2026 6:30am California time by `check.py --report`.
 | best / worst it has been | $4,594.07 / $746.12 |
 | fees paid | $3,095.30 |
 | contracts looked at | 3112 |
-| of those, settled and learned from | 3110 |
-| actual calls (graded GOOD) | 1112 |
+| of those, settled and learned from | 3111 |
+| actual calls (graded GOOD) | 1113 |
 | calls that have settled | 1112 |
-| alerts that reached the phone | 1055 of 1060  **5 FAILED** |
+| alerts that reached the phone | 1056 of 1061  **5 FAILED** |
 | calls made before delivery was recorded | 52 |
 | calls right | 921 of 1112 (83%) |
 | break-even needed | 80% |
@@ -28,7 +28,7 @@ bot a better forecaster than Kalshi -- measured over 63 days, Kalshi's
 own price is the better forecast. The bot's only claim is a narrow
 band where its disagreement with Kalshi has been worth something.
 
-The 63-day study is worth 30 observations per row below. So 3110 live
+The 63-day study is worth 30 observations per row below. So 3111 live
 results spread over 20 rows moves things very little, on purpose --
 three lucky wins should not rewrite the table.
 
@@ -61,10 +61,10 @@ three lucky wins should not rewrite the table.
 
 | grade | times |
 |---|---|
-| GOOD | 1097 |
+| GOOD | 1098 |
 | NONE (no disagreement) | 914 |
 | WEAK (50-70c) | 505 |
-| BAD (cheap side) | 344 |
+| BAD (cheap side) | 343 |
 | WEAK (small disagreement) | 209 |
 | ALMOST (not confirmed yet) | 19 |
 | BAD (last 5 min) | 15 |
@@ -76,6 +76,16 @@ three lucky wins should not rewrite the table.
 
 Leaned YES 1806 times, NO 1306 times. Over 63 days of history the
 split is 49.5% YES, so anything near half and half is normal.
+
+## Open right now
+
+| placed | contract | side | price | risking | to win |
+|---|---|---|---|---|---|
+| 14:33 | KXBTC15M-26DEC290945-45 | YES | 0.84 | $459.41 | $82.36 |
+
+These have been called but have not settled yet. A 15-minute
+contract takes about that long, plus a minute or two for Kalshi to
+publish the result, so this list is usually empty.
 
 ## Every call it has made
 
