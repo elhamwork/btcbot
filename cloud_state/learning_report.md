@@ -1,6 +1,6 @@
 # What the bot has learned
 
-Written 28 Dec 2026 6:11pm California time by `check.py --report`.
+Written 28 Dec 2026 6:16pm California time by `check.py --report`.
 
 ## The short version
 
@@ -9,7 +9,7 @@ Written 28 Dec 2026 6:11pm California time by `check.py --report`.
 | **paper account** | **$4,122.94** (started $1,000, +312.3%) |
 | best / worst it has been | $4,122.94 / $746.12 |
 | fees paid | $3,067.24 |
-| contracts looked at | 3107 |
+| contracts looked at | 3108 |
 | of those, settled and learned from | 3106 |
 | actual calls (graded GOOD) | 1108 |
 | calls that have settled | 1107 |
@@ -62,7 +62,7 @@ three lucky wins should not rewrite the table.
 | grade | times |
 |---|---|
 | GOOD | 1093 |
-| NONE (no disagreement) | 920 |
+| NONE (no disagreement) | 921 |
 | WEAK (50-70c) | 501 |
 | BAD (cheap side) | 342 |
 | WEAK (small disagreement) | 209 |
@@ -74,7 +74,7 @@ three lucky wins should not rewrite the table.
 | REVENGE (50% of bank, market at 95c after a loss) | 1 |
 | REVENGE (50% of bank, market at 97c after a loss) | 1 |
 
-Leaned YES 1798 times, NO 1309 times. Over 63 days of history the
+Leaned YES 1799 times, NO 1309 times. Over 63 days of history the
 split is 49.5% YES, so anything near half and half is normal.
 
 ## Open right now
