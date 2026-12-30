@@ -40315,37 +40315,6 @@
    "settle_alert_detail": "HTTP 200"
   },
   {
-   "asked": "2026-12-03T23:15:30.840076+00:00",
-   "ticker": "KXBTC15M-26DEC031830-30",
-   "close_time": "2026-12-03T23:30:00Z",
-   "raw": 0.557728712702827,
-   "p": 0.5819895749440716,
-   "side": "YES",
-   "price": 0.54,
-   "edge": 0.04198957494407152,
-   "grade": "NONE (no disagreement)",
-   "mins": 14.5,
-   "spot": 53523.74,
-   "strike": 53490.45,
-   "dist": 33.29,
-   "vol": 0.001126,
-   "answered": false,
-   "outcome": 0,
-   "bet": null,
-   "cross_15": 8,
-   "cross_30": 8,
-   "move_5m": -4.9e-05,
-   "move_15m": -0.002459,
-   "move_60m": -0.004628,
-   "vol_ratio": 1.178,
-   "hour_utc": 23,
-   "spread": 0.01,
-   "bid_size": 4301.9,
-   "ask_size": 8619.71,
-   "volume": 125017.91,
-   "open_interest": 91590.1
-  },
-  {
    "asked": "2026-12-03T23:30:16.187246+00:00",
    "ticker": "KXBTC15M-26DEC031845-45",
    "close_time": "2026-12-03T23:45:00Z",
@@ -109810,7 +109779,7 @@
    "dist": 49.5,
    "vol": 0.000356,
    "answered": true,
-   "outcome": null,
+   "outcome": 1,
    "bet": {
     "stake": 425.3,
     "contracts": 567.1,
@@ -109831,7 +109800,43 @@
    "volume": 427233.29,
    "open_interest": 187162.77,
    "call_alert": true,
-   "call_alert_detail": "HTTP 200"
+   "call_alert_detail": "HTTP 200",
+   "correct": true,
+   "paid": 134.32,
+   "bank_after": 4387.3,
+   "settle_alert": true,
+   "settle_alert_detail": "HTTP 200"
+  },
+  {
+   "asked": "2026-12-30T14:00:58.958065+00:00",
+   "ticker": "KXBTC15M-26DEC300915-15",
+   "close_time": "2026-12-30T14:15:00Z",
+   "raw": 0.6998944025585487,
+   "p": 0.709703187250996,
+   "side": "YES",
+   "price": 0.66,
+   "edge": 0.049703187250995984,
+   "grade": "NONE (no disagreement)",
+   "mins": 14.0,
+   "spot": 48777.98,
+   "strike": 48726.8,
+   "dist": 51.18,
+   "vol": 0.000535,
+   "answered": false,
+   "outcome": null,
+   "bet": null,
+   "cross_15": 3,
+   "cross_30": 3,
+   "move_5m": 0.001647,
+   "move_15m": 0.002064,
+   "move_60m": 0.002565,
+   "vol_ratio": 1.865,
+   "hour_utc": 14,
+   "spread": 0.01,
+   "bid_size": 382.21,
+   "ask_size": 10643.4,
+   "volume": 138107.91,
+   "open_interest": 81846.4
   }
  ],
  "bins_n": [
@@ -109848,7 +109853,7 @@
   550.0,
   438.0,
   321.0,
-  220.0,
+  221.0,
   113.0,
   68.0,
   36.0,
@@ -109870,7 +109875,7 @@
   294.0,
   267.0,
   210.0,
-  156.0,
+  157.0,
   84.0,
   53.0,
   32.0,
@@ -141490,15 +141495,107 @@
     "side": "YES",
     "qual": false
    }
+  ],
+  "KXBTC15M-26DEC300915-15": [
+   {
+    "mins": 14.02,
+    "side": "YES",
+    "qual": false
+   },
+   {
+    "mins": 13.76,
+    "side": "YES",
+    "qual": false
+   },
+   {
+    "mins": 13.51,
+    "side": "YES",
+    "qual": false
+   },
+   {
+    "mins": 13.25,
+    "side": "YES",
+    "qual": false
+   },
+   {
+    "mins": 12.98,
+    "side": "YES",
+    "qual": false
+   },
+   {
+    "mins": 12.73,
+    "side": "YES",
+    "qual": false
+   },
+   {
+    "mins": 12.47,
+    "side": "YES",
+    "qual": false
+   },
+   {
+    "mins": 12.22,
+    "side": "YES",
+    "qual": false
+   },
+   {
+    "mins": 11.96,
+    "side": "YES",
+    "qual": false
+   },
+   {
+    "mins": 11.71,
+    "side": "YES",
+    "qual": false
+   },
+   {
+    "mins": 11.45,
+    "side": "YES",
+    "qual": false
+   },
+   {
+    "mins": 11.19,
+    "side": "YES",
+    "qual": false
+   },
+   {
+    "mins": 10.93,
+    "side": "YES",
+    "qual": false
+   },
+   {
+    "mins": 10.68,
+    "side": "YES",
+    "qual": false
+   },
+   {
+    "mins": 10.42,
+    "side": "YES",
+    "qual": false
+   },
+   {
+    "mins": 10.16,
+    "side": "YES",
+    "qual": false
+   },
+   {
+    "mins": 9.9,
+    "side": "YES",
+    "qual": false
+   },
+   {
+    "mins": 9.65,
+    "side": "YES",
+    "qual": false
+   }
   ]
  },
  "bank": {
-  "cash": 4252.98,
+  "cash": 4387.3,
   "start": 1000.0,
   "peak": 4594.07,
   "low": 746.12,
-  "settled": 1114,
-  "fees": 3107.39
+  "settled": 1115,
+  "fees": 3114.84
  },
  "alerted": [
   "KXBTC15M-26DEC240045-45",
