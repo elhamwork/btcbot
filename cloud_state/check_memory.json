@@ -109955,7 +109955,7 @@
    "dist": -6.25,
    "vol": 0.000551,
    "answered": false,
-   "outcome": null,
+   "outcome": 1,
    "bet": null,
    "cross_15": 1,
    "cross_30": 1,
@@ -109969,6 +109969,45 @@
    "ask_size": 1857.83,
    "volume": 365.44,
    "open_interest": 271.5
+  },
+  {
+   "asked": "2026-12-31T04:48:45.069767+00:00",
+   "ticker": "KXBTC15M-26DEC310000-00",
+   "close_time": "2026-12-31T05:00:00Z",
+   "raw": 0.8151581933681342,
+   "p": 0.8904486764705882,
+   "side": "YES",
+   "price": 0.73,
+   "edge": 0.16044867647058825,
+   "grade": "GOOD",
+   "mins": 11.2,
+   "spot": 51242.85,
+   "strike": 51161.11,
+   "dist": 81.74,
+   "vol": 0.000467,
+   "answered": true,
+   "outcome": null,
+   "bet": {
+    "stake": 411.66,
+    "contracts": 563.9,
+    "fee": 7.79,
+    "to_win": 144.47,
+    "bank_before": 4116.56
+   },
+   "cross_15": 6,
+   "cross_30": 8,
+   "move_5m": 0.00114,
+   "move_15m": 0.001505,
+   "move_60m": 0.0041,
+   "vol_ratio": 1.434,
+   "hour_utc": 4,
+   "spread": 0.01,
+   "bid_size": 9289.06,
+   "ask_size": 12718.38,
+   "volume": 693918.5,
+   "open_interest": 308973.51,
+   "call_alert": true,
+   "call_alert_detail": "HTTP 200"
   }
  ],
  "bins_n": [
@@ -109981,7 +110020,7 @@
   96.0,
   199.0,
   302.0,
-  521.0,
+  522.0,
   551.0,
   438.0,
   326.0,
@@ -110003,7 +110042,7 @@
   32.0,
   59.0,
   118.0,
-  226.0,
+  227.0,
   294.0,
   268.0,
   215.0,
@@ -131329,6 +131368,93 @@
     "side": "YES",
     "qual": false
    }
+  ],
+  "KXBTC15M-26DEC310000-00": [
+   {
+    "mins": 14.08,
+    "side": "YES",
+    "qual": false
+   },
+   {
+    "mins": 13.82,
+    "side": "YES",
+    "qual": false
+   },
+   {
+    "mins": 13.56,
+    "side": "YES",
+    "qual": false
+   },
+   {
+    "mins": 13.3,
+    "side": "YES",
+    "qual": false
+   },
+   {
+    "mins": 13.05,
+    "side": "YES",
+    "qual": true
+   },
+   {
+    "mins": 12.79,
+    "side": "YES",
+    "qual": true
+   },
+   {
+    "mins": 12.53,
+    "side": "YES",
+    "qual": true
+   },
+   {
+    "mins": 12.28,
+    "side": "YES",
+    "qual": true
+   },
+   {
+    "mins": 12.02,
+    "side": "YES",
+    "qual": true
+   },
+   {
+    "mins": 11.77,
+    "side": "YES",
+    "qual": true
+   },
+   {
+    "mins": 11.51,
+    "side": "YES",
+    "qual": false
+   },
+   {
+    "mins": 11.25,
+    "side": "YES",
+    "qual": true
+   },
+   {
+    "mins": 10.99,
+    "side": "YES",
+    "qual": true
+   },
+   {
+    "mins": 10.73,
+    "side": "YES",
+    "qual": true
+   },
+   {
+    "mins": 10.47,
+    "side": "YES",
+    "qual": true
+   },
+   {
+    "mins": 10.22,
+    "side": "YES",
+    "qual": true
+   },
+   {
+    "mins": 9.96,
+    "side": "YES",
+    "qual": false
+   }
   ]
  },
  "bank": {
@@ -131340,7 +131466,6 @@
   "fees": 3135.32
  },
  "alerted": [
-  "KXBTC15M-26DEC241200-00",
   "KXBTC15M-26DEC241700-00",
   "KXBTC15M-26DEC241915-15",
   "KXBTC15M-26DEC242015-15",
@@ -131385,6 +131510,7 @@
   "KXBTC15M-26DEC301815-15",
   "KXBTC15M-26DEC301930-30",
   "KXBTC15M-26DEC302330-30",
+  "KXBTC15M-26DEC310000-00",
   "KXBTC15M-26NOV010100EST-00",
   "KXBTC15M-26NOV010145-45",
   "KXBTC15M-26NOV010215-15",
