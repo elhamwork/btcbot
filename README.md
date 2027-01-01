@@ -11,18 +11,19 @@ prices and sends notifications.
 
 ## Live paper account
 
-**$4,342.63** &nbsp; +334.3% since $1,000 &nbsp;&middot;&nbsp; updated 01 Jan 3:15am California time
+**$4,438.71** &nbsp; +343.9% since $1,000 &nbsp;&middot;&nbsp; updated 01 Jan 3:20am California time
 
 | calls settled | won / lost | win rate | break-even it must beat |
 |---|---|---|---|
-| 1125 | 931 / 194 | 82.8% | 79.7% |
+| 1126 | 932 / 194 | 82.8% | 79.7% |
 
-Best $4,833.42, worst $746.12, fees paid $3,183.50.
+Best $4,833.42, worst $746.12, fees paid $3,189.28.
 
 ### Last 8 calls
 
 | closed | result | paid | account after | side | price |
 |---|---|---|---|---|---|
+| 01 Jan 3:15am | won | +96.08 | $4,438.71 | YES | 0.81 |
 | 01 Jan 2:00am | **LOST** | -490.79 | $4,342.63 | YES | 0.78 |
 | 31 Dec 10:15pm | won | +91.47 | $4,833.42 | YES | 0.83 |
 | 31 Dec 8:30pm | won | +177.18 | $4,741.95 | YES | 0.71 |
@@ -30,11 +31,8 @@ Best $4,833.42, worst $746.12, fees paid $3,183.50.
 | 31 Dec 6:00am | won | +122.73 | $4,465.95 | YES | 0.77 |
 | 31 Dec 4:45am | won | +82.19 | $4,343.22 | YES | 0.83 |
 | 30 Dec 9:00pm | won | +144.47 | $4,261.03 | YES | 0.73 |
-| 30 Dec 8:30pm | **LOST** | -467.03 | $4,116.56 | YES | 0.73 |
 
-1 call open right now.
-
-Collecting in the background: 425,128 order-book snapshots over 116 days (needs about three weeks).
+Collecting in the background: 425,143 order-book snapshots over 116 days (needs about three weeks).
 
 Paper only: no broker, no account, no orders. Full history in
 [`cloud_state/learning_report.md`](cloud_state/learning_report.md).
