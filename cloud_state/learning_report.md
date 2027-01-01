@@ -1,6 +1,6 @@
 # What the bot has learned
 
-Written 01 Jan 2027 11:33am California time by `check.py --report`.
+Written 01 Jan 2027 11:38am California time by `check.py --report`.
 
 ## The short version
 
@@ -11,9 +11,9 @@ Written 01 Jan 2027 11:33am California time by `check.py --report`.
 | fees paid | $3,195.50 |
 | contracts looked at | 3127 |
 | of those, settled and learned from | 3126 |
-| actual calls (graded GOOD) | 1127 |
+| actual calls (graded GOOD) | 1128 |
 | calls that have settled | 1127 |
-| alerts that reached the phone | 1070 of 1075  **5 FAILED** |
+| alerts that reached the phone | 1071 of 1076  **5 FAILED** |
 | calls made before delivery was recorded | 52 |
 | calls right | 933 of 1127 (83%) |
 | break-even needed | 80% |
@@ -43,7 +43,7 @@ three lucky wins should not rewrite the table.
 | 20-25% | 0.178 | 0.244 | 41 (12 hit) | +0.066 ** |
 | 25-30% | 0.238 | 0.228 | 76 (17 hit) | -0.010 |
 | 30-35% | 0.286 | 0.314 | 96 (31 hit) | +0.028 ** |
-| 35-40% | 0.354 | 0.301 | 195 (57 hit) | -0.054 ** |
+| 35-40% | 0.354 | 0.297 | 194 (56 hit) | -0.057 ** |
 | 40-45% | 0.384 | 0.387 | 315 (122 hit) | +0.003 |
 | 45-50% | 0.497 | 0.437 | 508 (220 hit) | -0.060 ** |
 | 50-55% | 0.558 | 0.528 | 553 (291 hit) | -0.030 ** |
@@ -61,10 +61,10 @@ three lucky wins should not rewrite the table.
 
 | grade | times |
 |---|---|
-| GOOD | 1112 |
+| GOOD | 1113 |
 | NONE (no disagreement) | 899 |
 | WEAK (50-70c) | 520 |
-| BAD (cheap side) | 342 |
+| BAD (cheap side) | 341 |
 | WEAK (small disagreement) | 210 |
 | ALMOST (not confirmed yet) | 24 |
 | BAD (last 5 min) | 11 |
@@ -76,6 +76,16 @@ three lucky wins should not rewrite the table.
 
 Leaned YES 1853 times, NO 1274 times. Over 63 days of history the
 split is 49.5% YES, so anything near half and half is normal.
+
+## Open right now
+
+| placed | contract | side | price | risking | to win |
+|---|---|---|---|---|---|
+| 19:34 | KXBTC15M-27JAN011445-45 | YES | 0.82 | $454.35 | $94.01 |
+
+These have been called but have not settled yet. A 15-minute
+contract takes about that long, plus a minute or two for Kalshi to
+publish the result, so this list is usually empty.
 
 ## Every call it has made
 
