@@ -1,6 +1,6 @@
 # What the bot has learned
 
-Written 01 Jan 2027 9:07am California time by `check.py --report`.
+Written 01 Jan 2027 9:54am California time by `check.py --report`.
 
 ## The short version
 
@@ -10,7 +10,7 @@ Written 01 Jan 2027 9:07am California time by `check.py --report`.
 | best / worst it has been | $4,833.42 / $746.12 |
 | fees paid | $3,195.50 |
 | contracts looked at | 3127 |
-| of those, settled and learned from | 3126 |
+| of those, settled and learned from | 3127 |
 | actual calls (graded GOOD) | 1127 |
 | calls that have settled | 1127 |
 | alerts that reached the phone | 1070 of 1075  **5 FAILED** |
@@ -28,7 +28,7 @@ bot a better forecaster than Kalshi -- measured over 63 days, Kalshi's
 own price is the better forecast. The bot's only claim is a narrow
 band where its disagreement with Kalshi has been worth something.
 
-The 63-day study is worth 30 observations per row below. So 3126 live
+The 63-day study is worth 30 observations per row below. So 3127 live
 results spread over 20 rows moves things very little, on purpose --
 three lucky wins should not rewrite the table.
 
@@ -48,7 +48,7 @@ three lucky wins should not rewrite the table.
 | 45-50% | 0.497 | 0.436 | 511 (221 hit) | -0.061 ** |
 | 50-55% | 0.558 | 0.531 | 553 (293 hit) | -0.026 ** |
 | 55-60% | 0.605 | 0.618 | 446 (276 hit) | +0.013 |
-| 60-65% | 0.678 | 0.657 | 325 (213 hit) | -0.021 ** |
+| 60-65% | 0.678 | 0.658 | 326 (214 hit) | -0.020 |
 | 65-70% | 0.738 | 0.710 | 225 (159 hit) | -0.028 ** |
 | 70-75% | 0.814 | 0.756 | 116 (86 hit) | -0.058 ** |
 | 75-80% | 0.836 | 0.809 | 69 (55 hit) | -0.027 ** |
