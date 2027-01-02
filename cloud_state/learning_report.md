@@ -1,6 +1,6 @@
 # What the bot has learned
 
-Written 01 Jan 2027 9:41pm California time by `check.py --report`.
+Written 01 Jan 2027 9:47pm California time by `check.py --report`.
 
 ## The short version
 
@@ -47,7 +47,7 @@ three lucky wins should not rewrite the table.
 | 40-45% | 0.384 | 0.382 | 314 (120 hit) | -0.002 |
 | 45-50% | 0.497 | 0.439 | 512 (223 hit) | -0.058 ** |
 | 50-55% | 0.558 | 0.521 | 549 (285 hit) | -0.037 ** |
-| 55-60% | 0.605 | 0.619 | 445 (276 hit) | +0.014 |
+| 55-60% | 0.605 | 0.620 | 446 (277 hit) | +0.015 |
 | 60-65% | 0.678 | 0.659 | 327 (215 hit) | -0.019 |
 | 65-70% | 0.738 | 0.706 | 225 (158 hit) | -0.031 ** |
 | 70-75% | 0.814 | 0.755 | 115 (85 hit) | -0.059 ** |
@@ -64,8 +64,8 @@ three lucky wins should not rewrite the table.
 | GOOD | 1113 |
 | NONE (no disagreement) | 896 |
 | WEAK (50-70c) | 525 |
-| BAD (cheap side) | 341 |
-| WEAK (small disagreement) | 209 |
+| BAD (cheap side) | 340 |
+| WEAK (small disagreement) | 210 |
 | ALMOST (not confirmed yet) | 24 |
 | BAD (last 5 min) | 11 |
 | REVENGE (50% of bank, market at 92c after a loss) | 3 |
