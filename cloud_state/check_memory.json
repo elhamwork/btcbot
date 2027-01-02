@@ -40975,37 +40975,6 @@
    "settle_alert_detail": "HTTP 200"
   },
   {
-   "asked": "2026-12-06T15:00:29.398004+00:00",
-   "ticker": "KXBTC15M-26DEC061015-15",
-   "close_time": "2026-12-06T15:15:00Z",
-   "raw": 0.4390859295639752,
-   "p": 0.3789876302083333,
-   "side": "NO",
-   "price": 0.55,
-   "edge": 0.0710123697916667,
-   "grade": "WEAK (50-70c)",
-   "mins": 14.5,
-   "spot": 45912.5,
-   "strike": 45945.4,
-   "dist": -32.9,
-   "vol": 0.001227,
-   "answered": false,
-   "outcome": 1,
-   "bet": null,
-   "cross_15": 4,
-   "cross_30": 5,
-   "move_5m": 0.000872,
-   "move_15m": -0.00637,
-   "move_60m": -0.001428,
-   "vol_ratio": 1.301,
-   "hour_utc": 15,
-   "spread": 0.01,
-   "bid_size": 5181.38,
-   "ask_size": 2515.21,
-   "volume": 45681.09,
-   "open_interest": 38930.18
-  },
-  {
    "asked": "2026-12-06T15:15:17.051689+00:00",
    "ticker": "KXBTC15M-26DEC061030-30",
    "close_time": "2026-12-06T15:30:00Z",
@@ -110395,7 +110364,7 @@
    "dist": -2.09,
    "vol": 0.002343,
    "answered": false,
-   "outcome": null,
+   "outcome": 0,
    "bet": null,
    "cross_15": 3,
    "cross_30": 3,
@@ -110409,6 +110378,37 @@
    "ask_size": 15652.22,
    "volume": 234721.91,
    "open_interest": 136109.89
+  },
+  {
+   "asked": "2027-01-02T00:45:15.741731+00:00",
+   "ticker": "KXBTC15M-27JAN012000-00",
+   "close_time": "2027-01-02T01:00:00Z",
+   "raw": 0.6426073828542809,
+   "p": 0.6582582584269663,
+   "side": "YES",
+   "price": 0.59,
+   "edge": 0.06825825842696631,
+   "grade": "WEAK (small disagreement)",
+   "mins": 14.7,
+   "spot": 46655.01,
+   "strike": 46596.72,
+   "dist": 58.29,
+   "vol": 0.000891,
+   "answered": false,
+   "outcome": null,
+   "bet": null,
+   "cross_15": 4,
+   "cross_30": 6,
+   "move_5m": 0.000568,
+   "move_15m": 9e-05,
+   "move_60m": -0.013711,
+   "vol_ratio": 1.913,
+   "hour_utc": 0,
+   "spread": 0.01,
+   "bid_size": 6748.02,
+   "ask_size": 412.83,
+   "volume": 3427.8,
+   "open_interest": 3427.8
   }
  ],
  "bins_n": [
@@ -110421,7 +110421,7 @@
   96.0,
   195.0,
   313.0,
-  512.0,
+  513.0,
   552.0,
   445.0,
   326.0,
@@ -144286,31 +144286,6 @@
   ],
   "KXBTC15M-27JAN011945-45": [
    {
-    "mins": 11.51,
-    "side": "YES",
-    "qual": false
-   },
-   {
-    "mins": 11.25,
-    "side": "YES",
-    "qual": false
-   },
-   {
-    "mins": 11.0,
-    "side": "YES",
-    "qual": false
-   },
-   {
-    "mins": 10.74,
-    "side": "YES",
-    "qual": false
-   },
-   {
-    "mins": 10.49,
-    "side": "YES",
-    "qual": false
-   },
-   {
     "mins": 10.23,
     "side": "YES",
     "qual": false
@@ -144483,6 +144458,103 @@
    {
     "mins": 1.53,
     "side": "NO",
+    "qual": false
+   },
+   {
+    "mins": 1.27,
+    "side": "NO",
+    "qual": false
+   },
+   {
+    "mins": 1.02,
+    "side": "NO",
+    "qual": false
+   },
+   {
+    "mins": 0.76,
+    "side": "NO",
+    "qual": false
+   },
+   {
+    "mins": 0.5,
+    "side": "NO",
+    "qual": false
+   },
+   {
+    "mins": 0.25,
+    "side": "NO",
+    "qual": false
+   }
+  ],
+  "KXBTC15M-27JAN012000-00": [
+   {
+    "mins": 14.74,
+    "side": "YES",
+    "qual": false
+   },
+   {
+    "mins": 14.48,
+    "side": "YES",
+    "qual": false
+   },
+   {
+    "mins": 14.23,
+    "side": "YES",
+    "qual": false
+   },
+   {
+    "mins": 13.97,
+    "side": "YES",
+    "qual": false
+   },
+   {
+    "mins": 13.72,
+    "side": "YES",
+    "qual": false
+   },
+   {
+    "mins": 13.46,
+    "side": "YES",
+    "qual": false
+   },
+   {
+    "mins": 13.2,
+    "side": "YES",
+    "qual": false
+   },
+   {
+    "mins": 12.95,
+    "side": "YES",
+    "qual": true
+   },
+   {
+    "mins": 12.69,
+    "side": "YES",
+    "qual": false
+   },
+   {
+    "mins": 12.44,
+    "side": "YES",
+    "qual": false
+   },
+   {
+    "mins": 12.18,
+    "side": "YES",
+    "qual": false
+   },
+   {
+    "mins": 11.92,
+    "side": "YES",
+    "qual": false
+   },
+   {
+    "mins": 11.67,
+    "side": "YES",
+    "qual": false
+   },
+   {
+    "mins": 11.41,
+    "side": "YES",
     "qual": false
    }
   ]
